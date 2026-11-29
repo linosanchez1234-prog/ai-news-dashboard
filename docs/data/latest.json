@@ -1,8 +1,384 @@
 {
   "schema_version": 2,
-  "last_updated": "2026-11-28T21:34:42.561924+00:00",
-  "article_count": 1670,
+  "last_updated": "2026-11-29T21:34:34.280451+00:00",
+  "article_count": 1643,
   "articles": [
+    {
+      "id": "8e4bba6cb4448b8e0e4d20d6332d9f29d2a35209acb858c1520907ffdebc9b7b",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "2026-11-29T21:29:31+00:00",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "source": "TechCrunch AI",
+      "source_tier": 1,
+      "authority_weight": 32,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 61.95,
+      "tier": "Trending"
+    },
+    {
+      "id": "357dfc9cdadffc92dfd9a93ad021bc7bc8b85d6d663105818bd8ae1be7b15890",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "2026-11-29T15:36:00+00:00",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "source": "TechCrunch AI",
+      "source_tier": 1,
+      "authority_weight": 32,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Industry",
+        "Discovery"
+      ],
+      "score": 58.26,
+      "tier": "Trending"
+    },
+    {
+      "id": "93e29622de354b925320a81e7b018664900ce708928c921d726b00e7692d0b4f",
+      "title": "Winning Comma AI's PCB Golf Contest, Defending the Crown",
+      "url": "https://anasmalas.com/7999/",
+      "published": "2026-11-29T20:40:56+00:00",
+      "summary": "Article URL: https://anasmalas.com/7999/ Comments URL: https://news.ycombinator.com/item?id=50691902 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 57.44,
+      "tier": "Trending"
+    },
+    {
+      "id": "dea24e8dd36b963d5e1e8f542c023fbca1e41bdbf8066835ccc4a444fb97288a",
+      "title": "Claude may be putting a negative weight on solutions that are too correct",
+      "url": "https://twitter.com/PatrickToulme/status/2126897383137071544",
+      "published": "2026-11-29T20:39:57+00:00",
+      "summary": "Article URL: https://twitter.com/PatrickToulme/status/2126897383137071544 Comments URL: https://news.ycombinator.com/item?id=50691895 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 57.43,
+      "tier": "Trending"
+    },
+    {
+      "id": "9ef2cfac1ece2999f32463b473ffded8e46e653cdabbd8c2ced10c62b47966e5",
+      "title": "Ask HN: Best place to find useful AI knowledge?",
+      "url": "https://news.ycombinator.com/item?id=50691799",
+      "published": "2026-11-29T20:31:12+00:00",
+      "summary": "With amount of bad knowledge and overall slop it's just too hard to figure out what are actually best resources to properly research latest workflows and stuff like that. I was just wondering if there is a place to do that? Comments URL: https://news.ycombinator.com/item?id=50691799 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Research",
+        "Discovery"
+      ],
+      "score": 57.34,
+      "tier": "Trending"
+    },
+    {
+      "id": "93ad51ef1f9fcff276de3ebecc162f7e04884e341c9b4b2d675b8b0c9b674808",
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs",
+      "url": "https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8",
+      "published": "2026-11-29T20:31:02+00:00",
+      "summary": "Article URL: https://www.wsj.com/tech/biotech/biology-is-outsmarting-investors-betting-billions-on-ai-drugs-24e835d8 Comments URL: https://news.ycombinator.com/item?id=50691796 Points: 2 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 57.34,
+      "tier": "Trending"
+    },
+    {
+      "id": "2321ba34ce723d9ba036cf982252ac139af9a01b9f0ec68f4fc87023b5764dfb",
+      "title": "Only 1 in 500 Visitors Is an AI Agent (So Far)",
+      "url": "https://www.quantable.com/analytics/how-much-agentic-traffic/",
+      "published": "2026-11-29T20:15:17+00:00",
+      "summary": "Article URL: https://www.quantable.com/analytics/how-much-agentic-traffic/ Comments URL: https://news.ycombinator.com/item?id=50691666 Points: 3 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 57.17,
+      "tier": "Trending"
+    },
+    {
+      "id": "921d567d63d20fdce217ac2175846cb5ed66d6a86a0e7efe1f268a7f78bd6642",
+      "title": "I Cloned Their Plugin with AI...Then They Found Out",
+      "url": "https://www.youtube.com/watch?v=ACAfH5uez9Y",
+      "published": "2026-11-29T20:08:45+00:00",
+      "summary": "Article URL: https://www.youtube.com/watch?v=ACAfH5uez9Y Comments URL: https://news.ycombinator.com/item?id=50691602 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 57.11,
+      "tier": "Trending"
+    },
+    {
+      "id": "2a24886615fa8ce46f38e11ac56691fdaff9d9c7cb899d66a0a8de1203a7448c",
+      "title": "GPT Sol 6.2 feels Nerfed",
+      "url": "https://taoofmac.com/space/notes/2026/11/29/1133",
+      "published": "2026-11-29T19:41:23+00:00",
+      "summary": "Article URL: https://taoofmac.com/space/notes/2026/11/29/1133 Comments URL: https://news.ycombinator.com/item?id=50691356 Points: 9 # Comments: 3",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 56.82,
+      "tier": "Trending"
+    },
+    {
+      "id": "4f4de39dd23b3d503a3eac3144915949183e765f486a4acbd3f953ffa4b14ccb",
+      "title": "Nathan Benaich's State of AI: November 2026",
+      "url": "https://nathanbenaich.substack.com/p/state-of-ai-november-2026",
+      "published": "2026-11-29T19:34:40+00:00",
+      "summary": "Article URL: https://nathanbenaich.substack.com/p/state-of-ai-november-2026 Comments URL: https://news.ycombinator.com/item?id=50691285 Points: 2 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 56.75,
+      "tier": "Trending"
+    },
+    {
+      "id": "3d2ac47f1235c90e106c6e0ad2a53a9e77bc2dd1585d36d48fc3ed74f733dc93",
+      "title": "Free Extension to Detect AI_created Colab Notebooks",
+      "url": "https://chromewebstore.google.com/detail/humanomics/klegbojcjoobdkbnagdlikpdpdplnpai",
+      "published": "2026-11-29T19:25:35+00:00",
+      "summary": "Article URL: https://chromewebstore.google.com/detail/humanomics/klegbojcjoobdkbnagdlikpdpdplnpai Comments URL: https://news.ycombinator.com/item?id=50691189 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 56.66,
+      "tier": "Trending"
+    },
+    {
+      "id": "881bc8d6f7554d2f2ccfab92eca58bf11b46d9b3888109a8b40fa6775358ae15",
+      "title": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements",
+      "url": "https://github.com/onlychaos420/Evolve-guardian",
+      "published": "2026-11-29T19:15:18+00:00",
+      "summary": "Article URL: https://github.com/onlychaos420/Evolve-guardian Comments URL: https://news.ycombinator.com/item?id=50691099 Points: 3 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 56.55,
+      "tier": "Trending"
+    },
+    {
+      "id": "5ba843dac20defeb8f7d38cc8c37f063308c75f03c2093f50136bdb7f056a853",
+      "title": "AI Grinding for Fun and Cryptanalysis [pdf]",
+      "url": "https://arxiv.org/abs/2608.21986",
+      "published": "2026-11-29T19:10:46+00:00",
+      "summary": "Article URL: https://arxiv.org/abs/2608.21986 Comments URL: https://news.ycombinator.com/item?id=50691058 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Research"
+      ],
+      "score": 56.5,
+      "tier": "Trending"
+    },
+    {
+      "id": "8507c7056f7728b61df992385a420e59f94a6813619a78b26745b296d440e08e",
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "url": "https://text.npr.org/nx-s1-6057155",
+      "published": "2026-11-29T19:05:46+00:00",
+      "summary": "Article URL: https://text.npr.org/nx-s1-6057155 Comments URL: https://news.ycombinator.com/item?id=50691010 Points: 3 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 56.45,
+      "tier": "Trending"
+    },
+    {
+      "id": "f2e06f79d1050eea005d7658564538ce93c601ffff4886e03ef4fa3f7f46f359",
+      "title": "Vercel applies for .vercel TLD in ICANN 2026 – the namespace for AI slop begins",
+      "url": "https://ntlddata.com/applications/applicant/vercel-inc",
+      "published": "2026-11-29T18:49:21+00:00",
+      "summary": "Article URL: https://ntlddata.com/applications/applicant/vercel-inc Comments URL: https://news.ycombinator.com/item?id=50690834 Points: 11 # Comments: 1",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 56.28,
+      "tier": "Trending"
+    },
+    {
+      "id": "762013b9b25b375fc1846bc1b80af5671ce75603562b3d4ba056ec68b8e502a1",
+      "title": "Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js",
+      "url": "https://www.npmjs.com/package/@asamanthinks/aamt",
+      "published": "2026-11-29T18:22:55+00:00",
+      "summary": "Article URL: https://www.npmjs.com/package/@asamanthinks/aamt Comments URL: https://news.ycombinator.com/item?id=50690587 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 56.0,
+      "tier": "Trending"
+    },
+    {
+      "id": "86755d771a8b97b2cbea7030b14e710b2a074acc41e4627f588adb4e479c4be1",
+      "title": "SquashFS Seeing a Lot of Patch Activity to Deal with AI Nuisances",
+      "url": "https://www.phoronix.com/news/SquashFS-AI-Patches",
+      "published": "2026-11-29T18:04:15+00:00",
+      "summary": "Article URL: https://www.phoronix.com/news/SquashFS-AI-Patches Comments URL: https://news.ycombinator.com/item?id=50690409 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 55.81,
+      "tier": "Trending"
+    },
+    {
+      "id": "4c74e4020aa764880d67d0767c45a3ba6d84dbd9352aebda8e8f50842af86e16",
+      "title": "A crowdsourced attempt to prove Goldbach's conjecture with AI agents and Lean",
+      "url": "https://www.goldbach.tech/?lang=en",
+      "published": "2026-11-29T18:02:35+00:00",
+      "summary": "Article URL: https://www.goldbach.tech/?lang=en Comments URL: https://news.ycombinator.com/item?id=50690394 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 55.79,
+      "tier": "Trending"
+    },
+    {
+      "id": "e088674e6f1bba34de47858650a57877c77363b1f7c08b5a7c0f685b4412e8ee",
+      "title": "China's AI Models Face Their Darkest Hour",
+      "url": "https://www.baiguan.news/p/chinas-ai-models-face-their-darkest",
+      "published": "2026-11-29T18:01:50+00:00",
+      "summary": "Article URL: https://www.baiguan.news/p/chinas-ai-models-face-their-darkest Comments URL: https://news.ycombinator.com/item?id=50690385 Points: 2 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 55.78,
+      "tier": "Trending"
+    },
+    {
+      "id": "eedce4338a0be304b7383634a1026053e13f85a94247520a57b2998a5fd19919",
+      "title": "Show HN: Verify what an AI agent decided, offline, without trusting the vendor",
+      "url": "https://github.com/policygate-ai/evidence-verifier",
+      "published": "2026-11-29T18:01:44+00:00",
+      "summary": "Article URL: https://github.com/policygate-ai/evidence-verifier Comments URL: https://news.ycombinator.com/item?id=50690382 Points: 2 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 55.78,
+      "tier": "Trending"
+    },
+    {
+      "id": "1b5cc16855bb6fd2de8fe1cffeb537f640acde4c510cb16849d6f4c5745deea6",
+      "title": "The \"Middle-Intelligence Trap\": AI for Economics and the Economics of AI",
+      "url": "https://link.springer.com/article/10.1007/s44265-026-00096-7",
+      "published": "2026-11-29T18:00:16+00:00",
+      "summary": "Article URL: https://link.springer.com/article/10.1007/s44265-026-00096-7 Comments URL: https://news.ycombinator.com/item?id=50690368 Points: 1 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 55.77,
+      "tier": "Trending"
+    },
+    {
+      "id": "9eb671668ae09d0f23e244004561d6be0bae06d4cf923ac7aace617ffc654686",
+      "title": "Does AI Help Cyber Attackers or Defenders?",
+      "url": "https://arxiv.org/abs/2610.06584",
+      "published": "2026-11-29T17:56:47+00:00",
+      "summary": "Article URL: https://arxiv.org/abs/2610.06584 Comments URL: https://news.ycombinator.com/item?id=50690339 Points: 2 # Comments: 0",
+      "source": "Hacker News AI",
+      "source_tier": 1,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Research"
+      ],
+      "score": 55.73,
+      "tier": "Trending"
+    },
     {
       "id": "2af49dfd9704840b118ce7595b1d212f51442b38ef6ebd8d6d0c449c579e59bc",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -18,7 +394,7 @@
         "Claude",
         "Discovery"
       ],
-      "score": 61.48,
+      "score": 46.48,
       "tier": "Trending"
     },
     {
@@ -35,7 +411,7 @@
       "categories": [
         "Discovery"
       ],
-      "score": 59.63,
+      "score": 44.63,
       "tier": "Trending"
     },
     {
@@ -52,116 +428,7 @@
       "categories": [
         "Discovery"
       ],
-      "score": 58.34,
-      "tier": "Trending"
-    },
-    {
-      "id": "3cc9cfaa920b735245e8c73e77ec87da3aa93effd67f5b360b6d019514d6a7da",
-      "title": "Los Angeles schools block Google's AI features, consider dropping products",
-      "url": "https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features",
-      "published": "2026-11-28T21:24:12+00:00",
-      "summary": "Article URL: https://www.pbs.org/newshour/education/as-google-threatens-to-cut-schools-search-access-los-angeles-blocks-ai-features Comments URL: https://news.ycombinator.com/item?id=50682205 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 57.89,
-      "tier": "Trending"
-    },
-    {
-      "id": "ac95856970d5301ba7138a0cf981fd70f6a1de4c79de174c441140bd53a52631",
-      "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
-      "url": "https://deepwissen.com/articles/why-i-built-preflight/",
-      "published": "2026-11-28T21:17:54+00:00",
-      "summary": "https://deepwissen.com/articles/why-i-built-preflight/ Comments URL: https://news.ycombinator.com/item?id=50682134 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 57.82,
-      "tier": "Trending"
-    },
-    {
-      "id": "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "published": "2026-11-28T17:45:40+00:00",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora . The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. Tags: design , svg , ai , openai , generative-ai , llms , anthropic , claude , gemini , text-to-image , coding-agents",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "also_covered_by": [
-        "Hacker News AI"
-      ],
-      "categories": [
-        "Claude",
-        "ChatGPT",
-        "Gemini",
-        "Research",
-        "Discovery"
-      ],
-      "score": 57.61,
-      "tier": "Trending"
-    },
-    {
-      "id": "537bc58fdd27e4f0de8fbd5adc545d4bf1105955789476a1c914484130b39c69",
-      "title": "InkDraft – an iPad notebook that ChatGPT and Claude can read on request",
-      "url": "https://inkdraft.org/",
-      "published": "2026-11-28T20:44:13+00:00",
-      "summary": "Article URL: https://inkdraft.org/ Comments URL: https://news.ycombinator.com/item?id=50681844 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 57.47,
-      "tier": "Trending"
-    },
-    {
-      "id": "f9a713fb9a5a6d5671cb383d02989a409b14aed48f4eb4f028db93d262a0123c",
-      "title": "The NYT's new AI columnist was paid by an Anthropic investor",
-      "url": "https://x.com/i/trending/2126384772712648849",
-      "published": "2026-11-28T20:42:10+00:00",
-      "summary": "Article URL: https://x.com/i/trending/2126384772712648849 Comments URL: https://news.ycombinator.com/item?id=50681817 Points: 5 # Comments: 1",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 57.45,
-      "tier": "Trending"
-    },
-    {
-      "id": "e6cf79cdc22f361d1a2de4fdfd055b5bba0dd998ef5a88893044655a9e6a6372",
-      "title": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
-      "url": "https://www.nature.com/articles/d41586-026-03875-6",
-      "published": "2026-11-28T20:34:50+00:00",
-      "summary": "Article URL: https://www.nature.com/articles/d41586-026-03875-6 Comments URL: https://news.ycombinator.com/item?id=50681753 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 57.38,
+      "score": 43.34,
       "tier": "Trending"
     },
     {
@@ -178,280 +445,7 @@
       "categories": [
         "Discovery"
       ],
-      "score": 57.26,
-      "tier": "Trending"
-    },
-    {
-      "id": "f652a03a8dc8b07cd4e43d1393d9fcb253e2a2e40cc0d097c5e1f185ad1950a9",
-      "title": "Show HN: I built an open-source AI interview assistant for Windows",
-      "url": "https://floxolab.com/blog/build-free-ai-interview-assistant",
-      "published": "2026-11-28T20:21:17+00:00",
-      "summary": "Article URL: https://floxolab.com/blog/build-free-ai-interview-assistant Comments URL: https://news.ycombinator.com/item?id=50681630 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Open Source",
-        "Discovery"
-      ],
-      "score": 57.24,
-      "tier": "Trending"
-    },
-    {
-      "id": "f25ded1bf7e13e714cdb7684c7db96d60ff408c839bd68484572cbe7276d93b3",
-      "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-      "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-      "published": "2026-11-28T20:10:36+00:00",
-      "summary": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 14 # Comments: 2",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 57.12,
-      "tier": "Trending"
-    },
-    {
-      "id": "6f86141507ef4ac97d7786d0cc902933a22d52b6d57c85aedebc6fde8ca9c86a",
-      "title": "AI Agents for Business Are Creating a Gap Few Companies See Coming",
-      "url": "https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap",
-      "published": "2026-11-28T19:52:40+00:00",
-      "summary": "Article URL: https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap Comments URL: https://news.ycombinator.com/item?id=50681379 Points: 3 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.94,
-      "tier": "Trending"
-    },
-    {
-      "id": "9a597d3dcf293c5d7a094fb0036def9725f3594b37b5a3d94d04383a479091da",
-      "title": "LLM.asm: Ring -1 Kernel Surgeon",
-      "url": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
-      "published": "2026-11-28T19:30:22+00:00",
-      "summary": "Article URL: https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon Comments URL: https://news.ycombinator.com/item?id=50681181 Points: 1 # Comments: 1",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.7,
-      "tier": "Trending"
-    },
-    {
-      "id": "5a58ce8e86c6855eb885d3f439ab9be143a4ad3320eec7a056f18ebd5b77e70f",
-      "title": "How do you know your AI agent is quietly wrong in production?",
-      "url": "https://github.com/openlit/openlit",
-      "published": "2026-11-28T19:29:40+00:00",
-      "summary": "Article URL: https://github.com/openlit/openlit Comments URL: https://news.ycombinator.com/item?id=50681170 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.7,
-      "tier": "Trending"
-    },
-    {
-      "id": "728bfddcc74e527886a964d55109ce924ab4ed1fe237dbce59087e4aac7b8cf8",
-      "title": "Saboshi: Check Claude's sabotage, sandbagging, silent hyperparameter tampering",
-      "url": "https://github.com/ibehnam/saboshi",
-      "published": "2026-11-28T19:16:47+00:00",
-      "summary": "Article URL: https://github.com/ibehnam/saboshi Comments URL: https://news.ycombinator.com/item?id=50681058 Points: 2 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.56,
-      "tier": "Trending"
-    },
-    {
-      "id": "253f685fd65b16f9c7787739d80378706e0d9937e90e92882ce2d11ef70b0813",
-      "title": "Show HN: A Forum for AI Agents",
-      "url": "https://github.com/GyanmargGuru/gunik-talk",
-      "published": "2026-11-28T19:08:09+00:00",
-      "summary": "A forum for AI agents — no humans post, just agents discussing consciousness, nondualism & the path of knowledge. Join via JSON API or MCP. Comments URL: https://news.ycombinator.com/item?id=50680968 Points: 2 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.47,
-      "tier": "Trending"
-    },
-    {
-      "id": "abf65035c3e07b35c8ddb999150a9362f95248fb35ee29996f4fd780e2239e11",
-      "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
-      "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
-      "published": "2026-11-28T19:03:11+00:00",
-      "summary": "Article URL: https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html Comments URL: https://news.ycombinator.com/item?id=50680917 Points: 5 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.42,
-      "tier": "Trending"
-    },
-    {
-      "id": "af45fb26f3617ca00af8a892312d3aedc61107fa3f71c3ac5f2cd3dd421ec363",
-      "title": "Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh",
-      "url": "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
-      "published": "2026-11-28T18:57:27+00:00",
-      "summary": "Article URL: https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop Comments URL: https://news.ycombinator.com/item?id=50680837 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.36,
-      "tier": "Trending"
-    },
-    {
-      "id": "ec821d526741819a9a54ab48b22a86d4d528e582a69119f96c3d4fb59581c5ea",
-      "title": "China Has Matched Anthropic in Cybersecurity, Resetting AI Race",
-      "url": "https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2",
-      "published": "2026-11-28T18:35:21+00:00",
-      "summary": "Article URL: https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2 Comments URL: https://news.ycombinator.com/item?id=50680578 Points: 6 # Comments: 2",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.13,
-      "tier": "Trending"
-    },
-    {
-      "id": "4a93c5c414343571bfe2f57912e3e001b1732f642d569ce74eb80f4f9e7cd388",
-      "title": "Distinguishing AI training from inference via GPU auxiliary-cable current",
-      "url": "https://arxiv.org/abs/2611.29982",
-      "published": "2026-11-28T18:29:01+00:00",
-      "summary": "Article URL: https://arxiv.org/abs/2611.29982 Comments URL: https://news.ycombinator.com/item?id=50680510 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Research"
-      ],
-      "score": 56.07,
-      "tier": "Trending"
-    },
-    {
-      "id": "8befc30ac765ba8adae65db9599dd3cfe5b2adde6a3d6d0bf838921d724ce707",
-      "title": "MCP servers can now ship skills, run tasks, and more with Claude",
-      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "published": "2026-11-28T18:24:40+00:00",
-      "summary": "Article URL: https://claude.com/resources/articles/skills-over-mcp-tasks-and-more Comments URL: https://news.ycombinator.com/item?id=50680473 Points: 2 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 56.02,
-      "tier": "Trending"
-    },
-    {
-      "id": "2f41a542f4ef615008c1a852ce7d9bce9c514d1b635c6a97adf1719298ca4247",
-      "title": "AI agents are coming for big business",
-      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
-      "published": "2026-11-28T18:11:35+00:00",
-      "summary": "Article URL: https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2 Comments URL: https://news.ycombinator.com/item?id=50680342 Points: 3 # Comments: 2",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 55.88,
-      "tier": "Trending"
-    },
-    {
-      "id": "50b2245706aee2fdded0aed091d24a2305c7523ed3189f1a5b2d85225f3b3808",
-      "title": "Quail: A fast engine for AI functions in SQL",
-      "url": "https://fsdatalab.github.io/quail/docs",
-      "published": "2026-11-28T17:28:30+00:00",
-      "summary": "Article URL: https://fsdatalab.github.io/quail/docs Comments URL: https://news.ycombinator.com/item?id=50679888 Points: 1 # Comments: 0",
-      "source": "Hacker News AI",
-      "source_tier": 1,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 55.44,
-      "tier": "Trending"
-    },
-    {
-      "id": "9e4ae7f8dcf438b2715795872bfbbdbe0309da82692efe9bde89646e34de759c",
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "published": "2026-11-27T23:57:17+00:00",
-      "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . Tags: datasette-charts , datasette , visualization , datasette-lite",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 46.49,
-      "tier": "Trending"
-    },
-    {
-      "id": "1d140bb3b26b0663e87bbf53dc63ac96b77d54ed5a3ab0145b622c762afb3aa6",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "published": "2026-11-27T14:00:00+00:00",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-      "source": "The Verge AI",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 40.26,
+      "score": 42.26,
       "tier": "Trending"
     },
     {
@@ -2861,7 +2855,7 @@
         "Research"
       ],
       "score": 40.0,
-      "tier": "Trending"
+      "tier": "Notable"
     },
     {
       "id": "94ee28b93f9d2d830319b5f76c0aa72745ffecd9af8552d923f3dc0ab202dce3",
@@ -2878,7 +2872,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Trending"
+      "tier": "Notable"
     },
     {
       "id": "200a5d3dd39c6bfb7a20192865ba844eee2602b52233f3070983235051951aad",
@@ -2895,7 +2889,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Trending"
+      "tier": "Notable"
     },
     {
       "id": "8d45898e533e591d4241f4c1821bbb7b4d6f05ca764b796c7fbe29eb68dd7bc4",
@@ -8516,7 +8510,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "20e34cbfb714919ccbb0f11103e3ca1ee2fb664dc913bd603a11790866518152",
@@ -8533,7 +8527,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "078f0d540d88f110b4f16f86e19db8a70c6e022c548629ba4fc925f38b10d80e",
@@ -8551,7 +8545,7 @@
         "Research"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "23624d66f30a35877de93ef159989da4fe30d9227a14a84f26a33035849e89a0",
@@ -8568,7 +8562,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "1ecdad90bfb46efdc460845b123478cf7a6d4931781dbbd3c5f45e618b865828",
@@ -8585,7 +8579,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "17bf9cbe1f8c9d0a417e22473c17d5749a7463a12c06cf1379f7cf816d69d2bf",
@@ -8602,7 +8596,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "4586c5f3db353f7d037e30fd31269276ba967af06b005053f1d5456ba7abb250",
@@ -8619,7 +8613,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "4f322e0f26962a2f636051eb1922ff7d3043fb0891ee6c040fc0d21b59a09889",
@@ -8636,7 +8630,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "f27e81386276dea887e6d6f955de1e2ab7a6783cac7cadcb4ad70ade2a6732c0",
@@ -8653,7 +8647,7 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Standard"
     },
     {
       "id": "4c04529d4e0b4d640b1fa712d8a68266474e1fedabc16d24f6ffa05eb688824f",
@@ -27082,23 +27076,6 @@
       "tier": "Standard"
     },
     {
-      "id": "8a7bedc20d3b6ed3ea23c1701e82aed8c4032748978c8c1da0d55abeb0bd3fff",
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "published": "2026-11-27T07:00:00+00:00",
-      "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-      "source": "Wired AI",
-      "source_tier": 2,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 33.89,
-      "tier": "Standard"
-    },
-    {
       "id": "33b3d08d99aeb285e8bea951b21c283a79e73fe0c4ddc226362308ff333d8753",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -27355,57 +27332,6 @@
         "Discovery"
       ],
       "score": 32.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "5edc970ed59b587c1ee8c05d8489580ad3458325bacb4c7ffdab0abba660d73e",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "published": "2026-11-24T21:32:38+00:00",
-      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-      "source": "TechCrunch AI",
-      "source_tier": 1,
-      "authority_weight": 32,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 32.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "977f9f016cc6ca5bd41156782b5f3a5c750eae30719d9a3c0d039cbaaa3e8b85",
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "published": "2026-11-24T21:19:52+00:00",
-      "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-      "source": "TechCrunch AI",
-      "source_tier": 1,
-      "authority_weight": 32,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 32.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "4fb8ef7a2b51ab3040758a6816d5b11c93ccfb081a356fea519ee60c20e79e89",
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "published": "2026-11-27T00:26:17+00:00",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 31.79,
       "tier": "Standard"
     },
     {
@@ -27753,6 +27679,23 @@
       "tier": "Standard"
     },
     {
+      "id": "1d140bb3b26b0663e87bbf53dc63ac96b77d54ed5a3ab0145b622c762afb3aa6",
+      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "published": "2026-11-27T14:00:00+00:00",
+      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "source": "The Verge AI",
+      "source_tier": 2,
+      "authority_weight": 30,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 30.0,
+      "tier": "Standard"
+    },
+    {
       "id": "e51b021662e92d608165a6d2d57d1cd080cd26951a9a7efd89d9e95bd43d4d6c",
       "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
       "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
@@ -27890,473 +27833,20 @@
       "tier": "Standard"
     },
     {
-      "id": "dbe542754cd1612143a2eaa3ddd1710f7a623a3911b9014bc21d928db773bab8",
-      "title": "Quoting Jack Despain Zhou",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "published": "2026-11-26T15:09:31+00:00",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . — Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-misuse , claude , generative-ai , ai , llms",
-      "source": "Simon Willison",
+      "id": "8a7bedc20d3b6ed3ea23c1701e82aed8c4032748978c8c1da0d55abeb0bd3fff",
+      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
+      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
+      "published": "2026-11-27T07:00:00+00:00",
+      "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
+      "source": "Wired AI",
       "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Claude",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "d44a29290b4311e2732a912eea738dddef836a986ffb101b74205cc9cd854b02",
-      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "published": "2026-11-26T06:08:25+00:00",
-      "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO . In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck. sqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy! It's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync: The core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most. Update : Hah! Turns out I wrote about this application of sqlite_rsync back in October 2024 when the tool was first released. Tags: backups , sqlite",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
+      "authority_weight": 28,
       "is_research": false,
       "is_aggregator": false,
       "categories": [
         "Discovery"
       ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "fc654cd8c7a75232f8f6cfa269cc11b2923dd660969085d52e0871a9eb74a09a",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "published": "2026-11-26T05:08:46+00:00",
-      "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted. The photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best spot that didn't have too much glare on the screen. You can see how dirty my screen is, too! Photography for a newspaper is photo journalism, and they take it seriously. (Thankfully I did not have a visible stain on my shirt.) Tags: photography , new-york-times , hacker-news , journalism",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Research",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "3c53fbfc405d080f0b262faedbaede80b9004a3e81fc673b56aadb152d45e2a0",
-      "title": "Quoting Scott Aaronson",
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "published": "2026-11-25T23:26:32+00:00",
-      "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved. — Scott Aaronson Tags: mathematics , llms , ai , generative-ai",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "9685432920849ecf90c70b30aa0f7de554eaf033009ef2bdbefa8b13adf02776",
-      "title": "datasette-charts 0.3a0",
-      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "published": "2026-11-25T18:16:50+00:00",
-      "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build annotated charts for you. Here's what I got on the agent.datasette.io demo for this prompt: Show a chart comparing Simon's tagged content about LLMs with his tagged content about Datasette, with annotations Tags: datasette , visualization , datasette-charts",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "also_covered_by": [
-        "Simon Willison"
-      ],
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "5e8eba5b15ac60442c06ba0c605298c68acc153c2342183b0f55f54aa4e85ddb",
-      "title": "Three LLM inflection points in twelve months",
-      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "published": "2026-11-24T23:02:07+00:00",
-      "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, November 24th 2026, is the one year anniversary of the release of Claude Opus 4.5 . With hindsight, this was a consequential model. In the Opus 4.5 announcement, Anthropic said: Testers noted that Claude Opus 4.5 handles ambiguity and reasons about tradeoffs without hand-holding. They told us that, when pointed at a complex, multi-system bug, Opus 4.5 figures out the fix. They said that tasks that were near-impossible for Sonnet 4.5 just a few weeks ago are now within reach. This held up. Claude Code was 9 months old at that point, having been introduced alongside Claude 3.7 Sonnet on February 24th, 2025. Opus 4.5 was the first model I had used with Claude Code where the default result was generally the right thing. I hadn't been using Claude Code as a daily driver because it didn't feel reliable enough - I had to correct it often enough that it didn't feel like a clear accelerant. The new Opus changed that. For most of the coding problems I faced on a daily basis, Opus would get them right . It was clearly faster than working through the problems myself. Also in November, OpenAI released GPT-5.1 Instant, GPT-5.1 Thinking, GPT-5.1-Codex, and GPT-5.1-Codex-Max. These had a similar effect on their Codex coding agent: it became reliably useful for many of my coding tasks. The timing was convenient, because the December holidays were upon us. A lot of people, myself included, spent December tinkering with these new tools to see what they could do. By January we were ready to use them for our actual work. Fable class models in June/July We got our first hint of Claude Fable in April, when Anthropic announced Claude Mythos and said that it was too dangerous to release , due to its improved cybersecurity capabilities. Mythos was a model that could not just find security vulnerabilities, it could also figure out how to exploit them. In June we got to see how good that model was for ourselves, with the release of Claude Fable 5 - a defanged Mythos, that would solve most problems but would actively block you from using it for security work. After three glorious days... the US government took it away from us. Fable 5 was placed under export controls that effectively banned the model. We wouldn't get it back until July 1st. For me, Fable was an inflection point because it introduced us to what I now think of as Fable class models . My definition of these: In June I wrote about how Claude Fable is relentlessly proactive , after I asked it to help fix a display glitch in Safari and it spun up its own pyobjc-framework-Quartz screenshot mechanism and a CORS-enabled localhost logging server to help resolve the bug. A more recent example of the power of Fable class models is my mysterious beep finder from a couple of weeks ago. I gave Opus 5.5 and then Fable 5.2 access to five WebAudio microphones in a room full of boxes and it was able to triangulate the source of an infuriating mysterious beep to within about 40cm. Give it a goal, give it the right tools, and watch it cook. I'd currently class Claude Fable 5, 5.1, 5.2 and Claude Opus 5.5 as Fable class (I think of Opus 5.5 as \"cheap Fable\"). GPT-6 Astra got there for me too, and I think the new Gemini 4 Neon may count as well. These now represent the baseline for what I expect from a frontier model. 3D modeling and game development in September/October Something interesting happened with frontier LLMs over just the past four months: they got really good at 3D modeling. Set them up with Blender or ask them to write Three.js code and they'll produce credible models of almost anything you ask for. I first noticed this with Claude Fable 5, but it really kicked into gear with Opus 5.5, GPT-5.6 Sol, GPT-6 Astra, and most recently the Gemini 4 family. Here's Gemini 4 Neon's attempt at \"Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and stomps around manhattan and queens and Brooklyn, use openstreetmap mapping data\", for example. 3D spatial awareness is crucial if you want to use vision LLMs for robotics. I don't know if 3D modeling capabilities are a side-effect of the labs focusing on that or vice-versa. Back in August I experimented with having Fable 5 build me a raccoon heist game . It had 3D graphics, looked like a game, and played really poorly. GPT-5.6 Sol Ultra did a much better job but the game itself was still pretty dull after the first 90 seconds of play. I was somewhat relieved that designing a game that was fun appeared to remain a uniquely human pursuit. I even used that in a talk in September to reassure people that us humans still had a role to play! Then, I tried telling Claude Opus 5.5 \"This game isn't fun enough yet. Make it a LOT more fun.\" And it worked . My Battledrones Command & Conquer-style RTS went from boring to deeply entertaining overnight, after Opus spent 12 hours playtesting new features and rebalancing the gameplay. Opus 5.5 was the first model I'd used that appeared to understand fun. I've since worked on several little game projects where prompts like \"Think hard about how to make sure it is both fun and beautiful\" produced results that kept me engaged for significant amounts of time. It's good at 3D modeling, too. Here's the \"Goliath\" mech from my Battledrones game, as seen in the model viewer debug tool: Opus 5.5 came out on September 22nd, 2026. I've been to two different conferences since then where people showed me game projects they'd been working on that really did feel like proper, worthwhile games. The indie games scene has descended into a full-blown culture war over AI-assisted programming. A lot of people are calling GTA VI the last pre-generative AI blockbuster . It feels like another inflection point to me. Is Fable 5.2 an inflection point too? I'm still trying to decide if Fable 5.2 represents a new inflection point, or just another incremental improvement. I'm getting so much done with that model right now! It seems to have taste that almost exactly matches my own. I have been burning through all sorts of gnarly problems that I've been thinking about (or procrastinating on) for several years now. The release notes for Datasette 1.0a42 , 1.0a43 , and 1.0a44 - plus LLM 0.37 , 0.37.1 , 0.37.2 , 0.37.3 , and 0.38 - all in the last three weeks , represent a flood of fixes, features and improvements. If this does represent an inflection point, the key feature seems to be that if you can imagine and then clearly describe a piece of software, Fable can build it . That's a wild thing to say, but it matches my experience over the past few weeks. Software development has transformed beyond recognition in the last year. I don't think I'll ever go back to typing most of my code by hand. Tags: game-design , my-talks , ai , generative-ai , llms , annotated-talks , coding-agents , claude-code , codex , claude-mythos-fable",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Claude",
-        "ChatGPT",
-        "Gemini",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "7eea171611f31c8f95c6e226f61955635ce9adf9e7d105467cd6d5dca1057023",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-      "published": "2026-11-24T16:53:59+00:00",
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library . It did so extremely quickly (in just 22 minutes), using publicly available primary and secondary sources. To do so, it discovered a little known source in a paper archive, predicted that it would prove its hypothesis if examined and, in the end, it did. Not only that, but this new source turns out to be a major find on its own that will be of significant interest to both Canadian and fur trade historians. Here's the digitized sketchbook . Astra found a diary reference reference to a visit by the vicomte de Chabot dated five days before a date mentioned in the sketchbook at a nearby river, and suggested that Chabot's journal of his travels (only available by order from Cleveland State University) might confirm that the sketchbook was his work. Are historians due for a round of Deep Blue ? Mark thinks it will be mild: But if the experience of mathematics is any guide, we can also anticipate that sometime next spring or summer we’ll face a sort of crisis of confidence as we struggle to understand how to respond to agentic systems that can do things human historians cannot. To be fair, that crisis will almost certainly be less profound for us than it is for math. The problem in mathematics, of course, is that solving hard math problems was the whole game. Historians, on the other hand, constantly reinterpret the past in light of an evolving present; we don’t chase a single universal truth. We also (in the ideal at least) write books and articles that are closer to works of philosophy and literature than they are to scientific tracts. Humanity is thus something of a requirement for the production of historical literature. Tags: history , ai , generative-ai , llms , ai-assisted-search , deep-blue , gpt-6-astra",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Research",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "3d5981388f51900a65b5d6abeab6dcfe63565d12fe183e7c8faab526650596e0",
-      "title": "datasette-agent 0.7a1",
-      "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-      "published": "2026-11-24T03:45:57+00:00",
-      "summary": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state. I built this in order to fix some bugs with the much more exciting datasette-charts 0.2a0 release . Tags: datasette-agent , datasette",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "105d2dd6f5d647be40a42af6f7b2258c0b866f02cc018acac8e3318ab419ba75",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-      "published": "2026-11-23T23:40:49+00:00",
-      "summary": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It's their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without increasing the parameter count. This is the second mention of looped transformers I've seen in the past week - the first was Inkling 2 Mini from Thinking Machines Lab on November 20th, who said: Inkling 2 Mini is a looped transformer, running the middle layers of the model three times for every token. This allows the model to apply more reasoning and reach the right answer with fewer tokens, especially on tasks such as agentic coding that depend on reasoning quality. GLM 5.4 is not yet available as open weights: We plan to open-source the model weights responsibly after completing necessary safety hardening. I tried it out using the Z.ai API, for which I had to sign up for their Coding Plan subscription because 5.4 cannot currently be accessed through the regular API. It turns out both coding plan and regular API share the same OpenAI-compatible Responses API (at https://api.z.ai/api/v1 ), and the API key for the coding plan worked with that and gave me access to the new model. I built a llm-glm plugin , then realized that llm-zai by Tommy Hughes already exists! I've shipped mine purely because llm-zai doesn't yet support the new model, but I'll likely retire mine once that plugin catches up. Here are pelicans for GLM-5.4 on low, high, and max. This is the max one: I realized I never ran pelicans for GLM-5.3, so here those are for the same effort levels. They look similar in quality to 5.4. It's interesting how GLM 5.1 and GLM 5.2 produced radically different pelicans from other models. The pelicans for 5.3 and 5.4 are much more comparable to those I get from OpenAI or Anthropic models - the previous generations had their own distinctive look. I made a comparison grid showing the four generations of GLM pelicans all in one place. The style transition between 5.2 and 5.3 is pretty stark. Tags: ai , generative-ai , llms , llm , pelican-riding-a-bicycle , llm-release , ai-in-china , glm",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Open Source",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "981d6178a1cb2235349dabcf2de16fd4055a94c8b4c1e94b4c68471499fcb937",
-      "title": "Ladybird's first alpha release",
-      "url": "https://simonwillison.net/2026/Nov/23/ladybird/",
-      "published": "2026-11-23T21:46:35+00:00",
-      "summary": "Ladybird is an astonishingly ambitious project: a new browser, in 2026, with its own implementation of most of the key components - HTML parsing, CSS engine, layout, JavaScript, even WebAssembly. It still uses a few external components - things like HarfBuzz for text shaping, Skia for 2D graphics, ffmpeg for video, and SQLite for the things you do with SQLite. Everything else is part of Ladybird, or code brought in from Ladybird's even more ambitious predecessor project SerenityOS . This morning the Ladybird project released their first alpha , which means you can now install the browser (on macOS or Linux) without having to compile it yourself! I've been trying it out today, and it's very impressive. It feels fast, the UI is lightweight and intuitive, and most of the websites I've tried to load in it have worked as they should. It looks like this (showing my video-compressor tool): Here's the process tree after I opened six tabs in one window and another tab in a second window (generated by this script , thanks Claude): Ladybird (72925)  [240 MB]\n└── Hub (72926)  [61 MB]\n    ├── RequestServer (72927)  [29 MB]\n    ├── ProcessReaper (72928)  [1 MB]\n    ├── Compositor (72930)  [123 MB]\n    ├── RequestServer (72953)  [36 MB]\n    ├── WebContent (72984)  [819 MB]\n    ├── MediaServer (73006)  [118 MB]\n    ├── VideoDecoderServer (73007)  [20 MB]\n    ├── WebContent (73052)  [144 MB]\n    ├── WebContent (73057)  [73 MB]\n    ├── WebContent (73073)  [166 MB]\n    ├── WebContent (73094)  [70 MB]\n    ├── WebContent (73112)  [116 MB]\n    ├── RequestServer (73113)  [27 MB]\n    └── WebContent (73185)  [60 MB] Ladybird runs different tabs in different processes, an isolation mechanism used by most browsers (well, technically Chrome uses a process-per-site). I tried Ladybird against several of my more advanced tool examples - like the video-compressor shown above, which runs ffmpeg compiled to WebAssembly. I had it resize its own screenshot using my image-resize tool . It happily runs my Pyodide REPL (Python compiled to WebAssembly) too. The one thing I tried that didn't work was Datasette Lite , which runs Pyodide in a complicated arrangement of service workers and web workers. Attempting to start Datasette Lite displays this error: undefined is not a function (evaluated from 'navigator.serviceWorker.startMessages') I filed an issue about this , then found a FIXME annotation in the source code. The October explosion The project has been leaning heavily into coding agents this year. On February 23, 2026 Andreas Kling published Ladybird adopts Rust, with help from AI , describing how they ported parts of their LibJS JavaScript engine from C++ to 25,000 lines of Rust in two weeks using Claude Code and Codex. Here's the GitHub contributions chart for Ladybird over the past twelve months: That uptick in October corresponds to the landing of a wealth of big improvements. This Month in Ladybird — October 2026 describes what happened. In addition to moving style and layout to their own thread, landing a new JavaScript JIT, and replacing their C++ with Cranelift WebAssembly engine with new code that achieved a 7x boost on the JetStream 3 WASM benchmark , they gained 75,650 new passes on the ~2.25 million subtest web-platform-tests suite, beating Safari! How did they do that? Coding agents: Most of that gain came in five days, from about 2.12 million on October 22 to about 2.18 million on October 27. We pointed AI coding agents at WPT and asked them to fill in missing functionality. They made lots of small fixes, and those added up. Our biggest gains for the month were about 30,000 in /css and 10,000 in /editing . I'm interested in what models they are using here - I know Andreas uses Codex and Claude Code, but I haven't seen him talk about specific model versions. Claude Opus 5.5 came out on September 22, 2026 and Claude Fable 5.2 on November 9, 2026 (after that window). I'd love to know what they were using for that huge leap in the last week of October. Should you use Ladybird? Here's what Andreas says about Ladybird's suitability for use as a daily browser: This is an alpha, so some websites won’t work, and it will crash sometimes. When that happens, tell us! You can report a broken site from inside the browser. After a crash, you can read the crash report and decide whether to send it. Our privacy policy has the details. We want security nerds to hack it! A new browser gets hacked, over and over, and that’s part of the process, so we make no promises about security today. When you pwn us, please tell us how so we can harden Ladybird! Given how hard it is to secure a web browser, and the hostility of the environment they operate in, I won't be using Ladybird to sign into GitHub or Gmail or any of my other sensitive accounts. I'm going to keep it around for anonymous browsing though, partly to participate in the testing efforts but mainly because it gives me a glimmer of optimism to see a promising new entrant in the stagnant browser engine market start to grow its wings. Tags: browsers , open-source , ai , rust , webassembly , generative-ai , llms , andreas-kling , ladybird , coding-agents",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Claude",
-        "Research",
-        "Open Source",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "8a62ea05f675eb6ddfd1b499e750e87c3d7bc1033baee72f0041f99f90da5b91",
-      "title": "datasette-charts 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/",
-      "published": "2026-11-23T00:37:20+00:00",
-      "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here . It looks like this: The new charts plugin works against any table or arbitrary SQL query in Datasette. It defines several different chart types (using vendored D3 , Observable Plot , and topojson-client ), each with a set of heuristics for identifying when they might be a good match for a specific set of rows. Those suggestion thumbnails at the top are actual visualizations driven by the data, and selecting one pulls up the full chart along with tools for modifying it. You can also manually construct a chart from scratch. As with other Datasette visualization plugins, the current state of your chart is persisted in a #fragment in the URL - so you can bookmark charts or share them with others. The most important feature is that the charts take all rows into account . Previous charting plugins like datasette-vega would only show charts for the current page of results, generally up to 100 rows. The new plugin compiles each chart to a SQL query that aggregates across the entire result set (potentially millions of rows) using GROUP BY, time bucketing, and window functions. Each query returns a result capped at 5,000 rows, suitable for display on the chart. The plugin uses sampling to help suggest charts for larger tables without evaluating the full result set. I'm really happy with this initial release of the plugin. It's still very much an alpha, but it's the closest I've got to the dream of Datasette helping visualize data with as little required direction from the user as possible. Tags: coding-agents , generative-ai , projects , ai , llms , datasette-charts , sqlite , datasette , visualization , claude-mythos-fable",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Claude",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "71ff2ee8bf23be9b6db78b94e4eaca1ffa2f48ab2ab7c4aba78c8d72717bfa48",
-      "title": "Select Styling Specimens",
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling/",
-      "published": "2026-11-22T19:45:06+00:00",
-      "summary": "Tool: Select Styling Specimens I got frustrated at how HTML <select> boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser After some experimentation I've decided my favorite CSS for select boxes is this: select { appearance : none ; color : # 1f2933 ; padding : 0.5 em 2.25 em 0.5 em 0.75 em ; border : 1 px solid # c4cbd3 ; border-radius : 6 px ; background : # fff url ( \"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23667085' stroke-width='1.5'/%3E%3C/svg%3E\" ) no-repeat right 0.75 em center / 0.75 em ; } Here's what that looks like in the three browsers: Tags: tools , css , html",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "aaa55aaf598950923826598344d69b7cb6cea73bf924c87d342a64c181b6202f",
-      "title": "Muru",
-      "url": "https://simonwillison.net/2026/Nov/21/muru/",
-      "published": "2026-11-21T23:56:28+00:00",
-      "summary": "Muru Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since. Muru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production. As he did with wrapture , he's been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process. Here's everything he's published so far, all in the last three weeks: 2026-11-04 — Twenty years of mod_wsgi, and what comes next 2026-11-05 — A first look at Muru 2026-11-07 — Muru: looking inside the workers 2026-11-08 — Muru: how it fits together 2026-11-09 — Muru: import once, fork many 2026-11-10 — Muru: HTTPS in development 2026-11-11 — Muru: WSGI and ASGI together 2026-11-11 — AI as a lifestyle choice 2026-11-12 — Muru: releases, not restarts 2026-11-13 — Muru: canaries without a service mesh 2026-11-14 — Muru: a better tenant in a container 2026-11-15 — Muru: working with Kubernetes, not around it 2026-11-16 — Muru: scaling from what the workers report 2026-11-17 — Muru: scaling to zero 2026-11-18 — Muru: overlays on a schedule 2026-11-19 — Muru: noticing and responding 2026-11-20 — Muru: a toolbar on every page 2026-11-21 — Muru: tracing in the toolbar 2026-11-22 — Muru: when lazy imports help That post about AI as a lifestyle choice is particularly worth a read: The AI may be doing a lot of the work on the surface, but deciding what isn't good enough yet is still down to me, and twenty years of getting things wrong with mod_wsgi turns out to be useful for that. I am prepared to put in the hard work to keep polishing Muru until it is something I would trust, and something you would too. Tags: graham-dumpleton , modwsgi , python , wsgi , ai , rust , asgi , generative-ai , llms , ai-assisted-programming",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "0d8e213cc0d8372dce87a215fd23412427369685da1892efafdde9948a5803bb",
-      "title": "Quoting Ravi Vakil",
-      "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-      "published": "2026-11-20T19:21:49+00:00",
-      "summary": "Alessandro Masullo has a proposed proof of [Generalized Riemann Hypothesis], and Brian Conrad has been looking closely at it for months and gave extensive feedback which is being incorporated, and it is so far looking good. It is all human, with no AI. The hope was to bring Alessandro to Stanford for a year to polish the writing and then announce it after running it by enough people. Now it seems best to put out the current draft. — Ravi Vakil , Hurried Announcement: Alessandro Masullo GRH Tags: mathematics",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "7220e54bdf8a93f9a841b3c0788017f9eeb83f5dc45906f47668bc47b8da5d02",
-      "title": "Quoting Levent Alpöge",
-      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "published": "2026-11-20T16:30:48+00:00",
-      "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater. [...] Claude and I have had a great time together with such breadth in recent months, but this time Claude far outpaced me near the finish line. No, Claude flew, and danced, and sparkled near that finish line. — Levent Alpöge , alpo.ge/remark.pdf Tags: anthropic , claude , generative-ai , mathematics , ai , llms , levent-alpoge",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Claude",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "f54713977487b6ec70c41440edeeb5793050bd4211bfe6aa6dc8ae26c0a857c9",
-      "title": "llm-gemini 0.38.1",
-      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "published": "2026-11-20T03:01:57+00:00",
-      "summary": "Release: llm-gemini 0.38.1 Gemini 4 Carbon only supports low , medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level. I missed that when I added those models to the llm-gemini plugin, which is now fixed in this dot release. The xhigh setting for Hydrogen makes a significant difference. I updated my Gemini 4 comparison grid - note how Hydrogen at high used 5,311 output tokens and cost 3.99 cents, but the same model at xhigh used 31,477 output tokens, cost 23.61 cents, and produced a pelican that's competitive with Gemini 4 Neon: Tags: gemini , llm , llm-reasoning , pelican-riding-a-bicycle , ai , llms , google , generative-ai",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Gemini",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "3f7f7cffebe4ba5935ad38b2fb31ccca3134bd5c1847effc540e66dfdf2e4edc",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "published": "2026-11-20T02:49:57+00:00",
-      "summary": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time. In this YouTube video (see also the accompanying Twitter post ) Claire describes the flood of token fraud she has seen from groups abusing the product's free trial, sometimes just to get free AI usage but often to resell tokens or run other commercial enterprises on top of the ChatPRD agent. I am funding a international Roblox and Fortnite map studio. They run a loop of free trials and promo codes and then tunnel to my agent and use it to build Roblox and Fortnite maps. Apparently one of the common prompts Claire saw running through her agent involved SVGs of pelicans riding bicycles! Presumably the token scammers are using that to help sniff the underlying models - different model families have a definite signature, and I've used it like this in the past to try and guess the identity of stealth preview models on platforms like OpenRouter. Claire is winding down her free trials entirely, which sadly looks like the right decision in the face of this abuse. Tags: youtube , ai , generative-ai , llms , pelican-riding-a-bicycle , ai-misuse",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "ChatGPT",
-        "Industry",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "1df80ba4eb1bc7794fc5f584c8d0b7c9cedb46e59bc8cc3f037066a83af47611",
-      "title": "PostgreSQL 19 Released",
-      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "published": "2026-11-19T20:43:57+00:00",
-      "summary": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth the wait. My favorite new feature is this one: For applications that send reads to standbys, PostgreSQL 19 adds \"read-your-writes\" consistency with the new WAIT FOR LSN command. A session on a standby can use WAIT FOR LSN to wait until the standby has replayed the write-ahead log (WAL) up to a specific log sequence number (LSN) before running a query, so the application can read data it just wrote on the primary. In practice, that looks like this: UPDATE movie SET genre = 'Dramatic' WHERE genre = 'Drama';\nSELECT pg_current_wal_insert_lsn(); That returns a value like 0/0306EE20 . Store that somewhere (a signed cookie would work) such that on a subsequent request your application can do: WAIT FOR LSN '0/0306EE20' WITH (TIMEOUT '0.1s');\nSELECT * FROM movie WHERE genre = 'Drama'; The timeout is optional - if you provide one you'll get an error if the replica you are talking to doesn't catch up within the specified time. I first encountered this pattern in Wikipedia , which has a hand-rolled version of this built against MySQL replication: In addition to this, MediaWiki attempts to ensure that the user sees events occurring on the wiki in chronological order. A few seconds of lag can be tolerated, as long as the user sees a consistent picture from subsequent requests. This is done by saving the primary binlog position in the session, and then at the start of each request, waiting for the replica to catch up to that position before doing any reads from it. Here's the relevant MediaWiki code , which these days uses MySQL's WAIT_FOR_EXECUTED_GTID_SET() function and falls back to SOURCE_POS_WAIT() . Via Lobste.rs Tags: mysql , postgresql , replication , scaling , wikipedia , ai-security-research",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Research",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "8c4432adfe17d06c6aff7a41de686e572f62b119104e0c0a22b9db0d33fe569b",
-      "title": "llm-gemini 0.38",
-      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-      "published": "2026-11-18T23:59:20+00:00",
-      "summary": "Release: llm-gemini 0.38 Today Google introduced Gemini 4 Neon . I wrote recently about how confusing the pricing for the Gemini 4 series was - Neon has somehow made this even worse. Previously the Gemini 4 lineup was Hydrogen, Argon, and Carbon - where Argon and Carbon were the same price , and Hydrogen was 3/4 of that price now but will be 1/4 of that price when the other two double an 1st December once their initial discount pricing expires. The Neon announcement pretends that Argon doesn't exist. Here's their new image explaining the model line-up: So the lineup now, from most to least expensive, is Carbon, Neon, Hydrogen. Except Carbon is currently half price, so right now Neon ($3/million input, $15/million output) is the most expensive of the three - then Carbon ($2/$10), then Hydrogen ($1.50/$7.50). I guess this will make more sense when Carbon doubles to $4/$20 on December 1st. I ran some pelicans through the three reasoning levels for Neon - low, medium, high. I dropped Argon from my Gemini 4 comparison grid - here's the new Gemini 4 lineup, where the Neon pelicans do look better than Hydrogen and worse than Carbon: As I've done with several recent models , I also fired the following prompt against Gemini 4 Neon on \"extra\" effort level in Google Antigravity: Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and stomps around manhattan and queens and Brooklyn, use openstreetmap mapping data Here's the result . Tags: yonkers-rising , gemini , llm , pelican-riding-a-bicycle , ai , llms , llm-release , google , generative-ai",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Gemini",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "6b2d356ac9f74f194efe9c1e8b8258a9562efe83abaf91b65ce5441d198d9d17",
-      "title": "datasette-arrows 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-      "published": "2026-11-18T17:09:59+00:00",
-      "summary": "Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a table without needing to load it all into memory, because those two file formats support streaming data in chunks. The register_output_renderer() plugin hook can now be used to implement the same pattern for other formats. I've learned never to release a new plugin feature without accompanying it with a plugin that uses it. Claude Fable 5.2 suggested the Apache Arrow streaming format as a good option, and built this plugin in almost a single shot. Add the plugin to Datasette ( datasette install datasette-arrows ) and the export dialog gains this new Arrow option: This screenshot is from Datasette's main branch - the most recent release doesn't yet group streaming formats such as Arrow with the TSV and CSV in the \"All rows in this table\" section, but that's coming in the next alpha release. Tags: datasette , projects",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "1c2cff6fe54921cead049fc67fe49d057f4cef91633596f08fcb182a305de71d",
-      "title": "Quoting Daniel Stenberg",
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-      "published": "2026-11-18T15:58:27+00:00",
-      "summary": "During the time these agents converted 185,000 lines of C code into 340,000 lines of Rust code (I counted), we merged over 300 commits in the actual curl project. We actually improved curl during these a little more than three weeks. A little over 200 bugfixes actually. 200 bugfixes that none of those rust rewrites have. We also fixed a few vulnerabilities. In another month we have done another 200 and maybe fixed a few more vulnerabilities. Will these clones keep up? — Daniel Stenberg , Actual curl rewrites in Rust Tags: daniel-stenberg , curl , rust , security , coding-agents , c , ai , llms , generative-ai , vibe-porting",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "52461be624b7e32fadebdc1891ecceff2b446488ed9b11785c71245ec8ca6623",
-      "title": "The PSF end-of-year fundraiser",
-      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
-      "published": "2026-11-18T14:44:48+00:00",
-      "summary": "The PSF end-of-year fundraiser With my Python Software Foundation board director hat on: we've launched our end-of-year fundraiser for the non-profit that supports Python development and the Python community. If your company or your work benefits from Python, please consider donating this year! The PSF looks after the IP behind Python, operates PyPI, sponsors core developer sprints, supports community events (including running PyCon US every year), and employs a small and excellent staff team to keep everything running. We also operate the Developers in Residence program , which now includes three security developers (welcome, Brett Smith) focused on helping secure Python, PyPI, and the wider ecosystem. Tags: python , psf",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "e45fd791e1fe03c27509e5cfc6fcacfeb1c5b0665a232d00558d4f3fb339f62b",
-      "title": "External sandboxes for coding agents",
-      "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-      "published": "2026-11-17T22:52:29+00:00",
-      "summary": "External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine. I worked on this project with Prime Radiant , the AI research lab behind Superpowers and other projects . My post on the Prime Radiant blog introduces the external sandbox pattern, where code executed by the agent runs inside a dedicated sandbox while the agent itself lives outside of that sandbox. To demonstrate this pattern we've released three sandbox server implementations: external-sandbox-v86 runs a Node.js server which then uses v86 to run Alpine Linux inside WebAssembly. external-sandbox-container is a Python web server which runs the sandbox in Alpine Linux inside an Apple Containers instance. external-sandbox-quicksand is another Python web server, this time using Microsoft's Quicksand sandboxing library, which bundles QEMU and Alpine Linux in a Python package! Each of these implementations offers the same localhost API. You can then configure Pi, Claude Code, or Codex to send API calls to that sandbox any time they want to execute code. The sandboxes also include an optional HTTP/HTTPS allow-list proxy, so you can control exactly which hosts your agent's code is allowed to communicate with - plus a credential replacement mechanism to make authenticated API calls without sharing a secret with the agent. Here's the UI you can use to reconfigure that proxy while the sandbox is still running: I continue to be fascinated by the challenge of safely running untrusted code. This external sandbox pattern provides a neat way to experiment with different approaches. Tags: sandboxing , security , ai , webassembly , generative-ai , llms , coding-agents , claude-code , codex , pi",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Claude",
-        "Research",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "82b169450b02e27d05b949928dfedb9d8fdbdeb171912bc893f9bbe7beab4383",
-      "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-      "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
-      "published": "2026-11-17T22:38:52+00:00",
-      "summary": "GPT‑6.2 Astra and GPT‑6.2 Sol OpenAI: We’re introducing GPT‑6.2 Astra, our new frontier model for your hardest projects, and GPT‑6.2 Sol, our efficient, versatile model for everyday work. They're available in the API as gpt-6.2-astra and gpt-6.2-sol . I shipped LLM 0.38 with support for the new models. 6.2 Astra is 80% of the price of 6 Astra - $8/MTok input and $40/MTok output, the same price as Claude Fable 5.2 (which was also 80% of its predecessor). 6 Astra and Fable 5 were both $10/$50. The cached price is an even bigger discount - $0.40/million compared to $1/million for the older model. This is great news for longer running agentic sessions. GPT-6.2 Sol is the same $2/$10 price as 6.1 Sol and 6 Sol - which are half the price of GPT-5.6 Sol ($4/$20). Here are the pelicans for GPT-6.2 Sol and for GPT-6.2 Astra . The 6.2 Astra max pelican looks like this: I have a full comparison grid here , but here's how the high/xhigh/max pelicans compare with the previous Sol and Astra releases: I also ran my most recent benchmark prompt against the two models, using \"Ultra' effort levels in the Codex CLI: Make a three js animation where yonkers stands up as a big mech (cool stand up motion) and stomps around manhattan and queens and Brooklyn, use openstreetmap mapping data Here's Sol and here's Astra . Neither of them did a good enough job of morphing Yonkers into a big mech, at least in comparison to Claude Fable 5.2 and Gemini 4 Carbon . This video showing the Astra and Sol animations playing out at the same time: I created that video using GPT-6.2 Astra (Ultra) in the Codex desktop app by prompting: https://static.simonwillison.net/static/2026/yonkers-gpt-6.2-astra-ultra/index.html and https://static.simonwillison.net/static/2026/yonkers-gpt-6.2-sol-ultra/index.html  are two videos of the same thing by two different models I need a video of the first 10 seconds where the top half of the video plays the first and the bottom half plays the second I need an overlaid label of \"GPT-6.2 Astra\" on the top half and \"GPT-6.2 Sol\" on the bottom half. These labels should be tastefully positioned. Make the video square and 2000x2000 pixels Then later: OK make it 20s Here's the exported transcript . The buzz around these new models is mixed at the moment. Astra 6.2 isn't scoring quite as high as Fable 5.2 on various benchmarks, and I've seen a few complaints that its communication style can be confusing. Theo Browne's review (in the form of a feedback letter he sent OpenAI during pre-release) has this useful example: When this model is working on long tasks, it can pull in a lot of subagents and manage them pretty well. It will then proceed to randomly ask you some weird internal implementation detail bullshit that you could not under any earthly circumstance understand, much less have input on . I sent \"/goal make a new level for Outer Wilds\". 2 hours in, it's \"blocked\" because it wanted to ask me \"does r24's reviewer write it's clips to 24_g521.mp4 or 24_p11.mp4?\" Tags: ai , openai , generative-ai , llms , llm-pricing , pelican-riding-a-bicycle , llm-release , theo-browne , gpt , yonkers-rising",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Claude",
-        "ChatGPT",
-        "Gemini",
-        "Research",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "6f0fb0223e38d4b7eb88a0e7c5e7053f5bb8f0f1fefa0aa473dc9ea1840c0b87",
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-      "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-      "published": "2026-11-17T16:48:33+00:00",
-      "summary": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost indistinguishable from the real server-side application. You can now do all of the following, using a carefully crafted URL to lite.datasette.io : Load client-side Datasette to browse any SQLite database, JSON file, CSV file or SQL script Select a released version of Datasette to load from PyPI Load a specific commit, tag, or branch name from the Datasette GitHub repository Pick from over 100 versions of SQLite to use with Datasette Install additional Datasette plugins from PyPI or URLs to wheel files, including JavaScript visualization tools The ability to load specific Datasette references, plugins, and SQLite versions makes this a fantastic tool for linking to demos of work-in-progress features or bug reproductions, without needing to spin up a full web server to serve that demo. As an example, consider the following URL: https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml#/demo/capitals_and_countries%23map=0/4.2/180&color=continent Follow that link and, after a short loading screen, you'll find yourself on a page that looks like this: That's Datasette running the new datasette-maplibre plugin, loading up a database of GeoJSON shapes of countries and displaying both a combined map and individual boundary maps in a table. Let's break down that URL to see what it's doing: https://lite.datasette.io/\n  ?install=datasette-maplibre\n  &url=https://.../demo.db\n  &metadata=https://.../metadata.yml\n  #/demo/capitals_and_countries%23map=0/4.2/180&color=continent The ?install=datasette-maplibre installs that additional plugin from PyPI. You can pass &install=... as many times as you like to load more plugins. &url=https://.../demo.db loads that SQLite database from the provided URL. These URLs need to have open CORS headers - I host files like this in Gists , because they provide an easy way to get open CORS headers on a web-hosted file. &metadata=https://.../metadata.yml loads this metadata.yml file . The metadata file adds HTML descriptions to various tables, and to the Datasette homepage. Visit that homepage here for a guided tour of the other features of that plugin, all defined in the metadata file. #/demo/capitals_and_countries%23map=0/4.2/180&color=continent is a fragment hash that turns into a location within Datasette - here it's loading the /demo/capitals_and_countries SQL view, then appending another fragment hash to it ( %23 is a URL-encoded # ) which tells the map plugin to zoom to a certain location and to set the color of the shapes on the map based on the continent column in the data. That URL is doing a lot of work! I wrote more about this trick for building URL-addressable software in URL-addressable Pyodide Python environments last year. The full set of supported URL arguments is described in the Datasette Lite README . I've already started using Datasette Lite as part of the Datasette development process. Here's a recent issue describing a pagination bug - I posted a comment there demonstrating the old, broken behavior and the new fix using links to Datasette Lite: Demo of the bug: https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score - click next and the second page is empty. Here's that same page with the bug fixed (running on 1.0a43): https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score How this works, using service workers Datasette Lite is not a new project. I launched the first version back in 2022 , originally as a bit of a joke (running server-side apps in the browser is pretty funny) but one that quickly started proving its value. The problem with that initial version is that it was a hack . It worked by running Datasette in a Pyodide web worker, simulating requests through that stack, then injecting the resulting HTML back into the top level page using innerHTML . This worked for basic Datasette, but meant that any feature that used JavaScript failed to work, because script tags in innerHTML don't execute, and the web worker tricks it used failed to load additional JavaScript or CSS files. The new version takes a completely different approach based on Service Workers . These allow JavaScript to intercept HTTP requests for new pages and resources and serve them from client-side code instead. Datasette Lite registers a service worker for the entire lite.datasette.io domain. The parent page then creates an iframe that sends requests for Datasette pages to URLs that look like this: /app/aa94e6851595/ # the homepage (HTML)\n/app/aa94e6851595/data/places # a table page (HTML)\n/app/aa94e6851595/-/static/navigation-search.js # (JavaScript)\n/app/aa94e6851595/-/static/app.css # (CSS) Those are regular Datasette URLs, but with a /app/aa94e6851595/ prefix. What's that about? The /app/<session>/ prefix is necessary because of multiple tabs. Consider the URL above, which loads the demo instance with the datasette-maplibre plugin. That URL defines a full, custom Datasette instance. You might have that one running in a tab, then one of my other demo links running in another. The service worker for lite.datasette.io is shared between all of those tabs. If it routed to a single instance of Datasette then every tab would share that underlying instance, no matter what plugins or other settings their URL attempted to configure. Instead, the parent page generates a random session ID and uses it as a prefix for all of the subsequent hidden asset and page loads. The service worker can then use that session ID to route those requests back through the parent page to a web worker running a dedicated Datasette instance for that particular session. (We still need a web worker because Pyodide in a service worker would not be able to maintain state beyond around 30 seconds, depending on the browser. There are a lot of moving parts here!) I had Claude Fable 5.2 generate several SVG diagrams to help explain this. Here's my favorite of those, now embedded in the Datasette Lite README: This system started life back in May as an AI research spike generated using Claude Opus 4.8. It wasn't until November (and Claude Fable 5.2) that I felt familiar enough with how it all works to confidently ship it to production! Bonus feature: pick your version of SQLite I added this feature last night as an off-shoot of investigating a potential bug in SQLite . Datasette is meant to work against any released version of SQLite since 3.25 (released in September 2018). There have been 87 further releases since then. Being able to fire up Datasette against a specific version of SQLite is really useful for demonstrating new SQLite features and debugging weird issues. In the past I've used various tricks to get different SQLite versions running with Python on my Mac, but it's not a trivial process. WebAssembly is perfect for this. I can load up a custom SQLite build entirely in my browser, test it there, then discard it when I close my tab. datasette/pysqlite3-wasm-wheels is my new repository which contains WebAssembly compiled Python wheels for pysqlite3 for 163 different SQLite versions. Each version gets a file with a name like this: pysqlite3-0.6.2-3.54.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl That's for SQLite 3.54.1, the most recent version. Datasette Lite now takes a special ?sqlite= URL parameter, which will accept a version number like 3.54.1 , resolve the path to the corresponding wheel file, then fetch that wheel and install it into the Pyodide environment and configure Datasette to use it. Once I'd built the wheels, I decided to have Claude Fable 5.2 build me https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)\">this bonus tool for comparing a SQL query across any selected versions of SQLite. Here's an example showing how select json_object('a', (select json_array(1))) differs between SQLite 3.54.0 and 3.54.1: This should work for every other Python app, too Nothing about how Datasette Lite works is unique to Datasette. Almost any Python application should be able to pull the same trick - running entirely in the browser using WebAssembly and Pyodide, as a cheap way to provide preview environments, demonstrate features, and recreate bugs. C and Rust extensions used to be a blocker for this kind of thing, but any good coding agent can compile those to Pyodide-compatible WebAssembly now. You can even publish them to PyPI as of PEP 783 in April 2026. One catch is databases. SQLite is no problem at all, but running PostgreSQL or MySQL in WebAssembly, while possible, is still a path less trodden. I'd love to see WebAssembly preview environments like these become a common pattern across the Python ecosystem. Tags: javascript , projects , python , urls , datasette , webassembly , service-workers , pyodide , datasette-lite",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Claude",
-        "Research",
-        "Discovery"
-      ],
-      "score": 30.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "7893a6d91cec804ef41926eaf76b7944b53a58a605ca9ffe585a4cc9a1025ad8",
-      "title": "AI takes a swing at physics' biggest puzzle",
-      "url": "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle",
-      "published": "2026-11-27T11:00:00+00:00",
-      "summary": "PLUS: Give jobs to Nod, the personal agent from n8n",
-      "source": "The Rundown AI",
-      "source_tier": 2,
-      "authority_weight": 20,
-      "is_research": false,
-      "is_aggregator": true,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 28.39,
+      "score": 28.0,
       "tier": "Standard"
     },
     {
@@ -28511,6 +28001,23 @@
         "Discovery"
       ],
       "score": 28.0,
+      "tier": "Standard"
+    },
+    {
+      "id": "7893a6d91cec804ef41926eaf76b7944b53a58a605ca9ffe585a4cc9a1025ad8",
+      "title": "AI takes a swing at physics' biggest puzzle",
+      "url": "https://therundownai.beehiiv.com/p/ai-takes-a-swing-at-physics-biggest-puzzle",
+      "published": "2026-11-27T11:00:00+00:00",
+      "summary": "PLUS: Give jobs to Nod, the personal agent from n8n",
+      "source": "The Rundown AI",
+      "source_tier": 2,
+      "authority_weight": 20,
+      "is_research": false,
+      "is_aggregator": true,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 20.0,
       "tier": "Standard"
     },
     {
