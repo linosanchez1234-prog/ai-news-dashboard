@@ -481,7 +481,149 @@
       "channel_baseline": 22137
     }
   ],
+  "stories": [
+    {
+      "id": "s-26b6a1d268d9",
+      "lead": "26b6a1d268d925a2be1a2bd388b3532954af2298b610fe9000817cac7bde0af4",
+      "members": [
+        "4b5de2f99be8a10b423bb908d6ea7a4aa66ee981d64e85c8faa364b26e6741cb",
+        "26b6a1d268d925a2be1a2bd388b3532954af2298b610fe9000817cac7bde0af4",
+        "68618169d161ae510de906f7f885e161ace61e6bec48c8ecd84751f5434c929e"
+      ],
+      "sources": [
+        "TechCrunch AI",
+        "The Rundown AI",
+        "Wired AI"
+      ],
+      "coverage": 3
+    },
+    {
+      "id": "s-37aaabfdfb87",
+      "lead": "37aaabfdfb8745e68111632f9f8360d477c89077bb3ba5cf073cc901e1e39c88",
+      "members": [
+        "37aaabfdfb8745e68111632f9f8360d477c89077bb3ba5cf073cc901e1e39c88",
+        "0834003b9a9c3910ead5b3a13c2bca700c985de93af94d3ae31c13165ce66f4c"
+      ],
+      "sources": [
+        "TechCrunch AI",
+        "The Verge AI"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "s-10d2162787d2",
+      "lead": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
+      "members": [
+        "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
+        "b09ee60cd6b9e0410a1a535e3dea32b8fc96b750f451cc815958000f68115370"
+      ],
+      "sources": [
+        "Hugging Face Blog",
+        "TechCrunch AI"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "s-c91300a56bac",
+      "lead": "c91300a56bac8f0bf9b5ec9e66a481890ae2c4d4038103ffbc48de1e6a403a7e",
+      "members": [
+        "c187802d395a215b9c9d6559506725c66a3c1fa3928ff4b0ad80fa68522eba78",
+        "c91300a56bac8f0bf9b5ec9e66a481890ae2c4d4038103ffbc48de1e6a403a7e"
+      ],
+      "sources": [
+        "TechCrunch AI",
+        "The Verge AI"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "s-2e598992e77a",
+      "lead": "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
+      "members": [
+        "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
+        "168bf55a76147ee123638fe1e214e0c5fed6889342bce160aec51effff8b8de2"
+      ],
+      "sources": [
+        "Google AI Blog",
+        "The Verge AI"
+      ],
+      "coverage": 2
+    },
+    {
+      "id": "s-4bb78e151bf7",
+      "lead": "4bb78e151bf7b02c6d330d23287ce25b3df30f24013311d17eee73ef612f55ba",
+      "members": [
+        "4bb78e151bf7b02c6d330d23287ce25b3df30f24013311d17eee73ef612f55ba",
+        "ca98abee05b939656fb7dd53b8682e3172e84522bdc1258ed67c42b1c659f91a"
+      ],
+      "sources": [
+        "TechCrunch AI",
+        "The Verge AI"
+      ],
+      "coverage": 2
+    }
+  ],
   "articles": [
+    {
+      "id": "26b6a1d268d925a2be1a2bd388b3532954af2298b610fe9000817cac7bde0af4",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "published": "2026-12-01T17:45:00+00:00",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "source": "TechCrunch AI",
+      "source_tier": 1,
+      "authority_weight": 32,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 57.24,
+      "tier": "Notable",
+      "also_covered_by": [],
+      "story_id": "s-26b6a1d268d9",
+      "coverage": 3
+    },
+    {
+      "id": "37aaabfdfb8745e68111632f9f8360d477c89077bb3ba5cf073cc901e1e39c88",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "published": "2026-12-01T23:45:58+00:00",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "source": "TechCrunch AI",
+      "source_tier": 1,
+      "authority_weight": 32,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 56.32,
+      "tier": "Trending",
+      "also_covered_by": [],
+      "story_id": "s-37aaabfdfb87",
+      "coverage": 2
+    },
+    {
+      "id": "c91300a56bac8f0bf9b5ec9e66a481890ae2c4d4038103ffbc48de1e6a403a7e",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "published": "2026-12-01T20:11:18+00:00",
+      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
+      "source": "TechCrunch AI",
+      "source_tier": 1,
+      "authority_weight": 32,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 54.08,
+      "tier": "Notable",
+      "also_covered_by": [],
+      "story_id": "s-c91300a56bac",
+      "coverage": 2
+    },
     {
       "id": "0834003b9a9c3910ead5b3a13c2bca700c985de93af94d3ae31c13165ce66f4c",
       "title": "Will Congress hunt Jensen Huang for sport?",
@@ -498,7 +640,8 @@
       ],
       "score": 53.97,
       "tier": "Trending",
-      "also_covered_by": []
+      "also_covered_by": [],
+      "story_id": "s-37aaabfdfb87"
     },
     {
       "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
@@ -536,6 +679,26 @@
       "score": 51.34,
       "tier": "Trending",
       "also_covered_by": []
+    },
+    {
+      "id": "4bb78e151bf7b02c6d330d23287ce25b3df30f24013311d17eee73ef612f55ba",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "published": "2026-12-01T15:10:22+00:00",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "source": "TechCrunch AI",
+      "source_tier": 1,
+      "authority_weight": 32,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 50.95,
+      "tier": "Notable",
+      "also_covered_by": [],
+      "story_id": "s-4bb78e151bf7",
+      "coverage": 2
     },
     {
       "id": "a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2",
@@ -613,24 +776,6 @@
       "also_covered_by": []
     },
     {
-      "id": "37aaabfdfb8745e68111632f9f8360d477c89077bb3ba5cf073cc901e1e39c88",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "published": "2026-12-01T23:45:58+00:00",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "source": "TechCrunch AI",
-      "source_tier": 1,
-      "authority_weight": 32,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 48.32,
-      "tier": "Trending",
-      "also_covered_by": []
-    },
-    {
       "id": "e8bc786bcefd719a134dff13300ba64608e113ff455491c6839699f018b2073f",
       "title": "You can now use Claude by talking to your Apple Watch",
       "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
@@ -702,7 +847,8 @@
       ],
       "score": 46.49,
       "tier": "Trending",
-      "also_covered_by": []
+      "also_covered_by": [],
+      "story_id": "s-10d2162787d2"
     },
     {
       "id": "62e8e92eeec2c78afa97ca4faae7d17364d5c795b40764c61b06dd40a65d331e",
@@ -724,6 +870,26 @@
       "also_covered_by": []
     },
     {
+      "id": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published": "2026-11-30T22:15:02+00:00",
+      "summary": "",
+      "source": "Hugging Face Blog",
+      "source_tier": 2,
+      "authority_weight": 38,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Open Source"
+      ],
+      "score": 46.37,
+      "tier": "Standard",
+      "also_covered_by": [],
+      "story_id": "s-10d2162787d2",
+      "coverage": 2
+    },
+    {
       "id": "1f757ccfb01c7136447a62111766f4c590e6bb6bb1c8d95cf81995509be221a7",
       "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
       "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
@@ -743,22 +909,24 @@
       "also_covered_by": []
     },
     {
-      "id": "c91300a56bac8f0bf9b5ec9e66a481890ae2c4d4038103ffbc48de1e6a403a7e",
-      "title": "Meta’s Muse Charm is officially on sale",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "published": "2026-12-01T20:11:18+00:00",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-      "source": "TechCrunch AI",
-      "source_tier": 1,
-      "authority_weight": 32,
+      "id": "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published": "2026-11-30T15:00:00+00:00",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "source": "Google AI Blog",
+      "source_tier": 3,
+      "authority_weight": 38,
       "is_research": false,
       "is_aggregator": false,
       "categories": [
-        "Discovery"
+        "Gemini"
       ],
-      "score": 46.08,
-      "tier": "Notable",
-      "also_covered_by": []
+      "score": 46.0,
+      "tier": "Standard",
+      "also_covered_by": [],
+      "story_id": "s-2e598992e77a",
+      "coverage": 2
     },
     {
       "id": "5e0ab50437b6d30a320c38a4c400136cc3324319a1c11e584f3f8e32e1696db5",
@@ -812,7 +980,8 @@
       ],
       "score": 45.38,
       "tier": "Notable",
-      "also_covered_by": []
+      "also_covered_by": [],
+      "story_id": "s-2e598992e77a"
     },
     {
       "id": "12da4fca64b00dc6b5708213b8c98c61777b1d152b18e0dca5b385bb359f6ddc",
@@ -885,24 +1054,6 @@
         "Discovery"
       ],
       "score": 44.59,
-      "tier": "Notable",
-      "also_covered_by": []
-    },
-    {
-      "id": "26b6a1d268d925a2be1a2bd388b3532954af2298b610fe9000817cac7bde0af4",
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "published": "2026-12-01T17:45:00+00:00",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "source": "TechCrunch AI",
-      "source_tier": 1,
-      "authority_weight": 32,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 44.56,
       "tier": "Notable",
       "also_covered_by": []
     },
@@ -1035,24 +1186,6 @@
       "also_covered_by": []
     },
     {
-      "id": "4bb78e151bf7b02c6d330d23287ce25b3df30f24013311d17eee73ef612f55ba",
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "published": "2026-12-01T15:10:22+00:00",
-      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "source": "TechCrunch AI",
-      "source_tier": 1,
-      "authority_weight": 32,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 42.95,
-      "tier": "Notable",
-      "also_covered_by": []
-    },
-    {
       "id": "68618169d161ae510de906f7f885e161ace61e6bec48c8ecd84751f5434c929e",
       "title": "Amazon, the open-weight AI lab",
       "url": "https://therundownai.beehiiv.com/p/amazon-the-open-weight-ai-lab",
@@ -1068,7 +1201,8 @@
       ],
       "score": 42.72,
       "tier": "Notable",
-      "also_covered_by": []
+      "also_covered_by": [],
+      "story_id": "s-26b6a1d268d9"
     },
     {
       "id": "c187802d395a215b9c9d6559506725c66a3c1fa3928ff4b0ad80fa68522eba78",
@@ -1086,7 +1220,8 @@
       ],
       "score": 42.45,
       "tier": "Notable",
-      "also_covered_by": []
+      "also_covered_by": [],
+      "story_id": "s-c91300a56bac"
     },
     {
       "id": "5de8fbde8b6da086e6b97497c11851d275117d7b8f8882ef51e8b93032ae517a",
@@ -1158,7 +1293,8 @@
       ],
       "score": 41.07,
       "tier": "Notable",
-      "also_covered_by": []
+      "also_covered_by": [],
+      "story_id": "s-4bb78e151bf7"
     },
     {
       "id": "1c8a7979f7d76820afc09da9f2d3ac5febac55df606c49a9b9dc3010f4f3da69",
@@ -1194,7 +1330,8 @@
       ],
       "score": 40.46,
       "tier": "Notable",
-      "also_covered_by": []
+      "also_covered_by": [],
+      "story_id": "s-26b6a1d268d9"
     },
     {
       "id": "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1",
@@ -1636,24 +1773,6 @@
       "also_covered_by": []
     },
     {
-      "id": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "published": "2026-11-30T22:15:02+00:00",
-      "summary": "",
-      "source": "Hugging Face Blog",
-      "source_tier": 2,
-      "authority_weight": 38,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Open Source"
-      ],
-      "score": 38.37,
-      "tier": "Standard",
-      "also_covered_by": []
-    },
-    {
       "id": "64b7fe58d76266f6c2b9dd4311212856f365f341c7288c179b5ae4ed9bcc5c6d",
       "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
       "url": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
@@ -1702,24 +1821,6 @@
       "is_aggregator": false,
       "categories": [
         "Open Source"
-      ],
-      "score": 38.0,
-      "tier": "Standard",
-      "also_covered_by": []
-    },
-    {
-      "id": "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "published": "2026-11-30T15:00:00+00:00",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "source": "Google AI Blog",
-      "source_tier": 3,
-      "authority_weight": 38,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Gemini"
       ],
       "score": 38.0,
       "tier": "Standard",

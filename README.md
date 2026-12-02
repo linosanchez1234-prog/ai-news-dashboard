@@ -9,6 +9,9 @@ A daily AI news dashboard that auto-updates every morning via GitHub Actions. Re
 - **Relevance scoring**: source authority + recency (48h decay) + cross-outlet coverage bonus (same-outlet and arXiv cross-list matches ignored); research papers count at half weight
 - **Three tabs**: All (briefing), Labs (every official lab post), Saved
 - **Briefing view**: Top stories (last 48h, one per source, at most one lab post, unopened first), lab posts from the last 48h, news by day (max 2 per source per day), research papers collapsed
+- **Story grouping**: articles covering the same story across outlets are grouped (TF-IDF on title + summary, no paid APIs); the lead is the lab's own post when there is one, others sit under "More coverage", and coverage boosts ranking
+- **Why it matters / Angle**: one-line Axios-style context plus an angle for building and selling AI services, generated once a day with GitHub Models' free tier (needs `models: read` in the workflow; skipped silently otherwise)
+- **Learns your sources**: sources you open or save rank slightly higher within each day (stored on your device, fades over 30 days)
 - **Watch**: best YouTube video per lens (Selling / Building / Frontier) from 10 curated channels, ranked by views relative to each channel's usual (Shorts, paid-promotion outliers and off-topic videos filtered). Channels live in `video_channels` in `scripts/feeds_config.yaml`
 - **New since last visit**: count in the header and a New badge; opening a story marks it read
 - **Feed health**: "N feeds down" in the header lists feeds that errored or returned nothing

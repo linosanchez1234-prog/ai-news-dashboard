@@ -17,6 +17,8 @@
   // --- State ---
   let allArticles = [];
   let videos = [];
+  let storyById = new Map();   // story id -> {lead, members, sources, coverage}
+  let hiddenIds = new Set();   // non-lead members: shown inside their story, not as separate cards
   let videosOpen = false;
   let byId = new Map();
   let lastUpdated = null;
@@ -61,6 +63,25 @@
   let savedSet = new Set(lsGet('saved', []));
   const saveRead = () => lsSet('read', [...readSet].slice(-2000));
   const saveSaved = () => lsSet('saved', [...savedSet]);
+
+  // --- Light personalization (CondenseIt-style, no AI): sources you open or save rank a bit
+  // higher within each day. Counts halve every 30 days so old habits fade.
+  let affinity = lsGet('affinity', { at: Date.now(), n: {} });
+  (function decay() {
+    const halfLives = (Date.now() - (affinity.at || Date.now())) / (30 * 86400000);
+    if (halfLives > 0.1) {
+      const f = Math.pow(0.5, halfLives);
+      Object.keys(affinity.n).forEach(k => { affinity.n[k] *= f; if (affinity.n[k] < 0.05) delete affinity.n[k]; });
+      affinity.at = Date.now();
+      lsSet('affinity', affinity);
+    }
+  })();
+  function bumpAffinity(source, w) {
+    if (!source) return;
+    affinity.n[source] = (affinity.n[source] || 0) + w;
+    lsSet('affinity', affinity);
+  }
+  const affinityBoost = (a) => 4 * Math.log2(1 + (affinity.n[a.source] || 0));
 
   // --- Theme ---
   function initTheme() {
@@ -115,6 +136,9 @@
       lastUpdated = data.last_updated;
       feedsFailed = data.feeds_failed || [];
       videos = (data.videos || []).filter(v => v.id && v.url);
+      storyById = new Map((data.stories || []).map(st => [st.id, st]));
+      hiddenIds = new Set();
+      storyById.forEach(st => st.members.forEach(m => { if (m !== st.lead) hiddenIds.add(m); }));
       startVisit(allArticles.map(a => a.id));
       loadingState.hidden = true;
       render();
@@ -153,7 +177,7 @@
   function pickTop() {
     const pool = (hours) => {
       const cutoff = Date.now() - hours * 3600000;
-      return allArticles.filter(a => !a.is_research && !a.is_aggregator && new Date(a.published).getTime() >= cutoff);
+      return allArticles.filter(a => !a.is_research && !a.is_aggregator && !hiddenIds.has(a.id) && new Date(a.published).getTime() >= cutoff);
     };
     let cands = pool(48);
     if (cands.length < 3) cands = pool(24 * 7);
@@ -182,8 +206,9 @@
           <span class="takeaway-num">${i + 1}</span>
           <span class="takeaway-source">${avatarHTML(a, 'sm')}<span class="takeaway-source-name">${escText(shortSource(a.source))}</span>${a.is_official ? '<span class="official-badge">Lab</span>' : ''}${isNew(a) ? '<span class="new-badge">New</span>' : ''}</span>
           <span class="takeaway-title">${escText(a.title)}</span>
-          ${blurb ? `<span class="takeaway-blurb">${escText(blurb)}</span>` : ''}
-          <span class="takeaway-meta">${getTimeAgo(a.published)}${a.also_covered_by?.length ? ` · also in ${escText(a.also_covered_by.slice(0, 2).join(', '))}` : ''}</span>
+          ${a.why ? `<span class="takeaway-why"><b>Why it matters:</b> ${escText(a.why)}</span>` : blurb ? `<span class="takeaway-blurb">${escText(blurb)}</span>` : ''}
+          ${a.angle ? `<span class="takeaway-angle"><b>Angle:</b> ${escText(a.angle)}</span>` : ''}
+          <span class="takeaway-meta">${getTimeAgo(a.published)}${storyOf(a) ? ` · <span class="coverage">${storyOf(a).coverage} outlets</span>` : ''}</span>
         </a>
       </li>`;
     }).join('');
@@ -223,14 +248,18 @@
     resultInfo.hidden = true;
     emptyState.hidden = true;
     const topIds = new Set(lastTop.map(a => a.id));
-    const rest = allArticles.filter(a => !topIds.has(a.id));
+    const rest = allArticles.filter(a => !topIds.has(a.id) && !hiddenIds.has(a.id));
     const labsCutoff = Date.now() - LABS_WINDOW_H * 3600000;
     const allLabs = rest.filter(a => a.is_official);
     const labs = allLabs.filter(a => new Date(a.published).getTime() >= labsCutoff).sort(byRecent);
 
     // News: newest first, at most N per source per day so one prolific blog can't dominate.
     const perDay = new Map();
-    const news = rest.filter(a => !a.is_official && !a.is_research).sort(byRecent).filter(a => {
+    // Within each day: coverage/score plus a small boost for sources you open.
+    const dayKey = (a) => new Date(a.published).toDateString();
+    const news = rest.filter(a => !a.is_official && !a.is_research)
+      .sort((x, y) => (new Date(dayKey(y)) - new Date(dayKey(x))) || ((y.score || 0) + affinityBoost(y)) - ((x.score || 0) + affinityBoost(x)))
+      .filter(a => {
       const key = `${a.source}|${dayLabel(a.published)}`;
       const n = (perDay.get(key) || 0) + 1;
       perDay.set(key, n);
@@ -345,6 +374,7 @@
         return terms.every(t => hay.includes(t));
       });
     }
+    if (!query) items = items.filter(a => !hiddenIds.has(a.id));
     items = [...items].sort(byRecent);
 
     const label = currentTab === 'labs' ? 'lab posts' : currentTab === 'saved' ? 'saved' : 'results';
@@ -391,6 +421,8 @@
     return `<span class="avatar ${size}" style="background:${bg}" aria-hidden="true">${escText(initials)}</span>`;
   }
 
+  function storyOf(a) { return a.story_id ? storyById.get(a.story_id) : null; }
+
   function cleanSummary(a) {
     return (a.summary || '').replace(/^arXiv:\S+\s+Announce Type:\s*\w+\s*Abstract:\s*/i, '').replace(/\s+/g, ' ').trim();
   }
@@ -431,8 +463,10 @@
     }
 
     const preview = firstSentence(a.summary, 200, a.title);
-    // Only offer "expand" when the full summary says meaningfully more than the preview.
-    const expandable = summary.length - preview.length >= EXPAND_MIN_EXTRA_CHARS;
+    const story = storyOf(a);
+    const others = story ? story.members.filter(m => m !== a.id).map(m => byId.get(m)).filter(Boolean) : [];
+    // Expand when there's more to see: a longer summary, or other outlets' coverage.
+    const expandable = others.length > 0 || summary.length - preview.length >= EXPAND_MIN_EXTRA_CHARS;
     const covered = a.also_covered_by || [];
 
     return `
@@ -444,12 +478,16 @@
             <span>·</span><span>${getTimeAgo(a.published)}</span>
             ${fresh ? '<span class="new-badge">New</span>' : ''}
             ${a.is_official ? '<span class="official-badge">Lab</span>' : ''}
+            ${story ? `<span class="coverage-badge" title="${escAttr(story.sources.join(', '))}">${story.coverage} outlets</span>` : ''}
           </div>
           <a class="card-title" href="${escAttr(a.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(a.id)}" tabindex="-1">${escText(a.title)}</a>
-          ${preview ? `<div class="card-preview">${escText(preview)}</div>` : ''}
+          ${a.why ? `<div class="card-why"><b>Why it matters:</b> ${escText(a.why)}</div>` : preview ? `<div class="card-preview">${escText(preview)}</div>` : ''}
+          ${a.angle ? `<div class="card-angle"><b>Angle:</b> ${escText(a.angle)}</div>` : ''}
           ${covered.length ? `<div class="card-covered">Also in ${escText(covered.slice(0, 3).join(', '))}${covered.length > 3 ? ` +${covered.length - 3}` : ''}</div>` : ''}
           ${expandable ? `<div class="card-expanded" hidden>
-            <p>${escText(summary)}</p>
+            ${summary.length - preview.length >= EXPAND_MIN_EXTRA_CHARS || a.why ? `<p>${escText(summary)}</p>` : ''}
+            ${others.length ? `<div class="more-coverage"><span class="more-label">More coverage</span>${others.map(o => `
+              <a href="${escAttr(o.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(o.id)}">${avatarHTML(o, 'sm')}<span><b>${escText(shortSource(o.source))}</b> ${escText(o.title)}</span></a>`).join('')}</div>` : ''}
             <a class="btn-read" href="${escAttr(a.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(a.id)}">Read article ↗</a>
           </div>` : ''}
         </div>
@@ -463,6 +501,7 @@
   // --- Interaction ---
   function markRead(id) {
     if (!id || readSet.has(id)) return;
+    bumpAffinity(byId.get(id)?.source, 1);
     readSet.add(id);
     saveRead();
     document.querySelectorAll(`.article-card[data-id="${CSS.escape(id)}"]`).forEach(c => c.classList.add('read'));
@@ -493,7 +532,7 @@
   }
 
   function toggleSave(id, btn) {
-    if (savedSet.has(id)) savedSet.delete(id); else savedSet.add(id);
+    if (savedSet.has(id)) savedSet.delete(id); else { savedSet.add(id); bumpAffinity(byId.get(id)?.source, 2); }
     saveSaved();
     const on = savedSet.has(id);
     document.querySelectorAll(`[data-save="${CSS.escape(id)}"]`).forEach(b => {

@@ -537,3 +537,24 @@ body { padding-bottom: env(safe-area-inset-bottom); }
   .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .section-note { display: none; }
 }
+
+/* ===== Stories: coverage, Why it matters, Angle, More coverage ===== */
+.coverage-badge, .coverage {
+  font-size: 0.68rem; font-weight: 700; color: var(--notable-text); background: var(--notable-bg);
+  padding: 1px 6px; border-radius: var(--radius-sm); white-space: nowrap;
+}
+.coverage { font-size: 0.72rem; }
+.card-why, .card-angle, .takeaway-why, .takeaway-angle {
+  font-size: 0.86rem; line-height: 1.45; color: var(--text-muted); margin-top: 4px;
+}
+.card-why b, .takeaway-why b { color: var(--text); font-weight: 700; }
+.card-angle b, .takeaway-angle b { color: var(--accent); font-weight: 700; }
+.takeaway-why, .takeaway-angle { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.more-coverage { display: grid; gap: 6px; margin-top: 10px; }
+.more-label { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); }
+.more-coverage a {
+  display: flex; gap: 8px; align-items: flex-start; text-decoration: none; color: var(--text);
+  font-size: 0.85rem; line-height: 1.35; padding: 6px 8px; border-radius: 8px; background: var(--bg);
+}
+.more-coverage a:hover { background: var(--bg-card-hover); }
+.more-coverage .avatar.sm { margin-top: 1px; }

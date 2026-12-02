@@ -6,14 +6,14 @@
 // HTTP cache could stretch that over several reloads.
 //
 // When shell files change: bump VERSION here and ?v= in index.html.
-const VERSION = 'v5';
+const VERSION = 'v6';
 const SHELL_CACHE = `ainews-shell-${VERSION}`;
 const DATA_CACHE = 'ainews-data';
 const SHELL = [
   './',
   'index.html',
-  'assets/style.css?v=5',
-  'assets/app.js?v=5',
+  'assets/style.css?v=6',
+  'assets/app.js?v=6',
   'manifest.webmanifest',
   'assets/icons/icon-192.png',
   'assets/icons/apple-touch-icon.png',

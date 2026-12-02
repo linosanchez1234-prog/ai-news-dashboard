@@ -10,6 +10,7 @@ Usage:
 """
 
 import concurrent.futures
+import math
 import hashlib
 import json
 import os
@@ -201,6 +202,19 @@ def parse_published_date(entry):
             except Exception:
                 continue
     return datetime.now(timezone.utc).isoformat()
+
+
+def apply_story_boost(articles, stories):
+    """Coverage is the strongest signal of importance (Techmeme, Google News):
+    the lead of a story covered by N independent outlets gets +8*log2(N)."""
+    by_id = {a["id"]: a for a in articles}
+    for s in stories:
+        lead = by_id.get(s["lead"])
+        if lead:
+            lead["score"] = round(lead.get("score", 0) + 8 * math.log2(max(s["coverage"], 1)), 2)
+            lead["coverage"] = s["coverage"]
+    articles.sort(key=lambda a: a.get("score", 0), reverse=True)
+    return articles
 
 
 def clean_coverage(articles):
@@ -434,7 +448,7 @@ def feed_failures(health):
     return failed
 
 
-def write_latest_json(articles, health=None, videos=None, videos_failed=None):
+def write_latest_json(articles, health=None, videos=None, videos_failed=None, stories=None):
     """Write articles to docs/data/latest.json."""
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -444,6 +458,7 @@ def write_latest_json(articles, health=None, videos=None, videos_failed=None):
         "article_count": len(articles),
         "feeds_failed": feed_failures(health) + list(videos_failed or []),
         "videos": videos or [],
+        "stories": stories or [],
         "articles": articles,
     }
 
@@ -597,10 +612,27 @@ def main():
 
     # 7. Score and assign tiers
     all_articles = score_articles(all_articles)
+
+    # 7a. Group same-story coverage across outlets; boost the lead by coverage
+    stories = []
+    try:
+        from cluster import build_stories
+        stories = build_stories(all_articles)
+        apply_story_boost(all_articles, stories)
+        print(f"[stories] {len(stories)} multi-source stories")
+    except Exception as exc:
+        print(f"[stories] skipped: {exc}")
     tier_counts = {}
     for a in all_articles:
         tier_counts[a.get("tier", "Unknown")] = tier_counts.get(a.get("tier", "Unknown"), 0) + 1
     print(f"[score] Tier distribution: {tier_counts}")
+
+    # 7a2. "Why it matters" / "Angle" lines via GitHub Models (free tier, optional)
+    try:
+        import enrich
+        enrich.apply(all_articles, enrich.enrich(all_articles))
+    except Exception as exc:
+        print(f"[enrich] skipped: {exc}")
 
     # 7b. Videos for the "Watch" section (never allowed to break the news run)
     videos, videos_failed = [], []
@@ -612,7 +644,7 @@ def main():
         print(f"[videos] skipped: {exc}")
 
     # 8. Write output
-    write_latest_json(all_articles, updated_health, videos, videos_failed)
+    write_latest_json(all_articles, updated_health, videos, videos_failed, stories)
     write_archive(all_articles)
 
     # 9. Prune old archive files
