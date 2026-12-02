@@ -19,6 +19,8 @@
   let focusIndex = -1;
   let showCount = DEFAULT_SHOW;
   let schemaVersion = null;
+  let lastTop = [];                       // Top 3 shown in the banner, excluded from sections
+  const sectionLimits = { news: 12, research: 5 };
 
   // --- DOM refs ---
   const $ = (sel) => document.querySelector(sel);
@@ -283,6 +285,7 @@
   // Official lab posts get a boost so a lab launch outranks coverage of it.
   function renderTakeaways(query) {
     const show = currentTab === 'all' && !query;
+    lastTop = [];
     if (!show) { takeawaysEl.style.display = 'none'; return; }
 
     const pick = (hours) => {
@@ -304,22 +307,122 @@
       top.push(a);
       if (top.length === 3) break;
     }
+    lastTop = top;
     if (!top.length) { takeawaysEl.style.display = 'none'; return; }
 
-    takeawaysList.innerHTML = top.map(a => {
-      const first = (a.summary || '').split(/(?<=[.!?])\s+/)[0] || '';
-      const blurb = first.length > 180 ? first.slice(0, 177).replace(/\s+\S*$/, '') + '\u2026' : first;
-      return `<li>
-        <a href="${escAttr(a.url)}" target="_blank" rel="noopener noreferrer">${escText(a.title)}</a>
-        <span class="takeaway-meta">${escText(a.source)}${a.is_official ? ' \u00b7 Official Lab' : ''} \u00b7 ${getTimeAgo(a.published)}</span>
-        ${blurb ? `<span class="takeaway-blurb">${escText(blurb)}</span>` : ''}
-      </li>`;
-    }).join('');
+    takeawaysList.innerHTML = top.map((a, i) => `
+      <li class="takeaway">
+        <a class="takeaway-link" href="${escAttr(a.url)}" target="_blank" rel="noopener noreferrer">
+          <span class="takeaway-num">${i + 1}</span>
+          <span class="takeaway-source">${avatarHTML(a, 'sm')}<span class="takeaway-source-name">${escText(shortSource(a.source))}</span>${a.is_official ? '<span class="official-badge">Official</span>' : ''}</span>
+          <span class="takeaway-title">${escText(a.title)}</span>
+          ${firstSentence(a.summary, 150, a.title) ? `<span class="takeaway-blurb">${escText(firstSentence(a.summary, 150, a.title))}</span>` : ''}
+          <span class="takeaway-meta">${getTimeAgo(a.published)}</span>
+        </a>
+      </li>`).join('');
     takeawaysEl.style.display = 'block';
   }
 
   // --- Render Articles ---
-  function renderArticles(articles) {
+  // Default view: sectioned briefing instead of one long list.
+  function isBriefing() {
+    return currentTab === 'all' && !searchInput.value.trim() && sortSelect.value === 'discussed';
+  }
+
+  function sectionHead(title, count, extra = '') {
+    return `<div class="section-head"><h2>${title}</h2><span class="section-count">${count}</span>${extra}</div>`;
+  }
+
+  function dayLabel(iso) {
+    const d = new Date(iso); const now = new Date();
+    const start = (x) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+    const days = Math.round((start(now) - start(d)) / 86400000);
+    if (days <= 0) return 'Today';
+    if (days === 1) return 'Yesterday';
+    if (days < 7) return d.toLocaleDateString(undefined, { weekday: 'long' });
+    return d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
+  }
+
+  function renderBriefing(articles) {
+    discoverySection.style.display = 'none';
+    articleList.style.display = 'block';
+    showMoreWrap.style.display = 'none';
+    const topIds = new Set(lastTop.map(a => a.id));
+    const rest = articles.filter(a => !topIds.has(a.id));
+    const byRecent = (x, y) => new Date(y.published) - new Date(x.published);
+    const labs = rest.filter(a => a.is_official).sort(byRecent);
+    const news = rest.filter(a => !a.is_official && !a.is_research).sort(byRecent);
+    const research = rest.filter(a => a.is_research).sort((x, y) => (y.score || 0) - (x.score || 0));
+
+    if (!articles.length) { renderArticles([], true); return; }
+    emptyState.style.display = 'none';
+    articleCountEl.textContent = `${articles.length} stories`;
+
+    let i = 0;
+    let html = '';
+    if (labs.length) {
+      html += `<section class="feed-section labs-section">${sectionHead('From the labs', labs.length,
+        labs.length > 5 ? '<button class="section-link" data-goto="official">See all \u2192</button>' : '')}
+        ${labs.slice(0, 5).map(a => cardHTML(a, i++)).join('')}</section>`;
+    }
+    if (news.length) {
+      let lastDay = '';
+      const shown = news.slice(0, sectionLimits.news);
+      html += `<section class="feed-section">${sectionHead('In the news', news.length)}`;
+      shown.forEach(a => {
+        const day = dayLabel(a.published);
+        if (day !== lastDay) { html += `<div class="day-label">${day}</div>`; lastDay = day; }
+        html += cardHTML(a, i++);
+      });
+      if (news.length > shown.length) html += `<button class="btn-more" data-more="news">Show ${Math.min(12, news.length - shown.length)} more</button>`;
+      html += '</section>';
+    }
+    if (research.length) {
+      const shown = research.slice(0, sectionLimits.research);
+      html += `<section class="feed-section">${sectionHead('Research papers', research.length)}
+        <div class="compact-list">${shown.map(a => cardHTML(a, i++)).join('')}</div>
+        ${research.length > shown.length ? `<button class="btn-more" data-more="research">Show all ${research.length}</button>` : ''}
+      </section>`;
+    }
+    articleList.innerHTML = html;
+    attachCardEvents();
+  }
+
+  articleList.addEventListener('click', (e) => {
+    const more = e.target.closest('[data-more]');
+    if (more) {
+      const key = more.dataset.more;
+      sectionLimits[key] = key === 'research' ? Infinity : sectionLimits[key] + 12;
+      renderBriefing(filteredArticles);
+      return;
+    }
+    const go = e.target.closest('[data-goto]');
+    if (go) {
+      const tab = document.querySelector(`.tab-btn[data-tab="${go.dataset.goto}"]`);
+      if (tab) { tab.click(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    }
+  });
+
+  function attachCardEvents() {
+    articleList.querySelectorAll('.article-card').forEach((el, i) => {
+      el.addEventListener('click', (e) => {
+        if (e.target.closest('.card-actions') || e.target.closest('.btn-read')) return;
+        toggleExpand(i);
+      });
+    });
+    articleList.querySelectorAll('.btn-save').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const id = btn.dataset.id;
+        if (savedSet.has(id)) { savedSet.delete(id); btn.classList.remove('saved'); btn.textContent = '\u2606'; }
+        else { savedSet.add(id); btn.classList.add('saved'); btn.textContent = '\u2605'; }
+        saveSavedState();
+      });
+    });
+  }
+
+  function renderArticles(articles, forceFlat = false) {
+    if (!forceFlat && isBriefing() && articles.length) { renderBriefing(articles); return; }
     discoverySection.style.display = 'none';
     articleList.style.display = 'block';
 
@@ -341,59 +444,95 @@
     articleList.innerHTML = visible.map((a, i) => cardHTML(a, i)).join('');
     showMoreWrap.style.display = articles.length > showCount ? 'block' : 'none';
 
-    // Attach events
-    articleList.querySelectorAll('.article-card').forEach((el, i) => {
-      el.addEventListener('click', (e) => {
-        if (e.target.closest('.card-actions')) return;
-        toggleExpand(i);
-      });
-    });
+    attachCardEvents();
+  }
 
-    articleList.querySelectorAll('.btn-save').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const id = btn.dataset.id;
-        if (savedSet.has(id)) { savedSet.delete(id); btn.classList.remove('saved'); btn.textContent = '\u2606'; }
-        else { savedSet.add(id); btn.classList.add('saved'); btn.textContent = '\u2605'; }
-        saveSavedState();
-      });
-    });
-
-    articleList.querySelectorAll('.btn-open').forEach(btn => {
-      btn.addEventListener('click', (e) => e.stopPropagation());
-    });
+  // --- Source identity: colored initials so sources are recognizable at a glance ---
+  const SOURCE_INITIALS = {
+    'OpenAI Blog': 'OA', 'Anthropic Blog': 'A', 'Google DeepMind': 'DM', 'Google AI Blog': 'G',
+    'Meta AI Blog': 'M', 'TechCrunch AI': 'TC', 'The Verge AI': 'V', 'MIT Tech Review': 'MIT',
+    'Wired AI': 'W', 'Ars Technica': 'Ars', 'VentureBeat AI': 'VB', 'Hugging Face Blog': 'HF',
+    'Simon Willison': 'SW', 'The Rundown AI': 'R', "Ben's Bites": 'BB', 'Hacker News AI': 'HN',
+  };
+  // Fixed, well-separated colors for known sources; others get a hashed hue.
+  const SOURCE_COLORS = {
+    'OpenAI Blog': '#10a37f', 'Anthropic Blog': '#c2603d', 'Google DeepMind': '#0b7f86', 'Google AI Blog': '#1a73e8',
+    'Meta AI Blog': '#0866ff', 'TechCrunch AI': '#0a8a00', 'The Verge AI': '#5b21ff', 'MIT Tech Review': '#a31f34',
+    'Wired AI': '#1f1f1f', 'Ars Technica': '#e8590c', 'VentureBeat AI': '#7c2d12', 'Hugging Face Blog': '#d97706',
+    'Simon Willison': '#475569', 'The Rundown AI': '#db2777', "Ben's Bites": '#9333ea', 'Hacker News AI': '#f97316',
+  };
+  function shortSource(name) { return (name || '').replace(/\s+(Blog|AI)$/i, '') || name; }
+  function sourceHue(name) {
+    let h = 0; for (const c of name || '') h = (h * 31 + c.charCodeAt(0)) % 360; return h;
+  }
+  function avatarHTML(a, size = '') {
+    const name = a.source || '';
+    const initials = SOURCE_INITIALS[name] || name.split(/\s+/).slice(0, 2).map(w => w[0]).join('').toUpperCase();
+    const bg = SOURCE_COLORS[name] || `hsl(${sourceHue(name)} 50% 42%)`;
+    return `<span class="avatar ${size}" style="background:${bg}" aria-hidden="true">${escText(initials)}</span>`;
+  }
+  function firstSentence(text, max = 200, title = '') {
+    let t = (text || '').replace(/\s+/g, ' ').trim();
+    if (!t || /^arXiv:/i.test(t)) return '';
+    if (/^(portrait|photo|image|illustration|screenshot) of\b/i.test(t)) return ''; // image alt text
+    t = t.replace(/^(release|news|update):\s*/i, '');
+    const tl = (title || '').trim().toLowerCase();
+    if (tl && t.toLowerCase().startsWith(tl)) t = t.slice(tl.length).replace(/^[\s:.\-\u2013\u2014]+/, '');
+    if (!t) return '';
+    const first = t.split(/(?<=[.!?])\s+/)[0];
+    return first.length > max ? first.slice(0, max - 3).replace(/\s+\S*$/, '') + '\u2026' : first;
   }
 
   function cardHTML(article, index) {
     const isRead = readSet.has(article.id);
     const isSaved = savedSet.has(article.id);
     const timeAgo = getTimeAgo(article.published);
-    const tierClass = article.tier === 'trending' ? 'tier-trending' : article.tier === 'notable' ? 'tier-notable' : '';
-    const tierLabel = article.tier === 'trending' ? 'Trending' : article.tier === 'notable' ? 'Notable' : '';
-    const cats = (article.categories || []).map(c => `<span class="tag">#${c.toLowerCase().replace(/\s/g,'-')}</span>`).join(' ');
-    const covered = (article.also_covered_by || []).length > 0
-      ? `<div class="also-covered">Also covered by: ${article.also_covered_by.join(', ')}</div>` : '';
+    const tier = (article.tier || '').toLowerCase();
+    const showTier = !article.is_research && tier === 'trending'; // "Notable" was on nearly every card
+    const covered = (article.also_covered_by || []);
+    const cats = (article.categories || []).map(c => `<span class="tag">#${escText(c.toLowerCase().replace(/\s/g, '-'))}</span>`).join(' ');
+    const preview = article.is_research ? '' : firstSentence(article.summary, 200, article.title);
 
-    return `
-      <div class="article-card${isRead ? ' read' : ''}" data-index="${index}" data-id="${article.id}">
-        <div class="card-header">
-          <span class="source-badge">${escText(article.source)}</span>
+    if (article.is_research) {
+      return `
+      <div class="article-card compact${isRead ? ' read' : ''}" data-index="${index}" data-id="${article.id}">
+        <div class="compact-row">
           <span class="card-title">${escText(article.title)}</span>
-        </div>
-        <div class="card-meta">
-          ${article.is_official ? '<span class="official-badge">Official Lab</span>' : ''}
-          <span>${timeAgo}</span>
-          ${tierLabel ? `<span class="tier-badge ${tierClass}">${tierLabel}</span>` : ''}
-          ${cats}
           <span class="card-actions">
             <button class="btn-save${isSaved ? ' saved' : ''}" data-id="${article.id}" title="Save">${isSaved ? '\u2605' : '\u2606'}</button>
-            <a class="btn-open" href="${escAttr(article.url)}" target="_blank" rel="noopener noreferrer" title="Open">&#8599;</a>
           </span>
         </div>
+        <div class="card-meta"><span>${escText(article.source)}</span><span>\u00b7</span><span>${timeAgo}</span></div>
         <div class="card-expanded" style="display:none;">
-          <p>${escText(article.summary || 'No summary available.')}</p>
-          ${covered}
+          <p>${escText((article.summary || 'No summary available.').replace(/^arXiv:\S+\s+Announce Type:\s*\w+\s*Abstract:\s*/i, ''))}</p>
+          <a class="btn-read" href="${escAttr(article.url)}" target="_blank" rel="noopener noreferrer">Read paper \u2197</a>
         </div>
+      </div>`;
+    }
+
+    return `
+      <div class="article-card${isRead ? ' read' : ''}${article.is_official ? ' is-official' : ''}" data-index="${index}" data-id="${article.id}">
+        ${avatarHTML(article)}
+        <div class="card-body">
+          <div class="card-meta top">
+            <span class="card-source">${escText(shortSource(article.source))}</span>
+            <span>\u00b7</span><span>${timeAgo}</span>
+            ${article.is_official ? '<span class="official-badge">Official Lab</span>' : ''}
+            ${showTier ? '<span class="tier-badge tier-trending">Trending</span>' : ''}
+          </div>
+          <div class="card-title">${escText(article.title)}</div>
+          ${preview ? `<div class="card-preview">${escText(preview)}</div>` : ''}
+          ${covered.length ? `<div class="card-covered">Also in ${escText(covered.slice(0, 3).join(', '))}${covered.length > 3 ? ` +${covered.length - 3}` : ''}</div>` : ''}
+          <div class="card-expanded" style="display:none;">
+            <p>${escText(article.summary || 'No summary available.')}</p>
+            ${cats ? `<div class="card-tags">${cats}</div>` : ''}
+            <a class="btn-read" href="${escAttr(article.url)}" target="_blank" rel="noopener noreferrer">Read article \u2197</a>
+          </div>
+        </div>
+        <span class="card-actions">
+          <button class="btn-save${isSaved ? ' saved' : ''}" data-id="${article.id}" title="Save">${isSaved ? '\u2605' : '\u2606'}</button>
+          <a class="btn-open" href="${escAttr(article.url)}" target="_blank" rel="noopener noreferrer" title="Open" aria-label="Open article">&#8599;</a>
+        </span>
       </div>`;
   }
 
@@ -404,6 +543,7 @@
       if (i === index) {
         const isOpen = expanded.style.display !== 'none';
         expanded.style.display = isOpen ? 'none' : 'block';
+        c.classList.toggle('expanded', !isOpen);
         if (!isOpen) {
           const id = c.dataset.id;
           readSet.add(id);
@@ -412,6 +552,7 @@
         }
       } else {
         expanded.style.display = 'none';
+        c.classList.remove('expanded');
       }
     });
     focusIndex = index;
