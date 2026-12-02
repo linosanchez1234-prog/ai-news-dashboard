@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  models: read   # free GitHub Models for "Why it matters" / "Angle" lines
 
 jobs:
   update:
@@ -54,6 +55,8 @@ jobs:
       - name: Fetch and process news
         if: steps.check.outputs.skip != 'true'
         run: python scripts/fetch_news.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Validate output
         if: steps.check.outputs.skip != 'true'
