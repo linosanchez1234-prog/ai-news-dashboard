@@ -8,6 +8,8 @@
   const DEFAULT_SHOW = 30;
   const STALE_HOURS = 36;
   const DATA_URL = 'data/latest.json';
+  // Posts from these domains get the "Official Lab" badge and filter.
+  const OFFICIAL_DOMAINS = ['openai.com', 'anthropic.com', 'deepmind.google', 'blog.google', 'ai.google', 'ai.meta.com'];
 
   // --- State ---
   let allArticles = [];
@@ -45,6 +47,10 @@
   const spotlightWrap = $('#spotlightWrap');
   const discoveryGrid = $('#discoveryGrid');
   const randomPickBtn = $('#randomPickBtn');
+  const takeawaysEl = $('#takeaways');
+  const takeawaysList = $('#takeawaysList');
+  const officialToggle = $('#officialToggle');
+  const refreshBtn = $('#refreshBtn');
 
   // --- LocalStorage Helpers ---
   function lsGet(key, fallback) {
@@ -72,6 +78,15 @@
   function saveReadState() { lsSet('read', [...readSet]); }
   function saveSavedState() { lsSet('saved', [...savedSet]); }
 
+  officialToggle.checked = lsGet('officialOnly', false);
+
+  function isOfficial(article) {
+    try {
+      const host = new URL(article.url).hostname.toLowerCase();
+      return OFFICIAL_DOMAINS.some(d => host === d || host.endsWith('.' + d));
+    } catch { return false; }
+  }
+
   // --- Theme ---
   function initTheme() {
     const saved = lsGet('theme', null);
@@ -86,9 +101,9 @@
   });
 
   // --- Data Loading ---
-  async function loadData() {
+  async function loadData(force = false) {
     try {
-      const res = await fetch(DATA_URL);
+      const res = await fetch(DATA_URL, { cache: force ? 'no-store' : 'default' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
 
@@ -100,15 +115,24 @@
         savedSet = new Set();
       }
 
-      allArticles = data.articles || [];
+      allArticles = (data.articles || []).map(a => ({ ...a, is_official: isOfficial(a) }));
       updateLastUpdated(data.last_updated);
       buildChips();
       applyFilters();
       loadingState.style.display = 'none';
     } catch (err) {
-      loadingState.innerHTML = `<p style="color:var(--trending-text)">Failed to load articles. ${err.message}</p>`;
+      if (allArticles.length) return; // keep showing what we have
+      loadingState.innerHTML = `<p style="color:var(--trending-text)">Failed to load articles. ${escText(err.message)}</p>`;
     }
   }
+
+  refreshBtn.addEventListener('click', async () => {
+    refreshBtn.classList.add('spinning');
+    refreshBtn.disabled = true;
+    await loadData(true);
+    refreshBtn.classList.remove('spinning');
+    refreshBtn.disabled = false;
+  });
 
   function updateLastUpdated(ts) {
     if (!ts) return;
@@ -204,6 +228,8 @@
       articles = articles.filter(a => (a.categories || []).includes('Discovery'));
     } else if (currentTab === 'saved') {
       articles = articles.filter(a => savedSet.has(a.id));
+    } else if (currentTab === 'official') {
+      articles = articles.filter(a => a.is_official);
     } else if (currentTab === 'products' || currentTab === 'topics') {
       if (activeChips.size > 0) {
         articles = articles.filter(a =>
@@ -222,6 +248,11 @@
       );
     }
 
+    // Official labs only
+    if (officialToggle.checked) {
+      articles = articles.filter(a => a.is_official);
+    }
+
     // Unread only
     if (unreadOnly) {
       articles = articles.filter(a => !readSet.has(a.id));
@@ -231,19 +262,60 @@
     if (sort === 'recent') {
       articles.sort((a, b) => new Date(b.published) - new Date(a.published));
     } else if (sort === 'authority') {
-      articles.sort((a, b) => (b.source_authority || 0) - (a.source_authority || 0));
+      articles.sort((a, b) => (b.authority_weight || 0) - (a.authority_weight || 0));
     } else {
       articles.sort((a, b) => (b.score || 0) - (a.score || 0));
     }
 
     filteredArticles = articles;
     focusIndex = -1;
+    renderTakeaways(query);
 
     if (currentTab === 'discovery') {
       renderDiscovery(articles);
     } else {
       renderArticles(articles);
     }
+  }
+
+  // --- Top 3 Takeaways ---
+  // News only (no arXiv, no newsletters), last 48h, one story per source.
+  // Official lab posts get a boost so a lab launch outranks coverage of it.
+  function renderTakeaways(query) {
+    const show = currentTab === 'all' && !query;
+    if (!show) { takeawaysEl.style.display = 'none'; return; }
+
+    const pick = (hours) => {
+      const cutoff = Date.now() - hours * 3600000;
+      return allArticles
+        .filter(a => !a.is_research && !a.is_aggregator && new Date(a.published).getTime() >= cutoff)
+        .filter(a => !officialToggle.checked || a.is_official)
+        .map(a => ({ a, rank: (a.score || 0) + (a.is_official ? 10 : 0) + (a.also_covered_by || []).length * 3 }))
+        .sort((x, y) => y.rank - x.rank);
+    };
+    let ranked = pick(48);
+    if (ranked.length < 3) ranked = pick(24 * 7);
+
+    const seen = new Set();
+    const top = [];
+    for (const { a } of ranked) {
+      if (seen.has(a.source)) continue;
+      seen.add(a.source);
+      top.push(a);
+      if (top.length === 3) break;
+    }
+    if (!top.length) { takeawaysEl.style.display = 'none'; return; }
+
+    takeawaysList.innerHTML = top.map(a => {
+      const first = (a.summary || '').split(/(?<=[.!?])\s+/)[0] || '';
+      const blurb = first.length > 180 ? first.slice(0, 177).replace(/\s+\S*$/, '') + '\u2026' : first;
+      return `<li>
+        <a href="${escAttr(a.url)}" target="_blank" rel="noopener noreferrer">${escText(a.title)}</a>
+        <span class="takeaway-meta">${escText(a.source)}${a.is_official ? ' \u00b7 Official Lab' : ''} \u00b7 ${getTimeAgo(a.published)}</span>
+        ${blurb ? `<span class="takeaway-blurb">${escText(blurb)}</span>` : ''}
+      </li>`;
+    }).join('');
+    takeawaysEl.style.display = 'block';
   }
 
   // --- Render Articles ---
@@ -309,6 +381,7 @@
           <span class="card-title">${escText(article.title)}</span>
         </div>
         <div class="card-meta">
+          ${article.is_official ? '<span class="official-badge">Official Lab</span>' : ''}
           <span>${timeAgo}</span>
           ${tierLabel ? `<span class="tier-badge ${tierClass}">${tierLabel}</span>` : ''}
           ${cats}
@@ -428,6 +501,11 @@
   searchInput.addEventListener('input', () => { showCount = DEFAULT_SHOW; applyFilters(); });
   sortSelect.addEventListener('change', applyFilters);
   unreadToggle.addEventListener('change', applyFilters);
+  officialToggle.addEventListener('change', () => {
+    lsSet('officialOnly', officialToggle.checked);
+    showCount = DEFAULT_SHOW;
+    applyFilters();
+  });
   showMoreBtn.addEventListener('click', () => { showCount += DEFAULT_SHOW; renderArticles(filteredArticles); });
   markAllReadBtn.addEventListener('click', () => {
     filteredArticles.forEach(a => readSet.add(a.id));
@@ -474,11 +552,26 @@
   }
 
   function escAttr(str) {
+    // Block javascript:/data: links coming from feed content.
+    if (str && /^\s*(javascript|data|vbscript):/i.test(str)) return '#';
     return (str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   }
 
   // --- Init ---
   initTheme();
   loadData();
+
+  // Offline support + Home Screen install. Relative path keeps it scoped to this site.
+  // Browsers only allow this on https or localhost; elsewhere it fails silently.
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+
+  // Coming back to the Home Screen app after a while: pick up the daily update.
+  let hiddenAt = 0;
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) hiddenAt = Date.now();
+    else if (hiddenAt && Date.now() - hiddenAt > 30 * 60 * 1000) loadData();
+  });
 
 })();

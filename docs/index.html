@@ -2,9 +2,19 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>AI News Dashboard</title>
   <link rel="stylesheet" href="assets/style.css">
+  <!-- Installable web app (Safari: Share > Add to Home Screen) -->
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="AI News">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1e293b" media="(prefers-color-scheme: dark)">
 </head>
 <body data-theme="light">
 
@@ -15,6 +25,7 @@
         <input type="text" class="search-input" id="searchInput" placeholder="Search articles..." aria-label="Search articles">
       </div>
       <span class="last-updated" id="lastUpdated">Updated: --</span>
+      <button class="icon-btn" id="refreshBtn" aria-label="Reload latest news" title="Reload latest news">&#x21bb;</button>
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
         <span class="icon-moon">&#9790;</span>
         <span class="icon-sun">&#9728;</span>
@@ -30,6 +41,7 @@
     <div class="nav-inner">
       <div class="primary-tabs" id="primaryTabs">
         <button class="tab-btn active" data-tab="all">All</button>
+        <button class="tab-btn" data-tab="official">Official Labs</button>
         <button class="tab-btn" data-tab="products">Products</button>
         <button class="tab-btn" data-tab="topics">Topics</button>
         <button class="tab-btn" data-tab="discovery">Discovery</button>
@@ -41,6 +53,14 @@
   </nav>
 
   <main class="container">
+    <section class="takeaways" id="takeaways" aria-label="Top 3 takeaways" style="display:none;">
+      <div class="takeaways-head">
+        <h2>Top 3 Takeaways</h2>
+        <span class="takeaways-note">Highest-ranked news, last 48h</span>
+      </div>
+      <ol id="takeawaysList"></ol>
+    </section>
+
     <div class="toolbar" id="toolbar">
       <select class="sort-select" id="sortSelect" aria-label="Sort articles">
         <option value="discussed">Most discussed</option>
@@ -49,6 +69,9 @@
       </select>
       <label class="toggle-label">
         <input type="checkbox" class="toggle-input" id="unreadToggle"> Unread only
+      </label>
+      <label class="toggle-label">
+        <input type="checkbox" class="toggle-input" id="officialToggle"> Official labs only
       </label>
       <button class="btn-text" id="markAllRead">Mark all read</button>
       <span class="article-count" id="articleCount"></span>

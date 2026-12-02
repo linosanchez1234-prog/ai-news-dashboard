@@ -13,6 +13,18 @@ A daily AI news dashboard that auto-updates every morning via GitHub Actions. Re
 - **Dark/light mode** with localStorage persistence
 - **Auto-updates daily** via GitHub Actions (14:00 UTC)
 - **Zero cost**: GitHub Pages hosting + GitHub Actions cron
+- **Official Lab badge, tab and filter**: posts from openai.com, anthropic.com, deepmind.google, blog.google and ai.meta.com
+- **Top 3 Takeaways**: highest-ranked news from the last 48h, one per source (arXiv and newsletters excluded, lab posts boosted)
+- **Installable app**: add it to an iPad/iPhone Home Screen; it opens full screen and keeps the last update for offline reading
+- **Lean data**: news from the last 14 days plus the newest 75 arXiv papers (about 300 KB, down from 3 MB)
+
+## Install on iPad or iPhone
+
+1. Open https://linosanchez1234-prog.github.io/ai-news-dashboard/ in **Safari**.
+2. Tap **Share** (square with an arrow), then **Add to Home Screen**, then **Add**.
+3. Open it from the new **AI News** icon. Tap ↻ in the header to reload; it also checks for news when you come back after 30+ minutes.
+
+Updates you push to `main` reach the installed app automatically. After changing `docs/assets/*` or `docs/index.html`, bump `VERSION` in `docs/sw.js` so devices drop the old cached copy.
 
 ## Quick Start
 

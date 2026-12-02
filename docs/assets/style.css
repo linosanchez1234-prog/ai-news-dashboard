@@ -274,3 +274,40 @@ kbd {
   .keyboard-hints { display: none; }
   .discovery-grid { grid-template-columns: 1fr; }
 }
+
+/* ===== Home Screen app (standalone) ===== */
+/* Keep the header clear of the iPad status bar when installed. */
+.site-header { padding-top: env(safe-area-inset-top); }
+body { padding-bottom: env(safe-area-inset-bottom); }
+@media (display-mode: standalone) { .keyboard-hints { display: none; } }
+
+.icon-btn {
+  background: none; border: 1px solid var(--border); color: var(--text-muted);
+  border-radius: var(--radius); width: 34px; height: 34px; font-size: 1.05rem;
+  cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+.icon-btn:hover { color: var(--text); background: var(--bg-card-hover); }
+.icon-btn.spinning { animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ===== Official Lab badge ===== */
+.official-badge {
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
+  padding: 1px 7px; border-radius: var(--radius-sm);
+  background: #fef3c7; color: #92400e;
+}
+[data-theme="dark"] .official-badge { background: #422006; color: #fbbf24; }
+
+/* ===== Top 3 Takeaways ===== */
+.takeaways {
+  background: var(--bg-card); border: 1px solid var(--border); border-left: 3px solid var(--accent);
+  border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 18px; margin-bottom: 16px;
+}
+.takeaways-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+.takeaways h2 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); }
+.takeaways-note { font-size: 0.75rem; color: var(--text-muted); }
+.takeaways ol { padding-left: 20px; display: grid; gap: 10px; }
+.takeaways li a { color: var(--text); font-weight: 600; text-decoration: none; }
+.takeaways li a:hover { color: var(--text-link); text-decoration: underline; }
+.takeaway-meta { display: block; font-size: 0.75rem; color: var(--text-muted); margin-top: 1px; }
+.takeaway-blurb { display: block; font-size: 0.85rem; color: var(--text-muted); margin-top: 2px; }

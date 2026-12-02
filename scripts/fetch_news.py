@@ -39,10 +39,21 @@ LATEST_JSON_PATH = OUTPUT_DIR / "latest.json"
 # ---------------------------------------------------------------------------
 # Constants
 # ---------------------------------------------------------------------------
-USER_AGENT = "AI-News-Dashboard/1.0 (github.com/ai-news-dashboard)"
+# Browser UA: some publishers (e.g. VentureBeat) rate-limit or block bot-style agents.
+USER_AGENT = (
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
 MAX_CONCURRENT = 3
 FETCH_TIMEOUT = 10  # seconds
 ARCHIVE_RETENTION_DAYS = 30
+# Some feeds (OpenAI, Hugging Face) ship their entire archive back to 2015.
+# Without a cutoff latest.json grew to 3,000+ articles / 3 MB, which is slow on
+# a phone or iPad. arXiv posts hundreds of papers a day, so it gets a shorter window.
+MAX_AGE_DAYS = 14
+MAX_AGE_RESEARCH_DAYS = 3
+# arXiv's daily feeds alone carry ~700 same-day papers, which buried the news.
+MAX_RESEARCH_ARTICLES = 75
 SCHEMA_VERSION = 2
 
 # ---------------------------------------------------------------------------
@@ -190,6 +201,29 @@ def parse_published_date(entry):
     return datetime.now(timezone.utc).isoformat()
 
 
+def filter_by_age(articles, now=None):
+    """Keep news from the last MAX_AGE_DAYS and research from the last MAX_AGE_RESEARCH_DAYS."""
+    now = now or datetime.now(timezone.utc)
+    kept = []
+    for a in articles:
+        try:
+            published = datetime.fromisoformat(a["published"])
+        except (KeyError, TypeError, ValueError):
+            kept.append(a)  # unparseable date: keep rather than silently lose it
+            continue
+        if published.tzinfo is None:
+            published = published.replace(tzinfo=timezone.utc)
+        max_days = MAX_AGE_RESEARCH_DAYS if a.get("is_research") else MAX_AGE_DAYS
+        if now - published <= timedelta(days=max_days):
+            kept.append(a)
+
+    # Cap research volume, keeping the newest papers.
+    research = sorted((a for a in kept if a.get("is_research")),
+                      key=lambda a: str(a.get("published", "")), reverse=True)
+    drop = {id(a) for a in research[MAX_RESEARCH_ARTICLES:]}
+    return [a for a in kept if id(a) not in drop]
+
+
 # ===========================================================================
 # Single feed fetcher
 # ===========================================================================
@@ -223,11 +257,13 @@ def fetch_single_feed(feed_cfg, health):
         new_health["status_code"] = resp.status_code
 
         if resp.status_code == 304:
-            # Feed unchanged
-            new_health["result"] = "not_modified"
-            new_health["etag"] = etag
-            new_health["last_modified"] = last_modified
-            return articles, new_health
+            # Unchanged since last run. latest.json is rebuilt from scratch each run,
+            # so returning nothing here would drop this source's articles for the day.
+            # Re-fetch once without conditional headers instead.
+            headers.pop("If-None-Match", None)
+            headers.pop("If-Modified-Since", None)
+            resp = requests.get(url, headers=headers, timeout=FETCH_TIMEOUT)
+            new_health["status_code"] = resp.status_code
 
         if resp.status_code != 200:
             new_health["result"] = "http_error"
@@ -509,6 +545,10 @@ def main():
                   f"(>= {threshold}), skipping {bf_feed['name']}")
 
     print(f"\n[fetch] Total raw articles: {len(all_articles)}")
+
+    # 4b. Drop old articles (see MAX_AGE_DAYS)
+    all_articles = filter_by_age(all_articles)
+    print(f"[age] Articles within age window: {len(all_articles)}")
 
     # 5. Deduplicate
     all_articles = deduplicate_articles(all_articles)

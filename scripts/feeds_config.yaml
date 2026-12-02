@@ -130,7 +130,8 @@ feeds:
 
   # Tier 3 — RSS-first with scraping fallback
   - name: "Anthropic Blog"
-    url: "https://www.anthropic.com/news/rss"
+    # anthropic.com has no native RSS (/news/rss returns 404). Community mirror, checked 2026-12-02.
+    url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml"
     tier: 3
     authority_weight: 40
     scraping_fallback: "https://www.anthropic.com/news"
