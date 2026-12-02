@@ -1,23 +1,31 @@
-// Service worker: makes the dashboard installable and readable offline.
-// - App shell (HTML/CSS/JS/icons): cache first, refreshed in the background.
-// - News data: network first, so you always get today's update when online,
-//   with the last good copy as the offline fallback.
-// Bump VERSION when you change shell files so old caches are dropped.
-const VERSION = 'v3';
+// Service worker: installable app + offline reading.
+//
+// Strategy: NETWORK FIRST for everything (revalidating the HTTP cache), with the
+// cache used only as the offline fallback. The earlier cache-first version served
+// the old app on the first open after every update, and GitHub Pages' 10-minute
+// HTTP cache could stretch that over several reloads.
+//
+// When shell files change: bump VERSION here and ?v= in index.html.
+const VERSION = 'v4';
 const SHELL_CACHE = `ainews-shell-${VERSION}`;
 const DATA_CACHE = 'ainews-data';
 const SHELL = [
   './',
   'index.html',
-  'assets/style.css',
-  'assets/app.js',
+  'assets/style.css?v=4',
+  'assets/app.js?v=4',
   'manifest.webmanifest',
   'assets/icons/icon-192.png',
   'assets/icons/apple-touch-icon.png',
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(SHELL_CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // cache: 'reload' bypasses the browser HTTP cache so we never precache stale files.
+  event.waitUntil(
+    caches.open(SHELL_CACHE)
+      .then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' }))))
+      .then(() => self.skipWaiting()),
+  );
 });
 
 self.addEventListener('activate', (event) => {
@@ -33,29 +41,21 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (req.method !== 'GET' || url.origin !== self.location.origin) return;
 
-  if (url.pathname.endsWith('/data/latest.json')) {
-    event.respondWith(
-      fetch(req)
-        .then((res) => {
-          // Clone now: once the page reads the body, a later clone() throws.
-          if (res.ok) { const copy = res.clone(); caches.open(DATA_CACHE).then((c) => c.put(req.url.split('?')[0], copy)); }
-          return res;
-        })
-        .catch(() => caches.match(req.url.split('?')[0])),
-    );
-    return;
-  }
+  const isData = url.pathname.endsWith('/data/latest.json');
+  const cacheName = isData ? DATA_CACHE : SHELL_CACHE;
+  const cacheKey = isData ? req.url.split('?')[0] : req.url;
 
-  // Shell: serve cached copy instantly, update it in the background.
   event.respondWith(
-    caches.match(req, { ignoreSearch: true }).then((cached) => {
-      const network = fetch(req)
-        .then((res) => {
-          if (res.ok) { const copy = res.clone(); caches.open(SHELL_CACHE).then((c) => c.put(req, copy)); }
-          return res;
-        })
-        .catch(() => cached);
-      return cached || network;
-    }),
+    // Fetch by URL: navigation requests can't be re-created with init options.
+    fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' })
+      .then((res) => {
+        if (res.ok) {
+          const copy = res.clone(); // clone before the page consumes the body
+          caches.open(cacheName).then((c) => c.put(cacheKey, copy));
+        }
+        return res;
+      })
+      .catch(() => caches.match(cacheKey, { ignoreSearch: !isData })
+        .then((hit) => hit || (req.mode === 'navigate' ? caches.match('index.html', { ignoreSearch: true }) : undefined))),
   );
 });
