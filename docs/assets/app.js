@@ -52,6 +52,12 @@
   const refreshBtn = $('#refreshBtn');
   const themeToggle = $('#themeToggle');
   const jumpNav = $('#jumpNav');
+  const sideNav = $('#sideNav');
+  const railEl = $('#rail');
+  const layoutBtn = $('#layoutBtn');
+  const previewBtn = $('#previewBtn');
+  const phonePreview = $('#phonePreview');
+  const previewFrame = $('#previewFrame');
   const topicChipsEl = $('#topicChips');
 
   // --- Storage ---
@@ -85,6 +91,64 @@
     lsSet('affinity', affinity);
   }
   const affinityBoost = (a) => 4 * Math.log2(1 + (affinity.n[a.source] || 0));
+
+  // --- Layout: Auto picks by screen width; Desktop/Compact force it. ---
+  // Inside the phone preview (?frame=phone) the page always uses its natural phone layout.
+  const IN_PREVIEW = new URLSearchParams(location.search).get('frame') === 'phone';
+  const LAYOUTS = ['auto', 'desktop', 'compact'];
+  const LAYOUT_LABEL = { auto: 'Auto', desktop: 'Desktop', compact: 'Compact' };
+  let layoutPref = IN_PREVIEW ? 'auto' : lsGet('layout', 'auto');
+  const isWide = () => !IN_PREVIEW && (layoutPref === 'desktop' ? innerWidth >= 900 : layoutPref === 'auto' && innerWidth >= 1180);
+  function applyLayout() {
+    const wide = isWide();
+    const changed = document.body.classList.contains('layout-wide') !== wide;
+    document.body.classList.toggle('layout-wide', wide);
+    document.body.classList.toggle('in-preview', IN_PREVIEW);
+    sideNav.hidden = !wide;
+    if (!wide) railEl.hidden = true;
+    layoutBtn.textContent = wide ? '\u25eb' : '\u25a5';
+    layoutBtn.title = `Layout: ${LAYOUT_LABEL[layoutPref]} (click to switch)`;
+    layoutBtn.setAttribute('aria-label', layoutBtn.title);
+    return changed;
+  }
+  layoutBtn.addEventListener('click', () => {
+    layoutPref = LAYOUTS[(LAYOUTS.indexOf(layoutPref) + 1) % LAYOUTS.length];
+    lsSet('layout', layoutPref);
+    applyLayout();
+    render();
+  });
+  let resizeTimer;
+  addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => { if (applyLayout() && allArticles.length) render(); }, 150);
+  });
+  previewBtn.addEventListener('click', () => {
+    previewFrame.src = `${location.pathname}?frame=phone`;
+    phonePreview.hidden = false;
+    document.body.style.overflow = 'hidden';
+  });
+  function closePreview() { phonePreview.hidden = true; previewFrame.src = 'about:blank'; document.body.style.overflow = ''; }
+  $('#previewClose').addEventListener('click', closePreview);
+  phonePreview.addEventListener('click', (e) => { if (e.target === phonePreview) closePreview(); });
+
+  // Desktop sidebar: tabs, section links, topics, layout. Replaces the jump bar and chips.
+  function renderSideNav(parts) {
+    if (!isWide()) return;
+    const tabs = [['all', 'All'], ['labs', 'Labs'], ['saved', `Saved${savedSet.size ? ` <span class="tab-count">${savedSet.size}</span>` : ''}`]];
+    sideNav.innerHTML = `
+      <div class="side-group">
+        ${tabs.map(([k, l]) => `<button class="side-tab${currentTab === k ? ' active' : ''}" data-side-tab="${k}">${l}</button>`).join('')}
+      </div>
+      ${parts && parts.length ? `<div class="side-label">Sections</div><div class="side-group">
+        ${parts.map(p => `<button class="side-link" data-jump="${p.key}">${p.label}</button>`).join('')}</div>` : ''}
+      ${currentTab === 'all' ? `<div class="side-label">Topics</div><div class="side-group">
+        <button class="side-link${!topicFilter ? ' active' : ''}" data-topic="">All topics</button>
+        ${TOPICS.map(t => `<button class="side-link${topicFilter === t.key ? ' active' : ''}" data-topic="${t.key}">${t.label}</button>`).join('')}</div>` : ''}
+      <div class="side-label">Layout</div>
+      <div class="seg">${LAYOUTS.map(l => `<button class="${layoutPref === l ? 'active' : ''}" data-layout="${l}">${LAYOUT_LABEL[l]}</button>`).join('')}</div>
+      <button class="side-link" data-preview="1">\u{1F4F1} Phone preview</button>
+      <div class="side-hints"><kbd>/</kbd> search <kbd>J</kbd><kbd>K</kbd> move <kbd>O</kbd> open <kbd>S</kbd> save</div>`;
+  }
 
   // --- Theme ---
   function initTheme() {
@@ -232,8 +296,10 @@
     } else {
       jumpNav.hidden = true;
       topicChipsEl.hidden = true;
+      railEl.hidden = true;
       renderTop(false);
       renderFlat(query);
+      renderSideNav(null);
     }
   }
 
@@ -362,9 +428,23 @@
       add('research', 'Research', sectionWrap('research', 'Research papers', research.length,
         `<div class="compact-list">${research.map(a => cardHTML(a, i++)).join('')}</div>`));
     }
-    articleList.innerHTML = parts.map(p => p.html).join('') ||
-      '<p class="section-empty">Nothing matches this topic today. Try "All topics".</p>';
-    renderJumpNav([...(lastTop.length ? [{ key: 'top', label: 'Top' }] : []), ...parts]);
+    const nav = [...(lastTop.length ? [{ key: 'top', label: 'Top stories' }] : []), ...parts];
+    if (isWide()) {
+      // Desktop: media and signals live in the right rail; reading stays in the main column.
+      const RAIL = ['watch', 'discuss', 'tools', 'pods'];
+      const main = parts.filter(p => !RAIL.includes(p.key));
+      const rail = RAIL.map(k => parts.find(p => p.key === k)).filter(Boolean);
+      articleList.innerHTML = main.map(p => p.html).join('') || '<p class="section-empty">Nothing matches this topic today. Try "All topics".</p>';
+      railEl.innerHTML = rail.map(p => p.html).join('');
+      railEl.hidden = !rail.length;
+      jumpNav.hidden = true;
+      topicChipsEl.hidden = true;
+      renderSideNav(nav);
+    } else {
+      articleList.innerHTML = parts.map(p => p.html).join('') ||
+        '<p class="section-empty">Nothing matches this topic today. Try "All topics".</p>';
+      renderJumpNav(nav);
+    }
   }
 
   // --- Discussions (Hacker News) ---
@@ -669,6 +749,11 @@
     const save = e.target.closest('[data-save]');
     if (save) { e.preventDefault(); e.stopPropagation(); toggleSave(save.dataset.save, save); return; }
 
+    const sideTab = e.target.closest('[data-side-tab]');
+    if (sideTab) { selectTab(sideTab.dataset.sideTab); return; }
+    const lay = e.target.closest('[data-layout]');
+    if (lay) { layoutPref = lay.dataset.layout; lsSet('layout', layoutPref); applyLayout(); render(); return; }
+    if (e.target.closest('[data-preview]')) { previewBtn.click(); return; }
     const col = e.target.closest('[data-collapse]');
     if (col) {
       const k = col.dataset.collapse;
@@ -812,6 +897,7 @@
 
   // --- Init ---
   initTheme();
+  applyLayout();
   loadData();
 
   if ('serviceWorker' in navigator) {

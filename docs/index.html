@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>AI News Dashboard</title>
-  <link rel="stylesheet" href="assets/style.css?v=7">
+  <link rel="stylesheet" href="assets/style.css?v=8">
   <!-- Installable web app (Safari: Share > Add to Home Screen) -->
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
@@ -29,6 +29,8 @@
         <span class="new-count" id="newCount" hidden></span>
         <button class="feeds-alert" id="feedsAlert" hidden aria-expanded="false" aria-controls="feedsBanner"></button>
       </div>
+      <button class="icon-btn desk-only" id="layoutBtn" aria-label="Switch layout" title="Layout: Auto"></button>
+      <button class="icon-btn desk-only" id="previewBtn" aria-label="Preview the phone version" title="Preview the phone version">&#x1F4F1;</button>
       <button class="icon-btn" id="refreshBtn" aria-label="Reload latest news" title="Reload latest news">&#x21bb;</button>
       <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
         <span class="icon-moon">&#9790;</span>
@@ -53,6 +55,8 @@
     </div>
   </nav>
 
+  <div class="shell">
+  <aside class="side-nav" id="sideNav" hidden aria-label="Sections and filters"></aside>
   <main class="container">
     <div class="topic-chips" id="topicChips" hidden aria-label="Filter by topic"></div>
     <section class="takeaways" id="takeaways" aria-label="Top stories" hidden>
@@ -86,7 +90,16 @@
       <span><kbd>Esc</kbd> close</span>
     </div>
   </main>
+  <aside class="rail" id="rail" hidden aria-label="Watch, discussions, tools and podcasts"></aside>
+  </div>
 
-  <script src="assets/app.js?v=7"></script>
+  <div class="phone-preview" id="phonePreview" hidden>
+    <div class="phone-frame" role="dialog" aria-label="Phone preview">
+      <button class="phone-close" id="previewClose" aria-label="Close preview">&times;</button>
+      <iframe id="previewFrame" title="Phone preview" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <script src="assets/app.js?v=8"></script>
 </body>
 </html>

@@ -650,3 +650,104 @@ body { padding-bottom: env(safe-area-inset-bottom); }
 
 /* Inside "From the labs" every card is a lab post, so the badge is noise. */
 .sec-labs .official-badge { display: none; }
+
+/* ===================================================================
+   Desktop layout (body.layout-wide): sidebar | main column | rail
+   =================================================================== */
+.desk-only { display: none; }
+@media (min-width: 900px) { body:not(.in-preview) .desk-only { display: inline-flex; } }
+
+.layout-wide { --serif: ui-serif, "New York", "Iowan Old Style", Georgia, "Times New Roman", serif; }
+.layout-wide .header-inner { max-width: 1480px; padding: 12px 28px; }
+.layout-wide .search-wrap { max-width: 520px; }
+.layout-wide .nav-bar { display: none; }
+.layout-wide .keyboard-hints { display: none !important; }
+.layout-wide .shell {
+  display: grid; grid-template-columns: 210px minmax(0, 1fr) 360px; gap: 36px;
+  max-width: 1480px; margin: 0 auto; padding: 28px 28px 60px; align-items: start;
+}
+.layout-wide .container { max-width: none; margin: 0; padding: 0; }
+.layout-wide .feed-section, .layout-wide #takeaways { scroll-margin-top: 90px; }
+
+/* Sidebar */
+.layout-wide .side-nav {
+  position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; scrollbar-width: thin;
+  display: flex; flex-direction: column; gap: 4px; padding-bottom: 12px;
+}
+.side-group { display: flex; flex-direction: column; gap: 2px; }
+.side-label {
+  font-size: 0.68rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase;
+  color: var(--text-muted); margin: 18px 10px 6px;
+}
+.side-tab, .side-link {
+  font: inherit; text-align: left; cursor: pointer; border: none; background: none; color: var(--text);
+  border-radius: 8px; padding: 7px 10px; display: flex; align-items: center; gap: 8px;
+}
+.side-tab { font-size: 0.98rem; font-weight: 700; }
+.side-link { font-size: 0.88rem; color: var(--text-muted); }
+.side-tab:hover, .side-link:hover { background: var(--bg-card-hover); color: var(--text); }
+.side-tab.active, .side-link.active { background: var(--accent-light); color: var(--accent); }
+[data-theme="dark"] .side-tab.active, [data-theme="dark"] .side-link.active { color: #c7d2fe; }
+.seg { display: flex; background: var(--chip-bg); border-radius: 9px; padding: 3px; margin: 0 4px 6px; }
+.seg button {
+  flex: 1; font: inherit; font-size: 0.76rem; font-weight: 600; border: none; background: none; color: var(--text-muted);
+  padding: 5px 4px; border-radius: 7px; cursor: pointer;
+}
+.seg button.active { background: var(--bg-card); color: var(--text); box-shadow: var(--shadow); }
+.side-hints { font-size: 0.72rem; color: var(--text-muted); margin: 18px 10px 0; line-height: 2; }
+
+/* Right rail: its own scroll, compact media */
+.layout-wide .rail {
+  position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; scrollbar-width: thin;
+  padding: 0 4px 12px 0;
+}
+.layout-wide .rail .feed-section { margin-bottom: 22px; }
+.layout-wide .rail .section-note { display: none; }
+.layout-wide .rail .video-row, .layout-wide .rail .video-grid {
+  display: flex; flex-direction: column; gap: 10px; overflow: visible; margin: 0; padding: 0;
+}
+.layout-wide .rail .video-card { flex-direction: row; align-items: stretch; }
+.layout-wide .rail .video-thumb { width: 150px; flex-shrink: 0; aspect-ratio: 16 / 9; }
+.layout-wide .rail .video-thumb.playing { width: 100%; }
+.layout-wide .rail .video-card:has(.playing) { flex-direction: column; }
+.layout-wide .rail .video-body { padding: 8px 10px; }
+.layout-wide .rail .video-title { font-size: 0.84rem; }
+.layout-wide .rail .play-btn { width: 36px; height: 36px; font-size: 0.85rem; }
+.layout-wide .rail .video-bucket { font-size: 0.58rem; top: 6px; left: 6px; }
+.layout-wide .rail .tools-grid, .layout-wide .rail .pod-list { grid-template-columns: 1fr; }
+.layout-wide .rail .disc-row { padding: 9px 12px; }
+.layout-wide .rail .disc-title { font-size: 0.86rem; }
+
+/* Lead story: big card + two stacked, serif headlines */
+.layout-wide .takeaways ol {
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); grid-template-rows: auto auto; gap: 16px;
+}
+.layout-wide .takeaway:first-child { grid-row: span 2; }
+.layout-wide .takeaway-title { font-family: var(--serif); font-weight: 700; font-size: 1.12rem; line-height: 1.25; }
+.layout-wide .takeaway:first-child .takeaway-title { font-size: 1.85rem; line-height: 1.15; letter-spacing: -0.01em; }
+.layout-wide .takeaway:first-child .takeaway-link { padding: 20px 22px; gap: 10px; }
+.layout-wide .takeaway:first-child .takeaway-img { width: calc(100% + 44px); margin: -20px -22px 6px; height: 280px; }
+.layout-wide .takeaway:not(:first-child) .takeaway-img { display: none; }
+.layout-wide .takeaway:first-child .takeaway-blurb, .layout-wide .takeaway:first-child .takeaway-why { font-size: 0.98rem; -webkit-line-clamp: 4; }
+.layout-wide .takeaways-head h2 { font-size: 0.8rem; }
+
+/* Main column cards: a touch roomier, gentle lift on hover */
+.layout-wide .article-card { padding: 14px 16px; transition: box-shadow 0.15s, transform 0.15s, border-color 0.15s; }
+.layout-wide .article-card:not(.compact):hover { box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08); transform: translateY(-1px); }
+.layout-wide .article-card .card-title { font-size: 1.04rem; }
+.layout-wide .sec-voices .card-title { font-family: var(--serif); font-size: 1.1rem; }
+
+/* ===== Phone preview (desktop): the real mobile layout in a device frame ===== */
+.phone-preview {
+  position: fixed; inset: 0; z-index: 1000; background: rgba(2, 6, 23, 0.62); backdrop-filter: blur(4px);
+  display: flex; align-items: center; justify-content: center;
+}
+.phone-frame {
+  position: relative; width: 390px; height: min(844px, calc(100vh - 48px)); border-radius: 46px;
+  border: 12px solid #0b0f17; background: #0b0f17; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45); overflow: hidden;
+}
+.phone-frame iframe { width: 100%; height: 100%; border: 0; border-radius: 34px; background: var(--bg); }
+.phone-close {
+  position: absolute; top: -12px; right: -60px; width: 40px; height: 40px; border-radius: 50%; border: none;
+  background: #fff; color: #0b0f17; font-size: 1.4rem; cursor: pointer; box-shadow: var(--shadow);
+}
