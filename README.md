@@ -12,6 +12,9 @@ A daily AI news dashboard that auto-updates every morning via GitHub Actions. Re
 - **Story grouping**: articles covering the same story across outlets are grouped (TF-IDF on title + summary, no paid APIs); the lead is the lab's own post when there is one, others sit under "More coverage", and coverage boosts ranking
 - **Why it matters / Angle**: one-line Axios-style context plus an angle for building and selling AI services, generated once a day with GitHub Models' free tier (needs `models: read` in the workflow; skipped silently otherwise)
 - **Learns your sources**: sources you open or save rank slightly higher within each day (stored on your device, fades over 30 days)
+- **More content types**: Hacker News discussions (last 48h), new GitHub repos gaining stars and trending Hugging Face models (spam/clone filtered), podcasts (feeds found via Apple's directory; episodes play in the app), and "Voices" newsletters (Mollick, Import AI, Latent Space, Lenny, Stratechery)
+- **Navigation**: jump bar to every section, collapsible sections (remembered on your device), topic filters (Agents, Models, Business, Policy & safety, Open source, Dev tools)
+- **Media in the app**: article thumbnails from feeds, YouTube videos and podcast episodes play in place; full articles open at the source (publishers block embedding, and republishing them would breach copyright)
 - **Watch**: best YouTube video per lens (Selling / Building / Frontier) from 10 curated channels, ranked by views relative to each channel's usual (Shorts, paid-promotion outliers and off-topic videos filtered). Channels live in `video_channels` in `scripts/feeds_config.yaml`
 - **New since last visit**: count in the header and a New badge; opening a story marks it read
 - **Feed health**: "N feeds down" in the header lists feeds that errored or returned nothing

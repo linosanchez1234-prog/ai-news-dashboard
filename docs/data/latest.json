@@ -563,6 +563,240 @@
       "coverage": 2
     }
   ],
+  "extras": {
+    "discussions": [
+      {
+        "id": "hn:50729515",
+        "title": "Objections to \"AI\"",
+        "url": "https://eugenrochko.com/robots",
+        "discussion_url": "https://news.ycombinator.com/item?id=50729515",
+        "points": 459,
+        "comments": 669,
+        "published": "2026-12-02T14:34:39Z"
+      },
+      {
+        "id": "hn:50712416",
+        "title": "Hetzner Inference API",
+        "url": "https://www.hetzner.com/ai/inference-api/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50712416",
+        "points": 557,
+        "comments": 190,
+        "published": "2026-12-01T08:51:47Z"
+      },
+      {
+        "id": "hn:50727922",
+        "title": "The bitter lesson ate your AI factory",
+        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50727922",
+        "points": 331,
+        "comments": 264,
+        "published": "2026-12-02T11:52:13Z"
+      },
+      {
+        "id": "hn:50717029",
+        "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "discussion_url": "https://news.ycombinator.com/item?id=50717029",
+        "points": 454,
+        "comments": 202,
+        "published": "2026-12-01T16:27:59Z"
+      },
+      {
+        "id": "hn:50724017",
+        "title": "Code-driven AI illustrations are more useful than images from image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+        "points": 442,
+        "comments": 197,
+        "published": "2026-12-02T01:56:11Z"
+      },
+      {
+        "id": "hn:50713966",
+        "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+        "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50713966",
+        "points": 231,
+        "comments": 191,
+        "published": "2026-12-01T12:13:00Z"
+      },
+      {
+        "id": "hn:50729675",
+        "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+        "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+        "discussion_url": "https://news.ycombinator.com/item?id=50729675",
+        "points": 182,
+        "comments": 177,
+        "published": "2026-12-02T14:48:05Z"
+      },
+      {
+        "id": "hn:50730923",
+        "title": "AI 'prepping' for the medium term",
+        "url": "https://anil.recoil.org/notes/ai-prepping",
+        "discussion_url": "https://news.ycombinator.com/item?id=50730923",
+        "points": 142,
+        "comments": 175,
+        "published": "2026-12-02T16:04:33Z"
+      },
+      {
+        "id": "hn:50736464",
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "discussion_url": "https://news.ycombinator.com/item?id=50736464",
+        "points": 151,
+        "comments": 13,
+        "published": "2026-12-02T21:26:00Z"
+      },
+      {
+        "id": "hn:50733215",
+        "title": "AI adoption is an org design problem",
+        "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+        "discussion_url": "https://news.ycombinator.com/item?id=50733215",
+        "points": 81,
+        "comments": 42,
+        "published": "2026-12-02T18:22:32Z"
+      },
+      {
+        "id": "hn:50708911",
+        "title": "GPT-6 Astra sabotages AI safety efforts",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50708911",
+        "points": 89,
+        "comments": 36,
+        "published": "2026-12-01T00:22:15Z"
+      },
+      {
+        "id": "hn:50732125",
+        "title": "Gemini 4 Live and Gemini 4 Live Translate",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50732125",
+        "points": 110,
+        "comments": 18,
+        "published": "2026-12-02T17:13:01Z"
+      }
+    ],
+    "repos": [
+      {
+        "id": "gh:alesha-pro/llm.asm",
+        "title": "alesha-pro/llm.asm",
+        "url": "https://github.com/alesha-pro/llm.asm",
+        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+        "stars": 4925,
+        "language": "Assembly",
+        "published": "2026-11-25T07:28:51Z"
+      },
+      {
+        "id": "gh:INK-Q/agy-fast",
+        "title": "INK-Q/agy-fast",
+        "url": "https://github.com/INK-Q/agy-fast",
+        "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+        "stars": 3292,
+        "language": "TypeScript",
+        "published": "2026-11-19T04:58:46Z"
+      },
+      {
+        "id": "gh:qianyiai/KuroCat",
+        "title": "qianyiai/KuroCat",
+        "url": "https://github.com/qianyiai/KuroCat",
+        "description": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+        "stars": 2545,
+        "language": "Rust",
+        "published": "2026-11-21T15:49:31Z"
+      },
+      {
+        "id": "gh:clipy-recorder/clipy",
+        "title": "clipy-recorder/clipy",
+        "url": "https://github.com/clipy-recorder/clipy",
+        "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+        "stars": 1872,
+        "language": "Rust",
+        "published": "2026-11-22T16:08:49Z"
+      },
+      {
+        "id": "gh:sol1560/Captae",
+        "title": "sol1560/Captae",
+        "url": "https://github.com/sol1560/Captae",
+        "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+        "stars": 1769,
+        "language": "Rust",
+        "published": "2026-11-26T17:28:47Z"
+      },
+      {
+        "id": "gh:erkamyaman/safe-anything",
+        "title": "erkamyaman/safe-anything",
+        "url": "https://github.com/erkamyaman/safe-anything",
+        "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rus",
+        "stars": 974,
+        "language": "Rust",
+        "published": "2026-11-22T16:44:10Z"
+      },
+      {
+        "id": "gh:sherwinvishesh/clara",
+        "title": "sherwinvishesh/clara",
+        "url": "https://github.com/sherwinvishesh/clara",
+        "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+        "stars": 744,
+        "language": "TypeScript",
+        "published": "2026-11-26T23:46:06Z"
+      },
+      {
+        "id": "gh:Developing-Gamer/agent-sim",
+        "title": "Developing-Gamer/agent-sim",
+        "url": "https://github.com/Developing-Gamer/agent-sim",
+        "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
+        "stars": 682,
+        "language": "Rust",
+        "published": "2026-11-21T20:26:12Z"
+      }
+    ],
+    "models": [
+      {
+        "id": "hf:Amazon-FMR/Ergo",
+        "title": "Amazon-FMR/Ergo",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo",
+        "task": "text generation",
+        "likes": 1561,
+        "downloads": 3035,
+        "published": "2026-11-23T19:59:25.000Z"
+      },
+      {
+        "id": "hf:baidu/Unlimited-SVG",
+        "title": "baidu/Unlimited-SVG",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG",
+        "task": "image text to text",
+        "likes": 1316,
+        "downloads": 5610,
+        "published": "2026-11-25T03:40:42.000Z"
+      },
+      {
+        "id": "hf:thinkingmachines/Inkling-2-Mini",
+        "title": "thinkingmachines/Inkling-2-Mini",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "task": "image text to text",
+        "likes": 3884,
+        "downloads": 286752,
+        "published": "2026-11-17T00:26:57.000Z"
+      },
+      {
+        "id": "hf:prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "task": "text generation",
+        "likes": 1072,
+        "downloads": 881090,
+        "published": "2026-11-24T16:32:20.000Z"
+      },
+      {
+        "id": "hf:kandinskylab/Kandinsky-ImageSR-2.0",
+        "title": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "task": "image to image",
+        "likes": 555,
+        "downloads": 5452,
+        "published": "2026-11-24T08:51:19.000Z"
+      }
+    ],
+    "podcasts": []
+  },
   "articles": [
     {
       "id": "26b6a1d268d925a2be1a2bd388b3532954af2298b610fe9000817cac7bde0af4",

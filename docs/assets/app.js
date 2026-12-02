@@ -17,6 +17,7 @@
   // --- State ---
   let allArticles = [];
   let videos = [];
+  let extras = {};
   let storyById = new Map();   // story id -> {lead, members, sources, coverage}
   let hiddenIds = new Set();   // non-lead members: shown inside their story, not as separate cards
   let videosOpen = false;
@@ -50,6 +51,8 @@
   const articleList = $('#articleList');
   const refreshBtn = $('#refreshBtn');
   const themeToggle = $('#themeToggle');
+  const jumpNav = $('#jumpNav');
+  const topicChipsEl = $('#topicChips');
 
   // --- Storage ---
   function lsGet(key, fallback) {
@@ -136,6 +139,7 @@
       lastUpdated = data.last_updated;
       feedsFailed = data.feeds_failed || [];
       videos = (data.videos || []).filter(v => v.id && v.url);
+      extras = data.extras || {};
       storyById = new Map((data.stories || []).map(st => [st.id, st]));
       hiddenIds = new Set();
       storyById.forEach(st => st.members.forEach(m => { if (m !== st.lead) hiddenIds.add(m); }));
@@ -177,7 +181,8 @@
   function pickTop() {
     const pool = (hours) => {
       const cutoff = Date.now() - hours * 3600000;
-      return allArticles.filter(a => !a.is_research && !a.is_aggregator && !hiddenIds.has(a.id) && new Date(a.published).getTime() >= cutoff);
+      return allArticles.filter(a => !a.is_research && !a.is_aggregator && a.section !== 'voices' && !hiddenIds.has(a.id)
+        && matchesTopic(a) && new Date(a.published).getTime() >= cutoff);
     };
     let cands = pool(48);
     if (cands.length < 3) cands = pool(24 * 7);
@@ -203,6 +208,7 @@
       return `
       <li class="takeaway">
         <a class="takeaway-link" href="${escAttr(a.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(a.id)}">
+          ${safeImg(a.image) ? `<img class="takeaway-img" src="${escAttr(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
           <span class="takeaway-num">${i + 1}</span>
           <span class="takeaway-source">${avatarHTML(a, 'sm')}<span class="takeaway-source-name">${escText(shortSource(a.source))}</span>${a.is_official ? '<span class="official-badge">Lab</span>' : ''}${isNew(a) ? '<span class="new-badge">New</span>' : ''}</span>
           <span class="takeaway-title">${escText(a.title)}</span>
@@ -220,9 +226,12 @@
     const query = searchInput.value.toLowerCase().trim();
     focusIndex = -1;
     if (currentTab === 'all' && !query) {
+      renderTopicChips();
       renderTop(true);
       renderBriefing();
     } else {
+      jumpNav.hidden = true;
+      topicChipsEl.hidden = true;
       renderTop(false);
       renderFlat(query);
     }
@@ -244,65 +253,175 @@
 
   const byRecent = (x, y) => new Date(y.published) - new Date(x.published);
 
+  // --- Topics (keyword rules, no AI): filter chips on the All view ---
+  const TOPICS = [
+    { key: 'agents', label: 'Agents', re: /\b(agents?|agentic|mcp|tool use|computer use|autonomous|automation|copilot|assistant)\b/i },
+    { key: 'models', label: 'Models', re: /\b(models?|gpt[-\s]?\d[\w.]*|claude|gemini|llama|qwen|deepseek|mistral|open[- ]weight|benchmark|reasoning|multimodal|frontier)\b/i },
+    { key: 'business', label: 'Business', re: /\b(funding|raises?|raised|valuation|ipo|acquir\w*|revenue|pricing|customers?|enterprise|startups?|partnership|deal|market|sales|layoffs?|hiring|business)\b/i },
+    { key: 'policy', label: 'Policy & safety', re: /\b(congress|senate|regulat\w*|laws?|lawsuit|court|policy|ban|copyright|privacy|safety|security|government|attorneys? general|ftc|national security)\b/i },
+    { key: 'open', label: 'Open source', re: /\b(open[- ]source|open[- ]weights?|github|hugging ?face|weights|local|on[- ]device|self[- ]host\w*|gguf)\b/i },
+    { key: 'devtools', label: 'Dev tools', re: /\b(api|sdk|developers?|coding|code|cli|ide|cursor|codex|framework|library|inference|rag|prompt)\b/i },
+  ];
+  let topicFilter = lsGet('topic', '');
+  const textOf = (x) => `${x.title || ''} ${x.summary || x.description || x.task || ''}`;
+  const matchesTopic = (x) => {
+    if (!topicFilter) return true;
+    const t = TOPICS.find(tp => tp.key === topicFilter);
+    return t ? t.re.test(textOf(x)) : true;
+  };
+
+  // --- Collapsible sections (state remembered on this device) ---
+  let collapsed = new Set(lsGet('collapsed', ['research']));
+  function sectionWrap(key, title, count, body, extraHead = '', note = '') {
+    const isCollapsed = collapsed.has(key);
+    return `<section class="feed-section sec-${key}" id="sec-${key}">
+      <div class="section-head">
+        <button class="section-toggle" data-collapse="${key}" aria-expanded="${!isCollapsed}">
+          <span class="chev">${isCollapsed ? '▸' : '▾'}</span><h2>${title}</h2>${count !== '' && count != null ? `<span class="section-count">${count}</span>` : ''}
+        </button>
+        ${note ? `<span class="section-note">${note}</span>` : ''}${extraHead}
+      </div>
+      ${isCollapsed ? '' : body}
+    </section>`;
+  }
+
+  function renderJumpNav(parts) {
+    jumpNav.hidden = false;
+    jumpNav.innerHTML = parts.map(p => `<button class="jump" data-jump="${p.key}">${p.label}</button>`).join('');
+  }
+  function renderTopicChips() {
+    topicChipsEl.hidden = false;
+    topicChipsEl.innerHTML = `<button class="chip${!topicFilter ? ' active' : ''}" data-topic="">All topics</button>` +
+      TOPICS.map(t => `<button class="chip${topicFilter === t.key ? ' active' : ''}" data-topic="${t.key}">${t.label}</button>`).join('');
+  }
+
   function renderBriefing() {
     resultInfo.hidden = true;
     emptyState.hidden = true;
     const topIds = new Set(lastTop.map(a => a.id));
-    const rest = allArticles.filter(a => !topIds.has(a.id) && !hiddenIds.has(a.id));
+    const rest = allArticles.filter(a => !topIds.has(a.id) && !hiddenIds.has(a.id) && matchesTopic(a));
     const labsCutoff = Date.now() - LABS_WINDOW_H * 3600000;
-    const allLabs = rest.filter(a => a.is_official);
-    const labs = allLabs.filter(a => new Date(a.published).getTime() >= labsCutoff).sort(byRecent);
+    const labs = rest.filter(a => a.is_official && a.section !== 'voices' && new Date(a.published).getTime() >= labsCutoff).sort(byRecent);
 
-    // News: newest first, at most N per source per day so one prolific blog can't dominate.
+    // News: by day; within a day, coverage/score plus a small boost for sources you open.
+    // At most N per source per day so one prolific blog can't dominate.
     const perDay = new Map();
-    // Within each day: coverage/score plus a small boost for sources you open.
     const dayKey = (a) => new Date(a.published).toDateString();
-    const news = rest.filter(a => !a.is_official && !a.is_research)
+    const news = rest.filter(a => !a.is_official && !a.is_research && a.section !== 'voices')
       .sort((x, y) => (new Date(dayKey(y)) - new Date(dayKey(x))) || ((y.score || 0) + affinityBoost(y)) - ((x.score || 0) + affinityBoost(x)))
       .filter(a => {
-      const key = `${a.source}|${dayLabel(a.published)}`;
-      const n = (perDay.get(key) || 0) + 1;
-      perDay.set(key, n);
-      return n <= NEWS_PER_SOURCE_PER_DAY;
-    });
+        const key = `${a.source}|${dayLabel(a.published)}`;
+        const n = (perDay.get(key) || 0) + 1;
+        perDay.set(key, n);
+        return n <= NEWS_PER_SOURCE_PER_DAY;
+      });
+    const voices = rest.filter(a => a.section === 'voices').sort(byRecent).slice(0, 6);
     const research = rest.filter(a => a.is_research).sort(byRecent);
+    const discussions = (extras.discussions || []).filter(matchesTopic);
+    const repos = (extras.repos || []).filter(matchesTopic);
+    const models = (extras.models || []).filter(m => !topicFilter || ['models', 'open'].includes(topicFilter));
+    const podcasts = (extras.podcasts || []).filter(matchesTopic);
 
     let i = 0;
-    let html = renderWatch();
+    const parts = [];
+    const add = (key, label, html) => { if (html) parts.push({ key, label, html }); };
 
-    html += `<section class="feed-section labs-section">${sectionHead('From the labs', labs.length || '',
-      '<button class="section-link" data-goto="labs">All lab posts →</button>')}`;
-    html += labs.length
-      ? labs.map(a => cardHTML(a, i++)).join('')
-      : `<p class="section-empty">No new lab posts in the last ${LABS_WINDOW_H} hours.</p>`;
-    html += '</section>';
+    add('watch', 'Watch', renderWatch());
+    add('labs', 'Labs', sectionWrap('labs', 'From the labs', labs.length || '',
+      labs.length ? labs.map(a => cardHTML(a, i++)).join('') : `<p class="section-empty">No new lab posts in the last ${LABS_WINDOW_H} hours.</p>`,
+      '<button class="section-link" data-goto="labs">All lab posts →</button>'));
 
     if (news.length) {
       const shown = news.slice(0, newsLimit);
       let lastDay = '';
-      html += `<section class="feed-section">${sectionHead('In the news', '')}`;
+      let body = '';
       shown.forEach(a => {
         const day = dayLabel(a.published);
-        if (day !== lastDay) { html += `<div class="day-label">${day}</div>`; lastDay = day; }
-        html += cardHTML(a, i++);
+        if (day !== lastDay) { body += `<div class="day-label">${day}</div>`; lastDay = day; }
+        body += cardHTML(a, i++);
       });
-      if (news.length > shown.length) {
-        html += `<button class="btn-more" data-more="news">Show ${Math.min(NEWS_PAGE, news.length - shown.length)} more</button>`;
-      } else {
-        html += '<p class="section-empty">You’re caught up.</p>';
-      }
-      html += '</section>';
+      body += news.length > shown.length
+        ? `<button class="btn-more" data-more="news">Show ${Math.min(NEWS_PAGE, news.length - shown.length)} more</button>`
+        : '<p class="section-empty">You’re caught up.</p>';
+      add('news', 'News', sectionWrap('news', 'In the news', '', body));
     }
-
+    if (discussions.length) {
+      add('discuss', 'Discussions', sectionWrap('discuss', 'Discussions', discussions.length,
+        `<div class="compact-list">${discussions.map(discussionRow).join('')}</div>`, '', 'Hacker News, last 48h'));
+    }
+    if (repos.length || models.length) {
+      add('tools', 'Tools', sectionWrap('tools', 'Tools & models', '', toolsBody(repos, models), '', 'New on GitHub and Hugging Face'));
+    }
+    if (podcasts.length) {
+      add('pods', 'Listen', sectionWrap('pods', 'Listen', '', `<div class="pod-list">${podcasts.slice(0, 8).map(podcastCard).join('')}</div>`, '', 'Plays right here'));
+    }
+    if (voices.length) {
+      add('voices', 'Voices', sectionWrap('voices', 'Voices', voices.length, voices.map(a => cardHTML(a, i++)).join(''), '', 'Analysis from people worth reading'));
+    }
     if (research.length) {
-      html += `<section class="feed-section">
-        <button class="research-toggle" data-more="research" aria-expanded="${researchOpen}">
-          <span>${research.length} new research papers</span><span class="chev">${researchOpen ? '▴' : '▾'}</span>
-        </button>
-        ${researchOpen ? `<div class="compact-list">${research.map(a => cardHTML(a, i++)).join('')}</div>` : ''}
-      </section>`;
+      add('research', 'Research', sectionWrap('research', 'Research papers', research.length,
+        `<div class="compact-list">${research.map(a => cardHTML(a, i++)).join('')}</div>`));
     }
-    articleList.innerHTML = html;
+    articleList.innerHTML = parts.map(p => p.html).join('') ||
+      '<p class="section-empty">Nothing matches this topic today. Try "All topics".</p>';
+    renderJumpNav([...(lastTop.length ? [{ key: 'top', label: 'Top' }] : []), ...parts]);
+  }
+
+  // --- Discussions (Hacker News) ---
+  function domainOf(url) { try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return ''; } }
+  function discussionRow(h) {
+    const read = readSet.has(h.id);
+    return `<div class="disc-row${read ? ' read' : ''}">
+      <a class="disc-title" href="${escAttr(h.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(h.id)}">${escText(h.title)}</a>
+      <div class="card-meta"><span class="disc-points">▲ ${h.points}</span><span>·</span>
+        <a class="disc-link" href="${escAttr(h.discussion_url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(h.id)}">${h.comments} comments</a>
+        <span>·</span><span>${escText(domainOf(h.url))}</span><span>·</span><span>${getTimeAgo(h.published)}</span></div>
+    </div>`;
+  }
+
+  // --- Tools: new GitHub repos and trending Hugging Face models ---
+  function toolsBody(repos, models) {
+    const repoRows = repos.map(r => `
+      <a class="tool-row" href="${escAttr(r.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(r.id)}">
+        <span class="tool-name">${escText(r.title)}</span>
+        ${r.description ? `<span class="tool-desc">${escText(r.description)}</span>` : ''}
+        <span class="tool-meta">★ ${fmtViews(r.stars)}${r.language ? ` · ${escText(r.language)}` : ''} · created ${getTimeAgo(r.published)}</span>
+      </a>`).join('');
+    const modelRows = models.map(m => `
+      <a class="tool-row" href="${escAttr(m.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(m.id)}">
+        <span class="tool-name">${escText(m.title)}</span>
+        <span class="tool-meta">${m.task ? `${escText(m.task)} · ` : ''}♥ ${fmtViews(m.likes)} · ${fmtViews(m.downloads)} downloads</span>
+      </a>`).join('');
+    return `<div class="tools-grid">
+      ${repoRows ? `<div><div class="sub-label">New repos gaining stars</div><div class="compact-list">${repoRows}</div></div>` : ''}
+      ${modelRows ? `<div><div class="sub-label">Trending models</div><div class="compact-list">${modelRows}</div></div>` : ''}
+    </div>`;
+  }
+
+  // --- Podcasts: play inside the app ---
+  function fmtDuration(d) {
+    if (!d) return '';
+    if (/^\d+$/.test(d)) { const s = +d; return s >= 3600 ? `${Math.floor(s / 3600)}h ${Math.round((s % 3600) / 60)}m` : `${Math.round(s / 60)} min`; }
+    const p = d.split(':').map(Number);
+    if (p.length === 3) return `${p[0]}h ${p[1]}m`;
+    if (p.length === 2) return `${p[0]} min`;
+    return d;
+  }
+  function podcastCard(p) {
+    const read = readSet.has(p.id);
+    const art = /^https:\/\//.test(p.artwork || '') ? p.artwork : '';
+    const canPlay = /^https:\/\//.test(p.audio || '');
+    return `<div class="pod-card${read ? ' read' : ''}">
+      ${art ? `<img class="pod-art" src="${escAttr(art)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}
+      <div class="pod-body">
+        <div class="card-meta top"><span class="card-source">${escText(p.show)}</span><span>·</span><span>${getTimeAgo(p.published)}</span>${p.duration ? `<span>· ${escText(fmtDuration(p.duration))}</span>` : ''}</div>
+        <div class="pod-title">${escText(p.title)}</div>
+        <div class="pod-actions">
+          ${canPlay ? `<button class="btn-listen" data-listen="${escAttr(p.id)}">▶ Play here</button>` : ''}
+          <a class="pod-link" href="${escAttr(p.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(p.id)}">Episode page ↗</a>
+        </div>
+      </div>
+    </div>`;
   }
 
   // --- Watch: best video per lens (Sell / Build / Frontier) ---
@@ -314,8 +433,9 @@
   ];
   const watchedKey = (v) => `yt:${v.id}`;
   function pickVideos() {
+    const pool = videos.filter(matchesTopic);
     // Unwatched first, then by outperformance; one per channel in the top picks.
-    const sorted = [...videos].sort((a, b) =>
+    const sorted = [...pool].sort((a, b) =>
       (readSet.has(watchedKey(a)) - readSet.has(watchedKey(b))) || (b.outperformance - a.outperformance));
     const used = new Set();
     const picks = [];
@@ -339,28 +459,29 @@
   function videoCard(v) {
     const label = (BUCKETS.find(b => b.key === v.bucket) || {}).label || v.bucket;
     const watched = readSet.has(watchedKey(v));
-    const lift = v.outperformance >= 1.5 ? `${v.outperformance.toFixed(1)}\u00d7 usual views` : `${fmtViews(v.views)} views`;
+    const lift = v.outperformance >= 1.5 ? `${v.outperformance.toFixed(1)}× usual views` : `${fmtViews(v.views)} views`;
     const thumb = /^https:\/\/i\d?\.ytimg\.com\//.test(v.thumbnail || '') ? v.thumbnail : '';
     return `
-      <a class="video-card${watched ? ' read' : ''}" href="${escAttr(v.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(watchedKey(v))}">
-        <span class="video-thumb">${thumb ? `<img src="${escAttr(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<span class="video-bucket">${escText(label)}</span></span>
-        <span class="video-body">
+      <div class="video-card${watched ? ' read' : ''}">
+        <button class="video-thumb" data-play="${escAttr(v.id)}" aria-label="Play here: ${escAttr(v.title)}">
+          ${thumb ? `<img src="${escAttr(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}
+          <span class="video-bucket">${escText(label)}</span><span class="play-btn" aria-hidden="true">▶</span>
+        </button>
+        <a class="video-body" href="${escAttr(v.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(watchedKey(v))}">
           <span class="video-title">${escText(v.title)}</span>
-          <span class="video-meta">${escText(v.channel)} \u00b7 ${getTimeAgo(v.published)}</span>
-          <span class="video-lift">${lift}${watched ? ' \u00b7 watched' : ''}</span>
-        </span>
-      </a>`;
+          <span class="video-meta">${escText(v.channel)} · ${getTimeAgo(v.published)}</span>
+          <span class="video-lift">${lift}${watched ? ' · watched' : ''}</span>
+        </a>
+      </div>`;
   }
   function renderWatch() {
     if (!videos.length) return '';
     const { picks, more } = pickVideos();
     if (!picks.length) return '';
-    return `<section class="feed-section watch-section">
-      ${sectionHead('Watch', '', '<span class="section-note">Best per lens, ranked against each channel\u2019s usual views</span>')}
-      <div class="video-row">${picks.map(videoCard).join('')}</div>
+    const body = `<div class="video-row">${picks.map(videoCard).join('')}</div>
       ${more.length ? `<button class="btn-more" data-more="videos">${videosOpen ? 'Hide' : `${more.length} more videos`}</button>` : ''}
-      ${videosOpen ? `<div class="video-grid">${more.map(videoCard).join('')}</div>` : ''}
-    </section>`;
+      ${videosOpen ? `<div class="video-grid">${more.map(videoCard).join('')}</div>` : ''}`;
+    return sectionWrap('watch', 'Watch', '', body, '', 'Tap a thumbnail to play here');
   }
 
   function renderFlat(query) {
@@ -421,6 +542,7 @@
     return `<span class="avatar ${size}" style="background:${bg}" aria-hidden="true">${escText(initials)}</span>`;
   }
 
+  const safeImg = (u) => /^https:\/\/[^\s"'<>]+$/.test(u || '');
   function storyOf(a) { return a.story_id ? storyById.get(a.story_id) : null; }
 
   function cleanSummary(a) {
@@ -491,6 +613,7 @@
             <a class="btn-read" href="${escAttr(a.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(a.id)}">Read article ↗</a>
           </div>` : ''}
         </div>
+        ${safeImg(a.image) ? `<img class="card-thumb" src="${escAttr(a.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
         <span class="card-actions">
           ${saveBtn}
           ${expandable ? '<span class="chev" aria-hidden="true">▾</span>' : '<span class="ext" aria-hidden="true">↗</span>'}
@@ -546,6 +669,53 @@
     const save = e.target.closest('[data-save]');
     if (save) { e.preventDefault(); e.stopPropagation(); toggleSave(save.dataset.save, save); return; }
 
+    const col = e.target.closest('[data-collapse]');
+    if (col) {
+      const k = col.dataset.collapse;
+      if (collapsed.has(k)) collapsed.delete(k); else collapsed.add(k);
+      lsSet('collapsed', [...collapsed]);
+      renderBriefing();
+      return;
+    }
+    const jump = e.target.closest('[data-jump]');
+    if (jump) {
+      const k = jump.dataset.jump;
+      if (collapsed.has(k)) { collapsed.delete(k); lsSet('collapsed', [...collapsed]); renderBriefing(); }
+      const el = k === 'top' ? takeawaysEl : document.getElementById(`sec-${k}`);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    const topic = e.target.closest('[data-topic]');
+    if (topic) {
+      topicFilter = topic.dataset.topic;
+      lsSet('topic', topicFilter);
+      newsLimit = NEWS_PAGE;
+      render();
+      return;
+    }
+    const play = e.target.closest('[data-play]');
+    if (play) {
+      const vid = play.dataset.play;
+      if (!/^[\w-]{6,20}$/.test(vid)) return;
+      const box = document.createElement('div');
+      box.className = 'video-thumb playing';
+      box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${vid}?autoplay=1&playsinline=1&rel=0" title="YouTube video"
+        allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+      play.replaceWith(box);
+      markRead(`yt:${vid}`);
+      return;
+    }
+    const listen = e.target.closest('[data-listen]');
+    if (listen) {
+      const ep = (extras.podcasts || []).find(p => p.id === listen.dataset.listen);
+      if (!ep || !/^https:\/\//.test(ep.audio)) return;
+      const audio = document.createElement('audio');
+      audio.controls = true; audio.autoplay = true; audio.preload = 'auto'; audio.src = ep.audio;
+      audio.className = 'pod-audio';
+      listen.replaceWith(audio);
+      markRead(ep.id);
+      return;
+    }
     const more = e.target.closest('[data-more]');
     if (more) {
       if (more.dataset.more === 'news') newsLimit += NEWS_PAGE;

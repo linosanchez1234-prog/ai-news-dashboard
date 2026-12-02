@@ -237,6 +237,30 @@ def clean_coverage(articles):
     return articles
 
 
+_IMG_RE = re.compile(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', re.IGNORECASE)
+_BAD_IMG_RE = re.compile(r"(pixel|tracking|feedburner|gravatar|emoji|1x1|spacer|\.gif(\?|$))", re.IGNORECASE)
+
+
+def extract_image(entry, raw_html=""):
+    """Best thumbnail for a feed entry: media tags, image enclosures, then the first <img>."""
+    candidates = []
+    for key in ("media_thumbnail", "media_content"):
+        for m in entry.get(key, []) or []:
+            url = m.get("url", "")
+            if key == "media_content" and m.get("medium") not in (None, "image") and not str(m.get("type", "")).startswith("image"):
+                continue
+            candidates.append(url)
+    for enc in entry.get("enclosures", []) or []:
+        if str(enc.get("type", "")).startswith("image"):
+            candidates.append(enc.get("href") or enc.get("url", ""))
+    contents = " ".join(c.get("value", "") for c in (entry.get("content", []) or []))
+    candidates.extend(_IMG_RE.findall(f"{raw_html} {contents}"))
+    for url in candidates:
+        if url and url.startswith("https://") and not _BAD_IMG_RE.search(url):
+            return url[:500]
+    return None
+
+
 def filter_by_age(articles, now=None):
     """Keep news from the last MAX_AGE_DAYS and research from the last MAX_AGE_RESEARCH_DAYS."""
     now = now or datetime.now(timezone.utc)
@@ -328,11 +352,8 @@ def fetch_single_feed(feed_cfg, health):
             if not title:
                 continue
 
-            summary = strip_html(
-                getattr(entry, "summary", "")
-                or getattr(entry, "description", "")
-                or ""
-            )
+            raw_summary = (getattr(entry, "summary", "") or getattr(entry, "description", "") or "")
+            summary = strip_html(raw_summary)
 
             article = {
                 "id": generate_article_id(link, source_name=feed_name, title=title),
@@ -345,7 +366,11 @@ def fetch_single_feed(feed_cfg, health):
                 "authority_weight": feed_cfg.get("authority_weight", 10),
                 "is_research": feed_cfg.get("is_research", False),
                 "is_aggregator": feed_cfg.get("is_aggregator", False),
+                "section": feed_cfg.get("section", "news"),
             }
+            image = extract_image(entry, raw_summary)
+            if image:
+                article["image"] = image
 
             if is_arxiv:
                 arxiv_id = extract_arxiv_id(link)
@@ -448,7 +473,7 @@ def feed_failures(health):
     return failed
 
 
-def write_latest_json(articles, health=None, videos=None, videos_failed=None, stories=None):
+def write_latest_json(articles, health=None, videos=None, videos_failed=None, stories=None, extras=None):
     """Write articles to docs/data/latest.json."""
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -459,6 +484,7 @@ def write_latest_json(articles, health=None, videos=None, videos_failed=None, st
         "feeds_failed": feed_failures(health) + list(videos_failed or []),
         "videos": videos or [],
         "stories": stories or [],
+        "extras": extras or {},
         "articles": articles,
     }
 
@@ -634,6 +660,15 @@ def main():
     except Exception as exc:
         print(f"[enrich] skipped: {exc}")
 
+    # 7a3. Discussions, trending repos/models, podcasts (free APIs; never break the run)
+    extras, extras_failed = {}, []
+    try:
+        import fetch_extra
+        extras, extras_failed = fetch_extra.fetch_all(config, USER_AGENT, os.environ.get("GITHUB_TOKEN"))
+        print("[extras] " + ", ".join(f"{k}={len(v)}" for k, v in extras.items()))
+    except Exception as exc:
+        print(f"[extras] skipped: {exc}")
+
     # 7b. Videos for the "Watch" section (never allowed to break the news run)
     videos, videos_failed = [], []
     try:
@@ -644,7 +679,7 @@ def main():
         print(f"[videos] skipped: {exc}")
 
     # 8. Write output
-    write_latest_json(all_articles, updated_health, videos, videos_failed, stories)
+    write_latest_json(all_articles, updated_health, videos, list(videos_failed) + list(extras_failed), stories, extras)
     write_archive(all_articles)
 
     # 9. Prune old archive files

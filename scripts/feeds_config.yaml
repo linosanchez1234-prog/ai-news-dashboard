@@ -123,6 +123,33 @@ feeds:
     authority_weight: 22
     is_aggregator: true
 
+  # Voices: analysis from people worth reading (shown in their own section)
+  - name: "One Useful Thing (Ethan Mollick)"
+    url: "https://www.oneusefulthing.org/feed"
+    tier: 3
+    authority_weight: 30
+    section: voices
+  - name: "Import AI (Jack Clark)"
+    url: "https://importai.substack.com/feed"
+    tier: 3
+    authority_weight: 30
+    section: voices
+  - name: "Latent Space"
+    url: "https://www.latent.space/feed"
+    tier: 3
+    authority_weight: 30
+    section: voices
+  - name: "Lenny's Newsletter"
+    url: "https://www.lennysnewsletter.com/feed"
+    tier: 3
+    authority_weight: 28
+    section: voices
+  - name: "Stratechery (Ben Thompson)"
+    url: "https://stratechery.com/feed/"
+    tier: 3
+    authority_weight: 30
+    section: voices
+
   - name: "Simon Willison"
     url: "https://simonwillison.net/atom/everything/"
     tier: 2
@@ -178,3 +205,14 @@ video_channels:
   - { name: "Anthropic",       handle: "@anthropic-ai",         channel_id: "UCrDwWp7EBBv4NwvScIpBDOA", bucket: "Build" }
   - { name: "AI Explained",    handle: "@aiexplained-official", channel_id: "UCNJ1Ymd5yFuUPtn21xtRbbw", bucket: "Frontier" }
   - { name: "Andrej Karpathy", handle: "@AndrejKarpathy",       channel_id: "UCXUPKJO5MZQN11PqgIvyuvQ", bucket: "Frontier" }
+
+# ---------------------------------------------------------------------------
+# Podcasts: feed URLs are looked up daily in Apple's free podcast directory.
+# match = text that must appear in the show's name (search returns lookalikes).
+# ---------------------------------------------------------------------------
+podcasts:
+  - { name: "Latent Space",          term: "Latent Space AI engineers podcast", match: "latent space",          bucket: "Build" }
+  - { name: "No Priors",             term: "No Priors",                         match: "no priors",             bucket: "Frontier" }
+  - { name: "Lenny's Podcast",       term: "Lenny's Podcast",                   match: "lenny",                 bucket: "Sell" }
+  - { name: "My First Million",      term: "My First Million",                  match: "my first million",      bucket: "Sell" }
+  - { name: "The Cognitive Revolution", term: "The Cognitive Revolution AI",    match: "cognitive revolution",  bucket: "Build" }

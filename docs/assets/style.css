@@ -558,3 +558,95 @@ body { padding-bottom: env(safe-area-inset-bottom); }
 }
 .more-coverage a:hover { background: var(--bg-card-hover); }
 .more-coverage .avatar.sm { margin-top: 1px; }
+
+/* ===== Navigation: jump bar + topic chips (All view) ===== */
+.jump-nav, .topic-chips {
+  display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 6px 0; -webkit-overflow-scrolling: touch;
+}
+.jump-nav::-webkit-scrollbar, .topic-chips::-webkit-scrollbar { display: none; }
+.jump {
+  flex-shrink: 0; font: inherit; font-size: 0.78rem; font-weight: 600; cursor: pointer; white-space: nowrap;
+  color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px;
+}
+.jump:hover { border-color: var(--accent); color: var(--accent); }
+.topic-chips { padding-top: 0; padding-bottom: 12px; }
+.topic-chips .chip { flex-shrink: 0; white-space: nowrap; }
+.feed-section, #takeaways { scroll-margin-top: 140px; }
+@media (max-width: 640px) { .feed-section, #takeaways { scroll-margin-top: 110px; } }
+@media (pointer: coarse) { .jump, .topic-chips .chip { min-height: 36px; } }
+
+/* ===== Collapsible section headers ===== */
+.section-toggle {
+  display: flex; align-items: center; gap: 8px; background: none; border: none; padding: 4px 0; cursor: pointer;
+  font: inherit; color: inherit; text-align: left;
+}
+.section-toggle .chev { color: var(--text-muted); font-size: 0.8rem; width: 12px; }
+.section-toggle:hover h2 { color: var(--text); }
+.section-head .section-note { margin-left: auto; }
+.section-head .section-link { margin-left: 12px; }
+@media (pointer: coarse) { .section-toggle { min-height: 44px; } }
+
+/* ===== Images ===== */
+.card-thumb {
+  flex-shrink: 0; width: 84px; height: 84px; object-fit: cover; border-radius: 10px; background: var(--chip-bg);
+}
+.takeaway-img {
+  display: block; width: calc(100% + 32px); margin: -16px -16px 4px; height: 120px; object-fit: cover;
+  border-radius: 12px 12px 0 0; background: var(--chip-bg);
+}
+@media (max-width: 640px) { .card-thumb { width: 64px; height: 64px; } }
+
+/* ===== Video: play in place ===== */
+.video-card .video-thumb { border: none; padding: 0; cursor: pointer; width: 100%; font: inherit; }
+.video-card .video-body { text-decoration: none; color: var(--text); }
+.play-btn {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 52px; height: 52px; border-radius: 50%; background: rgba(15, 23, 42, 0.72); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 1.2rem; padding-left: 3px;
+}
+.video-thumb.playing iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* ===== Discussions ===== */
+.disc-row { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+.compact-list .disc-row:last-child { border-bottom: none; }
+.disc-row.read { opacity: 0.55; }
+.disc-title { color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.92rem; line-height: 1.35; }
+.disc-title:hover { color: var(--text-link); }
+.disc-points { color: #ea580c; font-weight: 700; }
+.disc-link { color: var(--text-link); text-decoration: none; }
+
+/* ===== Tools ===== */
+.tools-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.sub-label { font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px; }
+.tool-row {
+  display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border-bottom: 1px solid var(--border);
+  text-decoration: none; color: var(--text); overflow-wrap: anywhere;
+}
+.compact-list .tool-row:last-child { border-bottom: none; }
+.tool-row:hover { background: var(--bg-card-hover); }
+.tool-name { font-weight: 700; font-size: 0.88rem; }
+.tool-desc { font-size: 0.82rem; color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tool-meta { font-size: 0.74rem; color: var(--text-muted); }
+@media (max-width: 760px) { .tools-grid { grid-template-columns: 1fr; } }
+
+/* ===== Podcasts ===== */
+.pod-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pod-card {
+  display: flex; gap: 12px; padding: 12px; background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow); min-width: 0;
+}
+.pod-card.read { opacity: 0.7; }
+.pod-art { width: 72px; height: 72px; border-radius: 10px; object-fit: cover; flex-shrink: 0; background: var(--chip-bg); }
+.pod-body { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.pod-title { font-weight: 600; font-size: 0.9rem; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pod-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: auto; }
+.btn-listen {
+  font: inherit; font-size: 0.8rem; font-weight: 700; cursor: pointer; color: #fff; background: var(--accent);
+  border: none; border-radius: 999px; padding: 6px 12px;
+}
+.pod-link { font-size: 0.78rem; color: var(--text-link); text-decoration: none; }
+.pod-audio { width: 100%; height: 36px; }
+@media (max-width: 760px) { .pod-list { grid-template-columns: 1fr; } }
+
+/* Inside "From the labs" every card is a lab post, so the badge is noise. */
+.sec-labs .official-badge { display: none; }
