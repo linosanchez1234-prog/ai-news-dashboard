@@ -16,6 +16,8 @@
 
   // --- State ---
   let allArticles = [];
+  let videos = [];
+  let videosOpen = false;
   let byId = new Map();
   let lastUpdated = null;
   let feedsFailed = [];
@@ -112,6 +114,7 @@
       byId = new Map(allArticles.map(a => [a.id, a]));
       lastUpdated = data.last_updated;
       feedsFailed = data.feeds_failed || [];
+      videos = (data.videos || []).filter(v => v.id && v.url);
       startVisit(allArticles.map(a => a.id));
       loadingState.hidden = true;
       render();
@@ -236,7 +239,7 @@
     const research = rest.filter(a => a.is_research).sort(byRecent);
 
     let i = 0;
-    let html = '';
+    let html = renderWatch();
 
     html += `<section class="feed-section labs-section">${sectionHead('From the labs', labs.length || '',
       '<button class="section-link" data-goto="labs">All lab posts →</button>')}`;
@@ -271,6 +274,64 @@
       </section>`;
     }
     articleList.innerHTML = html;
+  }
+
+  // --- Watch: best video per lens (Sell / Build / Frontier) ---
+  // Ranked in the pipeline by views relative to the channel's own normal.
+  const BUCKETS = [
+    { key: 'Sell', label: 'Selling' },
+    { key: 'Build', label: 'Building' },
+    { key: 'Frontier', label: 'Frontier' },
+  ];
+  const watchedKey = (v) => `yt:${v.id}`;
+  function pickVideos() {
+    // Unwatched first, then by outperformance; one per channel in the top picks.
+    const sorted = [...videos].sort((a, b) =>
+      (readSet.has(watchedKey(a)) - readSet.has(watchedKey(b))) || (b.outperformance - a.outperformance));
+    const used = new Set();
+    const picks = [];
+    for (const b of BUCKETS) {
+      const v = sorted.find(x => x.bucket === b.key && !used.has(x.channel));
+      if (v) { picks.push(v); used.add(v.channel); }
+    }
+    const perChannel = new Map();
+    const more = sorted.filter(v => !picks.includes(v)).filter(v => {
+      const n = (perChannel.get(v.channel) || 0) + 1;
+      perChannel.set(v.channel, n);
+      return n <= 2;
+    }).slice(0, 9);
+    return { picks, more };
+  }
+  function fmtViews(n) {
+    if (n >= 1e6) return `${(n / 1e6).toFixed(n >= 1e7 ? 0 : 1)}M`;
+    if (n >= 1e3) return `${Math.round(n / 1e3)}k`;
+    return String(n || 0);
+  }
+  function videoCard(v) {
+    const label = (BUCKETS.find(b => b.key === v.bucket) || {}).label || v.bucket;
+    const watched = readSet.has(watchedKey(v));
+    const lift = v.outperformance >= 1.5 ? `${v.outperformance.toFixed(1)}\u00d7 usual views` : `${fmtViews(v.views)} views`;
+    const thumb = /^https:\/\/i\d?\.ytimg\.com\//.test(v.thumbnail || '') ? v.thumbnail : '';
+    return `
+      <a class="video-card${watched ? ' read' : ''}" href="${escAttr(v.url)}" target="_blank" rel="noopener noreferrer" data-open="${escAttr(watchedKey(v))}">
+        <span class="video-thumb">${thumb ? `<img src="${escAttr(thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<span class="video-bucket">${escText(label)}</span></span>
+        <span class="video-body">
+          <span class="video-title">${escText(v.title)}</span>
+          <span class="video-meta">${escText(v.channel)} \u00b7 ${getTimeAgo(v.published)}</span>
+          <span class="video-lift">${lift}${watched ? ' \u00b7 watched' : ''}</span>
+        </span>
+      </a>`;
+  }
+  function renderWatch() {
+    if (!videos.length) return '';
+    const { picks, more } = pickVideos();
+    if (!picks.length) return '';
+    return `<section class="feed-section watch-section">
+      ${sectionHead('Watch', '', '<span class="section-note">Best per lens, ranked against each channel\u2019s usual views</span>')}
+      <div class="video-row">${picks.map(videoCard).join('')}</div>
+      ${more.length ? `<button class="btn-more" data-more="videos">${videosOpen ? 'Hide' : `${more.length} more videos`}</button>` : ''}
+      ${videosOpen ? `<div class="video-grid">${more.map(videoCard).join('')}</div>` : ''}
+    </section>`;
   }
 
   function renderFlat(query) {
@@ -405,6 +466,7 @@
     readSet.add(id);
     saveRead();
     document.querySelectorAll(`.article-card[data-id="${CSS.escape(id)}"]`).forEach(c => c.classList.add('read'));
+    document.querySelectorAll(`.video-card[data-open="${CSS.escape(id)}"]`).forEach(c => c.classList.add('read'));
     document.querySelectorAll(`.article-card[data-id="${CSS.escape(id)}"] .new-badge`).forEach(b => b.remove());
     const n = allArticles.filter(a => !a.is_research && isNew(a)).length;
     newCountEl.hidden = !n;
@@ -449,6 +511,7 @@
     if (more) {
       if (more.dataset.more === 'news') newsLimit += NEWS_PAGE;
       if (more.dataset.more === 'research') researchOpen = !researchOpen;
+      if (more.dataset.more === 'videos') videosOpen = !videosOpen;
       renderBriefing();
       return;
     }

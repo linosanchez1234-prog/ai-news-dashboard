@@ -157,3 +157,24 @@ feeds:
     is_aggregator: true
     backfill_only: true
     min_articles_threshold: 10
+
+# ---------------------------------------------------------------------------
+# YouTube channels for the "Watch" section (free public RSS, includes views).
+# Chosen for building and selling productized AI services. bucket is one of:
+#   Sell     - packaging, pricing and finding buyers, from operators with numbers
+#   Build    - what AI reliably does in production today
+#   Frontier - sober reads on new capabilities (spot services before they're crowded)
+# topic_filter: true = broad channel; keep only AI/business-topic videos.
+# Channel IDs resolved from handles on 2026-12-02.
+# ---------------------------------------------------------------------------
+video_channels:
+  - { name: "Y Combinator",    handle: "@ycombinator",          channel_id: "UCcefcZRL2oaA_uBNeo5UOWg", bucket: "Sell", topic_filter: true }
+  - { name: "Lenny's Podcast", handle: "@LennysPodcast",        channel_id: "UC6t1O76G0jYXOAoYCm153dA", bucket: "Sell" }
+  - { name: "MicroConf",       handle: "@MicroConf",            channel_id: "UCroeMSea_O-xfgDvgbJGVQA", bucket: "Sell" }
+  - { name: "Alex Hormozi",    handle: "@AlexHormozi",          channel_id: "UCUyDOdBWhC1MCxEjC46d-zw", bucket: "Sell", topic_filter: true }
+  - { name: "Greg Isenberg",   handle: "@GregIsenberg",         channel_id: "UCPjNBjflYl0-HQtUvOx0Ibw", bucket: "Sell" }
+  - { name: "AI Engineer",     handle: "@aiDotEngineer",        channel_id: "UCLKPca3kwwd-B59HNr-_lvA", bucket: "Build" }
+  - { name: "Latent Space",    handle: "@LatentSpacePod",       channel_id: "UCxBcwypKK-W3GHd_RZ9FZrQ", bucket: "Build" }
+  - { name: "Anthropic",       handle: "@anthropic-ai",         channel_id: "UCrDwWp7EBBv4NwvScIpBDOA", bucket: "Build" }
+  - { name: "AI Explained",    handle: "@aiexplained-official", channel_id: "UCNJ1Ymd5yFuUPtn21xtRbbw", bucket: "Frontier" }
+  - { name: "Andrej Karpathy", handle: "@AndrejKarpathy",       channel_id: "UCXUPKJO5MZQN11PqgIvyuvQ", bucket: "Frontier" }

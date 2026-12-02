@@ -434,7 +434,7 @@ def feed_failures(health):
     return failed
 
 
-def write_latest_json(articles, health=None):
+def write_latest_json(articles, health=None, videos=None, videos_failed=None):
     """Write articles to docs/data/latest.json."""
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -442,7 +442,8 @@ def write_latest_json(articles, health=None):
         "schema_version": SCHEMA_VERSION,
         "last_updated": datetime.now(timezone.utc).isoformat(),
         "article_count": len(articles),
-        "feeds_failed": feed_failures(health),
+        "feeds_failed": feed_failures(health) + list(videos_failed or []),
+        "videos": videos or [],
         "articles": articles,
     }
 
@@ -601,8 +602,17 @@ def main():
         tier_counts[a.get("tier", "Unknown")] = tier_counts.get(a.get("tier", "Unknown"), 0) + 1
     print(f"[score] Tier distribution: {tier_counts}")
 
+    # 7b. Videos for the "Watch" section (never allowed to break the news run)
+    videos, videos_failed = [], []
+    try:
+        from fetch_videos import fetch_videos
+        videos, videos_failed = fetch_videos(config.get("video_channels", []), USER_AGENT)
+        print(f"[videos] {len(videos)} recent video(s), {len(videos_failed)} channel(s) failed")
+    except Exception as exc:
+        print(f"[videos] skipped: {exc}")
+
     # 8. Write output
-    write_latest_json(all_articles, updated_health)
+    write_latest_json(all_articles, updated_health, videos, videos_failed)
     write_archive(all_articles)
 
     # 9. Prune old archive files
