@@ -54,6 +54,8 @@ MAX_AGE_DAYS = 14
 MAX_AGE_RESEARCH_DAYS = 3
 # arXiv's daily feeds alone carry ~700 same-day papers, which buried the news.
 MAX_RESEARCH_ARTICLES = 75
+# Research scores at half weight so fresh papers sit below fresh news.
+RESEARCH_SCORE_FACTOR = 0.5
 SCHEMA_VERSION = 2
 
 # ---------------------------------------------------------------------------
@@ -343,10 +345,12 @@ def score_articles(articles):
 
     Scoring factors:
       - authority_weight from feed config (0-40 range)
-      - recency bonus (up to 30 points, decays over 48 hours)
-      - research bonus (+10 for research papers)
+      - recency bonus (up to 30 points, linear decay over 48 hours)
+      - cross-coverage bonus (+5 per other source covering the story, max 15)
+      - research papers count at half weight: arXiv posts hundreds of fresh
+        papers a day, and a bonus here used to push them above all news
 
-    Tiers are assigned after all scores are computed:
+    Tiers are assigned among news articles only (research is always Standard):
       - Trending  = top 10 %
       - Notable   = top 30 % (but not Trending)
       - Standard  = everything else
@@ -354,10 +358,7 @@ def score_articles(articles):
     now = datetime.now(timezone.utc)
 
     for article in articles:
-        score = 0.0
-
-        # Authority weight
-        score += article.get("authority_weight", 10)
+        score = float(article.get("authority_weight", 10))
 
         # Recency bonus (max 30 pts, linear decay over 48 h)
         try:
@@ -365,28 +366,29 @@ def score_articles(articles):
             if pub.tzinfo is None:
                 pub = pub.replace(tzinfo=timezone.utc)
             age_hours = max(0, (now - pub).total_seconds() / 3600)
-            recency_bonus = max(0, 30 * (1 - age_hours / 48))
-            score += recency_bonus
+            score += max(0, 30 * (1 - age_hours / 48))
         except Exception:
             pass
 
-        # Research bonus
         if article.get("is_research"):
-            score += 10
+            score *= RESEARCH_SCORE_FACTOR
+
+        # Stories several outlets picked up rank higher ("Most discussed")
+        score += min(15, 5 * len(article.get("also_covered_by") or []))
 
         article["score"] = round(score, 2)
 
-    # Sort descending for tier assignment
     scored = sorted(articles, key=lambda a: a["score"], reverse=True)
-    total = len(scored)
-    if total == 0:
-        return scored
+    news = [a for a in scored if not a.get("is_research")]
+    top_10_cutoff = max(1, int(len(news) * 0.10))
+    top_30_cutoff = max(top_10_cutoff + 1, int(len(news) * 0.30))
+    rank = {id(a): i for i, a in enumerate(news)}
 
-    top_10_cutoff = max(1, int(total * 0.10))
-    top_30_cutoff = max(top_10_cutoff + 1, int(total * 0.30))
-
-    for idx, article in enumerate(scored):
-        if idx < top_10_cutoff:
+    for article in scored:
+        idx = rank.get(id(article))
+        if idx is None:
+            article["tier"] = "Standard"
+        elif idx < top_10_cutoff:
             article["tier"] = "Trending"
         elif idx < top_30_cutoff:
             article["tier"] = "Notable"

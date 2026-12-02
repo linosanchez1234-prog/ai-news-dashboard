@@ -6,7 +6,7 @@ A daily AI news dashboard that auto-updates every morning via GitHub Actions. Re
 
 - **20 RSS feeds** from top AI sources (TechCrunch, Ars Technica, The Verge, MIT Tech Review, OpenAI, DeepMind, HuggingFace, arXiv, etc.)
 - **Smart dedup**: 3-layer deduplication (URL normalization, arXiv paper IDs, fuzzy title matching)
-- **Relevance scoring**: articles ranked by source authority, recency, cross-coverage, and keyword salience
+- **Relevance scoring**: source authority + recency (48h decay) + cross-coverage bonus; research papers count at half weight so they sit below fresh news
 - **Category filtering**: Claude, ChatGPT, Gemini, Manus, Perplexity, OpenClaw, Research, Industry, Open Source
 - **Discovery tab**: emerging tools and new sources you haven't seen
 - **Keyboard navigation**: J/K to move, Enter to expand, R to read, S to save
