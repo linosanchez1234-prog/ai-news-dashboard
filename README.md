@@ -6,15 +6,16 @@ A daily AI news dashboard that auto-updates every morning via GitHub Actions. Re
 
 - **20 RSS feeds** from top AI sources (TechCrunch, Ars Technica, The Verge, MIT Tech Review, OpenAI, DeepMind, HuggingFace, arXiv, etc.)
 - **Smart dedup**: 3-layer deduplication (URL normalization, arXiv paper IDs, fuzzy title matching)
-- **Relevance scoring**: source authority + recency (48h decay) + cross-coverage bonus; research papers count at half weight so they sit below fresh news
-- **Category filtering**: Claude, ChatGPT, Gemini, Manus, Perplexity, OpenClaw, Research, Industry, Open Source
-- **Discovery tab**: emerging tools and new sources you haven't seen
-- **Keyboard navigation**: J/K to move, Enter to expand, R to read, S to save
+- **Relevance scoring**: source authority + recency (48h decay) + cross-outlet coverage bonus (same-outlet and arXiv cross-list matches ignored); research papers count at half weight
+- **Three tabs**: All (briefing), Labs (every official lab post), Saved
+- **Briefing view**: Top stories (last 48h, one per source, at most one lab post, unopened first), lab posts from the last 48h, news by day (max 2 per source per day), research papers collapsed
+- **New since last visit**: count in the header and a New badge; opening a story marks it read
+- **Feed health**: "N feeds down" in the header lists feeds that errored or returned nothing
+- **Keyboard** (shown only with a keyboard/trackpad): / search, J/K move, Enter expand, O open, S save
 - **Dark/light mode** with localStorage persistence
 - **Auto-updates daily** via GitHub Actions (14:00 UTC)
 - **Zero cost**: GitHub Pages hosting + GitHub Actions cron
-- **Official Lab badge, tab and filter**: posts from openai.com, anthropic.com, deepmind.google, blog.google and ai.meta.com
-- **Top 3 Takeaways**: highest-ranked news from the last 48h, one per source (arXiv and newsletters excluded, lab posts boosted)
+- **Lab detection**: posts from openai.com, anthropic.com, deepmind.google, blog.google and ai.meta.com
 - **Installable app**: add it to an iPad/iPhone Home Screen; it opens full screen and keeps the last update for offline reading
 - **Lean data**: news from the last 14 days plus the newest 75 arXiv papers (about 300 KB, down from 3 MB)
 

@@ -22,88 +22,64 @@
     <div class="header-inner">
       <h1 class="site-title"><span class="accent">AI</span> News</h1>
       <div class="search-wrap">
-        <input type="text" class="search-input" id="searchInput" placeholder="Search articles..." aria-label="Search articles">
+        <input type="search" class="search-input" id="searchInput" placeholder="Search articles..." aria-label="Search articles" autocomplete="off">
       </div>
-      <span class="last-updated" id="lastUpdated">Updated: --</span>
+      <div class="status">
+        <span class="last-updated" id="lastUpdated">Updated: --</span>
+        <span class="new-count" id="newCount" hidden></span>
+        <button class="feeds-alert" id="feedsAlert" hidden aria-expanded="false" aria-controls="feedsBanner"></button>
+      </div>
       <button class="icon-btn" id="refreshBtn" aria-label="Reload latest news" title="Reload latest news">&#x21bb;</button>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
         <span class="icon-moon">&#9790;</span>
         <span class="icon-sun">&#9728;</span>
       </button>
     </div>
   </header>
 
-  <div class="stale-banner" id="staleBanner" style="display:none;">
-    Data may be stale — last update was more than 36 hours ago.
+  <div class="info-banner" id="feedsBanner" hidden></div>
+  <div class="stale-banner" id="staleBanner" hidden>
+    Data may be stale. The last update was more than 36 hours ago.
   </div>
 
   <nav class="nav-bar">
     <div class="nav-inner">
-      <div class="primary-tabs" id="primaryTabs">
-        <button class="tab-btn active" data-tab="all">All</button>
-        <button class="tab-btn" data-tab="official">Official Labs</button>
-        <button class="tab-btn" data-tab="products">Products</button>
-        <button class="tab-btn" data-tab="topics">Topics</button>
-        <button class="tab-btn" data-tab="discovery">Discovery</button>
-        <button class="tab-btn" data-tab="saved">Saved</button>
+      <div class="primary-tabs" id="primaryTabs" role="tablist">
+        <button class="tab-btn active" data-tab="all" role="tab">All</button>
+        <button class="tab-btn" data-tab="labs" role="tab">Labs</button>
+        <button class="tab-btn" data-tab="saved" role="tab">Saved <span class="tab-count" id="savedCount"></span></button>
       </div>
-      <div class="filter-chips-row" id="productChips" style="display:none;"></div>
-      <div class="filter-chips-row" id="topicChips" style="display:none;"></div>
     </div>
   </nav>
 
   <main class="container">
-    <section class="takeaways" id="takeaways" aria-label="Top 3 takeaways" style="display:none;">
+    <section class="takeaways" id="takeaways" aria-label="Top stories" hidden>
       <div class="takeaways-head">
-        <h2>Top 3 Takeaways</h2>
-        <span class="takeaways-note">Biggest stories, last 48h</span>
+        <h2>Top stories</h2>
+        <span class="takeaways-note">Last 48h · ranked by source and recency</span>
       </div>
       <ol id="takeawaysList"></ol>
     </section>
 
-    <div class="toolbar" id="toolbar">
-      <select class="sort-select" id="sortSelect" aria-label="Sort articles">
-        <option value="discussed">Most discussed</option>
-        <option value="recent">Most recent</option>
-        <option value="authority">Source authority</option>
-      </select>
-      <label class="toggle-label">
-        <input type="checkbox" class="toggle-input" id="unreadToggle"> Unread only
-      </label>
-      <label class="toggle-label">
-        <input type="checkbox" class="toggle-input" id="officialToggle"> Official labs only
-      </label>
-      <button class="btn-text" id="markAllRead">Mark all read</button>
-      <span class="article-count" id="articleCount"></span>
-    </div>
+    <p class="result-info" id="resultInfo" hidden></p>
 
     <div class="loading-state" id="loadingState">
       <div class="loading-spinner"></div>
       <p>Loading articles...</p>
     </div>
 
-    <div class="empty-state" id="emptyState" style="display:none;">
+    <div class="empty-state" id="emptyState" hidden>
       <h3 id="emptyTitle">No articles found</h3>
-      <p id="emptyMessage">Try adjusting your filters or check back later.</p>
-      <button class="btn-clear-filters" id="clearFiltersBtn" style="display:none;">Clear all filters</button>
+      <p id="emptyMessage">Check back later.</p>
     </div>
 
     <div class="article-list" id="articleList"></div>
 
-    <div class="show-more-wrap" id="showMoreWrap" style="display:none;">
-      <button class="btn-show-more" id="showMoreBtn">Show more</button>
-    </div>
-
-    <section class="discovery-section" id="discoverySection" style="display:none;">
-      <div id="spotlightWrap"></div>
-      <button class="random-pick-btn" id="randomPickBtn">&#x1F3B2; Random pick</button>
-      <div class="discovery-grid" id="discoveryGrid"></div>
-    </section>
-
     <div class="keyboard-hints">
-      <span><kbd>J</kbd>/<kbd>K</kbd> navigate</span>
+      <span><kbd>/</kbd> search</span>
+      <span><kbd>J</kbd>/<kbd>K</kbd> move</span>
       <span><kbd>Enter</kbd> expand</span>
-      <span><kbd>R</kbd> read</span>
+      <span><kbd>O</kbd> open</span>
       <span><kbd>S</kbd> save</span>
       <span><kbd>Esc</kbd> close</span>
     </div>

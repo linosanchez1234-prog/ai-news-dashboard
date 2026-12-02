@@ -3,7 +3,7 @@
 // - News data: network first, so you always get today's update when online,
 //   with the last good copy as the offline fallback.
 // Bump VERSION when you change shell files so old caches are dropped.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL_CACHE = `ainews-shell-${VERSION}`;
 const DATA_CACHE = 'ainews-data';
 const SHELL = [

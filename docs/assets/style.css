@@ -279,7 +279,6 @@ kbd {
 /* Keep the header clear of the iPad status bar when installed. */
 .site-header { padding-top: env(safe-area-inset-top); }
 body { padding-bottom: env(safe-area-inset-bottom); }
-@media (display-mode: standalone) { .keyboard-hints { display: none; } }
 
 .icon-btn {
   background: none; border: 1px solid var(--border); color: var(--text-muted);
@@ -429,3 +428,75 @@ body { padding-bottom: env(safe-area-inset-bottom); }
 .article-card.expanded { border-color: var(--accent); }
 /* Installed app: header grows by the status-bar inset, so the sticky tabs must too. */
 .nav-bar { top: calc(53px + env(safe-area-inset-top)); }
+
+/* ===================================================================
+   v3: All / Labs / Saved, new-since-last-visit, touch ergonomics
+   =================================================================== */
+[hidden] { display: none !important; }
+
+/* Header status: "Updated 8h ago · 12 new · 3 feeds down" */
+.status { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.new-count {
+  font-size: 0.72rem; font-weight: 700; color: #fff; background: var(--accent);
+  padding: 2px 8px; border-radius: 999px; white-space: nowrap;
+}
+.feeds-alert {
+  font: inherit; font-size: 0.72rem; font-weight: 600; white-space: nowrap; cursor: pointer;
+  color: var(--trending-text); background: var(--trending-bg); border: none; border-radius: 999px; padding: 2px 8px;
+}
+.info-banner {
+  background: var(--trending-bg); color: var(--trending-text);
+  font-size: 0.8rem; padding: 8px 16px; text-align: center; line-height: 1.5;
+}
+.tab-count { font-size: 0.75rem; opacity: 0.7; }
+.result-info { font-size: 0.8rem; color: var(--text-muted); margin: 4px 0 10px; }
+.error-text { color: var(--trending-text); }
+
+/* Badges */
+.new-badge {
+  font-size: 0.65rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--accent); background: var(--accent-light); padding: 1px 6px; border-radius: var(--radius-sm);
+}
+[data-theme="dark"] .new-badge { color: #c7d2fe; }
+
+/* Cards: title is a real link (opens article when there's nothing to expand) */
+.article-card .card-title { color: var(--text); text-decoration: none; }
+.card-body { overflow-wrap: anywhere; }
+.card-actions .chev, .card-actions .ext { color: var(--text-muted); font-size: 0.9rem; line-height: 1; padding: 4px; }
+.article-card.expanded .chev { transform: rotate(180deg); }
+.article-card .card-actions { justify-content: flex-start; }
+
+/* Sections */
+.section-empty { font-size: 0.85rem; color: var(--text-muted); padding: 4px 2px 0; }
+.labs-section .section-link { margin-left: auto; }
+.research-toggle {
+  width: 100%; display: flex; justify-content: space-between; align-items: center;
+  font: inherit; font-size: 0.85rem; font-weight: 600; color: var(--text-muted); cursor: pointer;
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px;
+}
+.research-toggle:hover { color: var(--text); }
+.research-toggle + .compact-list { margin-top: 8px; }
+.compact-row .card-body { flex: 1; min-width: 0; }
+
+/* Keyboard hints only when a keyboard/trackpad is present (desktop, iPad + Magic Keyboard) */
+.keyboard-hints { display: none; }
+@media (hover: hover) and (pointer: fine) { .keyboard-hints { display: flex; flex-wrap: wrap; } }
+@media (display-mode: standalone) and (pointer: coarse) { .keyboard-hints { display: none; } }
+
+/* Touch screens: 44px minimum hit areas without making icons look bigger */
+@media (pointer: coarse) {
+  .btn-save, .icon-btn, .theme-toggle { min-width: 44px; min-height: 44px; }
+  .tab-btn { min-height: 44px; }
+  .feeds-alert, .section-link { min-height: 32px; padding-top: 6px; padding-bottom: 6px; }
+  .article-card .card-actions { margin: -8px -8px -8px 0; }
+}
+
+/* Phones: only the header stays pinned; tabs scroll away with the page */
+@media (max-width: 640px) {
+  .nav-bar { position: static; }
+  .header-inner { padding: 8px 12px; row-gap: 6px; }
+  .site-title { font-size: 1.1rem; }
+  .status { margin-left: auto; }
+}
+/* Very narrow (iPad Slide Over, iPhone SE): header wraps to 3 rows, so don't pin it */
+@media (max-width: 360px) { .site-header { position: static; } }

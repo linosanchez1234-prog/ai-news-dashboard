@@ -203,6 +203,26 @@ def parse_published_date(entry):
     return datetime.now(timezone.utc).isoformat()
 
 
+def clean_coverage(articles):
+    """Keep only genuine cross-outlet coverage in also_covered_by.
+
+    Dedup records a source as "also covering" a story even when it's the same
+    outlet (two Simon Willison posts) or an arXiv paper cross-listed in cs.AI and
+    cs.CL. Those inflated the coverage bonus and the "Top stories" ranking.
+    """
+    for a in articles:
+        own = a.get("source", "")
+        own_arxiv = own.lower().startswith("arxiv")
+        seen, kept = set(), []
+        for src in a.get("also_covered_by") or []:
+            if src == own or src in seen or (own_arxiv and str(src).lower().startswith("arxiv")):
+                continue
+            seen.add(src)
+            kept.append(src)
+        a["also_covered_by"] = kept
+    return articles
+
+
 def filter_by_age(articles, now=None):
     """Keep news from the last MAX_AGE_DAYS and research from the last MAX_AGE_RESEARCH_DAYS."""
     now = now or datetime.now(timezone.utc)
@@ -402,7 +422,19 @@ def score_articles(articles):
 # Output writing
 # ===========================================================================
 
-def write_latest_json(articles):
+def feed_failures(health):
+    """Feeds that errored, or answered but contained no entries at all."""
+    failed = []
+    for name, h in sorted((health or {}).items()):
+        result = h.get("result")
+        if result != "ok":
+            failed.append({"name": name, "detail": h.get("error") or result or "unknown"})
+        elif h.get("article_count", 1) == 0:
+            failed.append({"name": name, "detail": "feed returned no entries"})
+    return failed
+
+
+def write_latest_json(articles, health=None):
     """Write articles to docs/data/latest.json."""
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -410,6 +442,7 @@ def write_latest_json(articles):
         "schema_version": SCHEMA_VERSION,
         "last_updated": datetime.now(timezone.utc).isoformat(),
         "article_count": len(articles),
+        "feeds_failed": feed_failures(health),
         "articles": articles,
     }
 
@@ -554,6 +587,7 @@ def main():
 
     # 5. Deduplicate
     all_articles = deduplicate_articles(all_articles)
+    all_articles = clean_coverage(all_articles)
     print(f"[dedup] Articles after deduplication: {len(all_articles)}")
 
     # 6. Categorize
@@ -568,7 +602,7 @@ def main():
     print(f"[score] Tier distribution: {tier_counts}")
 
     # 8. Write output
-    write_latest_json(all_articles)
+    write_latest_json(all_articles, updated_health)
     write_archive(all_articles)
 
     # 9. Prune old archive files

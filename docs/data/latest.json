@@ -2,6 +2,28 @@
   "schema_version": 2,
   "last_updated": "2026-12-02T12:16:16.337315+00:00",
   "article_count": 214,
+  "feeds_failed": [
+    {
+      "name": "Anthropic Blog",
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "Ben's Bites",
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "Hacker News AI",
+      "detail": "Timeout after 10s"
+    },
+    {
+      "name": "Meta AI Blog",
+      "detail": "HTTP 404"
+    },
+    {
+      "name": "VentureBeat AI",
+      "detail": "HTTP 429"
+    }
+  ],
   "articles": [
     {
       "id": "0834003b9a9c3910ead5b3a13c2bca700c985de93af94d3ae31c13165ce66f4c",
@@ -17,8 +39,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 54.55,
-      "tier": "Trending"
+      "score": 53.97,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "0578a492dd719d53474689d402ba623e79d85df83188781961e71fd8f4015862",
@@ -35,8 +58,9 @@
         "ChatGPT",
         "Industry"
       ],
-      "score": 52.36,
-      "tier": "Trending"
+      "score": 51.78,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "8517099679cf2d1cb558a821cb889a6332f287e480a947b815549ba47e995620",
@@ -52,8 +76,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 51.93,
-      "tier": "Trending"
+      "score": 51.34,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "a65a484546ff728e74a1be1e4e6abb4b2ea81305ad6e76dc4b027b50543202b2",
@@ -70,8 +95,9 @@
         "Gemini",
         "Research"
       ],
-      "score": 50.69,
-      "tier": "Trending"
+      "score": 50.11,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "8a3a6b050a30c2ccbf1c104c77d183c4f212b6809b09eed49d8569d40b087a90",
@@ -88,8 +114,9 @@
         "Gemini",
         "Research"
       ],
-      "score": 50.66,
-      "tier": "Trending"
+      "score": 50.08,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "4429878c784dc5cc2cd1ea664f8280d6f6bcd1125fcd9140752ada7f509dcda7",
@@ -106,8 +133,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 50.02,
-      "tier": "Trending"
+      "score": 49.43,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "167cc122864d48b1c744ab35a65e8e3c7879add63ac6feb4ffbd9950ca3c9e62",
@@ -123,8 +151,9 @@
       "categories": [
         "Open Source"
       ],
-      "score": 49.95,
-      "tier": "Trending"
+      "score": 49.37,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "37aaabfdfb8745e68111632f9f8360d477c89077bb3ba5cf073cc901e1e39c88",
@@ -140,8 +169,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 48.91,
-      "tier": "Trending"
+      "score": 48.32,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "e8bc786bcefd719a134dff13300ba64608e113ff455491c6839699f018b2073f",
@@ -158,8 +188,9 @@
         "Claude",
         "Discovery"
       ],
-      "score": 48.69,
-      "tier": "Trending"
+      "score": 48.1,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "8aba8b10a1c3397e20c193490f43dd4b63f741ca04118fff46b767180b3da058",
@@ -175,8 +206,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 47.5,
-      "tier": "Trending"
+      "score": 46.92,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "8d864c36271a572f5f7b933aa54379d2a13354bf743b052aac8a9a9946aecd44",
@@ -192,8 +224,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 47.4,
-      "tier": "Trending"
+      "score": 46.82,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "b09ee60cd6b9e0410a1a535e3dea32b8fc96b750f451cc815958000f68115370",
@@ -210,8 +243,9 @@
         "Open Source",
         "Discovery"
       ],
-      "score": 47.07,
-      "tier": "Trending"
+      "score": 46.49,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "62e8e92eeec2c78afa97ca4faae7d17364d5c795b40764c61b06dd40a65d331e",
@@ -228,8 +262,9 @@
         "Open Source",
         "Discovery"
       ],
-      "score": 47.04,
-      "tier": "Trending"
+      "score": 46.46,
+      "tier": "Trending",
+      "also_covered_by": []
     },
     {
       "id": "1f757ccfb01c7136447a62111766f4c590e6bb6bb1c8d95cf81995509be221a7",
@@ -246,8 +281,9 @@
         "Industry",
         "Discovery"
       ],
-      "score": 46.72,
-      "tier": "Notable"
+      "score": 46.14,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "c91300a56bac8f0bf9b5ec9e66a481890ae2c4d4038103ffbc48de1e6a403a7e",
@@ -263,8 +299,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 46.67,
-      "tier": "Notable"
+      "score": 46.08,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "5e0ab50437b6d30a320c38a4c400136cc3324319a1c11e584f3f8e32e1696db5",
@@ -280,8 +317,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 46.51,
-      "tier": "Notable"
+      "score": 45.93,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "47039b6f15b882948630823ce328bbd2645045cb22b1d19be957937e11747f20",
@@ -297,8 +335,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 46.43,
-      "tier": "Notable"
+      "score": 45.84,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "168bf55a76147ee123638fe1e214e0c5fed6889342bce160aec51effff8b8de2",
@@ -314,8 +353,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 45.96,
-      "tier": "Notable"
+      "score": 45.38,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "12da4fca64b00dc6b5708213b8c98c61777b1d152b18e0dca5b385bb359f6ddc",
@@ -332,8 +372,9 @@
         "Industry",
         "Discovery"
       ],
-      "score": 45.92,
-      "tier": "Notable"
+      "score": 45.34,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "d55d33eb3a8140974d12253209fbc1fa36825ac9e7e09e2e35668a2bc58112c8",
@@ -349,8 +390,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 45.73,
-      "tier": "Notable"
+      "score": 45.15,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "2611e724b328a815709b1aba3f3f31730d48603afe93ac26965517bd9ba3b457",
@@ -367,8 +409,9 @@
         "Research",
         "Discovery"
       ],
-      "score": 45.26,
-      "tier": "Notable"
+      "score": 44.67,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "24020cfb18c1da36461636bf81e7e294f056f23def72ff31e9a471a2eb9d38b5",
@@ -384,8 +427,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 45.18,
-      "tier": "Notable"
+      "score": 44.59,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "26b6a1d268d925a2be1a2bd388b3532954af2298b610fe9000817cac7bde0af4",
@@ -401,8 +445,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 45.15,
-      "tier": "Notable"
+      "score": 44.56,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "0d7d2ed84f91dc41f3362493e163b59c29239b75beb7385431387e5f3c2a4d07",
@@ -418,8 +463,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 45.06,
-      "tier": "Notable"
+      "score": 44.48,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "a27946baa3e4cb89a206f48ffad65d1fd68c913f6d9ad5c21eaf241e9a58a77c",
@@ -435,8 +481,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 45.02,
-      "tier": "Notable"
+      "score": 44.44,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "3943613949082ac19f4f8ab5e861d5482060fd7c07e0ec2848dbdc0fc6783dfa",
@@ -452,8 +499,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 44.84,
-      "tier": "Notable"
+      "score": 44.26,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "10d091ae75cc53d7b230793bdda855f49b1313856bcf53c585b4971d5fe56330",
@@ -469,8 +517,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 44.55,
-      "tier": "Notable"
+      "score": 43.97,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "6ee8995c8d9519897faf829e3066bea6fccaee90b2bcdc467bf3a8823d27c1fa",
@@ -487,8 +536,9 @@
         "Research",
         "Discovery"
       ],
-      "score": 44.1,
-      "tier": "Notable"
+      "score": 43.52,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "fe25c703d223b6b8eb834e64b11efa8ef3c6ed4782e305b31e0db40265cc8581",
@@ -504,8 +554,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 44.07,
-      "tier": "Notable"
+      "score": 43.48,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "bed660c75f46d5cd3502835576ef858b2736d31309e9c9594e37a8584b5dea90",
@@ -522,8 +573,9 @@
         "Research",
         "Discovery"
       ],
-      "score": 43.56,
-      "tier": "Notable"
+      "score": 42.98,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "4bb78e151bf7b02c6d330d23287ce25b3df30f24013311d17eee73ef612f55ba",
@@ -539,8 +591,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 43.53,
-      "tier": "Notable"
+      "score": 42.95,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "68618169d161ae510de906f7f885e161ace61e6bec48c8ecd84751f5434c929e",
@@ -556,8 +609,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 43.3,
-      "tier": "Notable"
+      "score": 42.72,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "c187802d395a215b9c9d6559506725c66a3c1fa3928ff4b0ad80fa68522eba78",
@@ -573,8 +627,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 43.03,
-      "tier": "Notable"
+      "score": 42.45,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "5de8fbde8b6da086e6b97497c11851d275117d7b8f8882ef51e8b93032ae517a",
@@ -590,8 +645,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 43.0,
-      "tier": "Notable"
+      "score": 42.41,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "96d1bd943170e056a963bc108dc9ea47aac27159bb507f112f9a97cd9c29d714",
@@ -607,8 +663,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 42.8,
-      "tier": "Notable"
+      "score": 42.22,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "40767f2242060206ad4db80486644705d7f22f3978b7b0f8b363f3366668c33a",
@@ -624,8 +681,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 42.16,
-      "tier": "Notable"
+      "score": 41.57,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "ca98abee05b939656fb7dd53b8682e3172e84522bdc1258ed67c42b1c659f91a",
@@ -641,8 +699,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 41.65,
-      "tier": "Notable"
+      "score": 41.07,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "1c8a7979f7d76820afc09da9f2d3ac5febac55df606c49a9b9dc3010f4f3da69",
@@ -658,8 +717,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 41.38,
-      "tier": "Notable"
+      "score": 40.79,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "4b5de2f99be8a10b423bb908d6ea7a4aa66ee981d64e85c8faa364b26e6741cb",
@@ -675,25 +735,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 41.04,
-      "tier": "Notable"
-    },
-    {
-      "id": "1057f7b108061517e82fcad363cd2e8a6195c3d766339fd92ef625f1f1d9f42b",
-      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-      "published": "2026-12-01T16:08:37+00:00",
-      "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-      "source": "Wired AI",
-      "source_tier": 2,
-      "authority_weight": 28,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 40.14,
-      "tier": "Notable"
+      "score": 40.46,
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "c342853d324ffd162b14ad2e77a0fa01f01bc6f58a982a244e76c0e3d36110a1",
@@ -710,7 +754,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Notable"
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "ed36a6f663ddfbb00cf66c5ea155123e0c362fe627cd1ee28cf1d218f61ef9d1",
@@ -727,7 +772,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Notable",
+      "also_covered_by": []
     },
     {
       "id": "a435f3dde9cf1dba2e55951e5b0b173db97d11c9f0f8da78e1f2921b3b8e2df3",
@@ -744,7 +790,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "ac2f786b30f6d45772c42167559dc1dfd027b2c713b30efaaeedeee5585de3fa",
@@ -761,7 +808,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7758c04a629331bf96383fb7f46e256dce8c50dc19007956b18ca6b429d0aeb8",
@@ -778,7 +826,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7e14b56be674430859075a7f0bce62ec43b4bbfbd056d91f846c666ac01fbfaf",
@@ -796,7 +845,8 @@
         "Research"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "a3c9028eefd69cfd15ff27f48e02556532b9ed7a8c483b2a5ba430ca611a8783",
@@ -814,7 +864,8 @@
         "Research"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "89a905d5eae9fa3ef5a8af6c1b3d6471a3626169568a0058a355675d3a41557f",
@@ -831,7 +882,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "b0689cf87ab570a441c88635b910134907af4a34b0ffafe4d1af03d0273e75fa",
@@ -849,7 +901,8 @@
         "Open Source"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "10878202550bbbf922d1872ab8ac87272ec1fb51ba1f61195752ed3c5f3ba59c",
@@ -866,7 +919,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "1259b534687dd8b3171199ff6c1e4d274ef5d072ac6513620703d8171072ee72",
@@ -883,7 +937,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "1a10f1676d46fc01a909d8eab6d17033b89331ee5fd1f1e04952fc2f6f54665c",
@@ -901,7 +956,8 @@
         "Perplexity"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7ad44f990f0c53ef2e2a537716dcd0f4d19ea5c4fbcd3c1cf3877b1b8eae8965",
@@ -918,7 +974,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "8145fefb47ff1ca9fa5560e62b69bf54a222274ffe6f44de71f6b3dfaaa8f955",
@@ -937,7 +994,8 @@
         "Industry"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "c1a2af93db54bfcf7c217cb74db83cfc0f90565b5c1b91d5871ab9ee0c953910",
@@ -954,7 +1012,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "9342dbf934e428aa00c16520441f258a949ccd62bcb28471deb475c04ce3c227",
@@ -971,7 +1030,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "a890a236270cc5e31862345b7933987a42b139de2dead494b477fbf1189784a9",
@@ -988,7 +1048,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "17b7a2b39f098895a2208f48f1507c3092e017b4481f6732b70b65df4c04b2b0",
@@ -1005,7 +1066,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "82fe289fe466dcc1d4f71a60b5a7fb88a90a6df5cf719a456eac5a721e5f3552",
@@ -1022,7 +1084,8 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "da30645137037f0052cd70ab3b09df0b31abc0303db9422eaa375a651d60b969",
@@ -1039,7 +1102,26 @@
         "ChatGPT"
       ],
       "score": 40.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
+    },
+    {
+      "id": "1057f7b108061517e82fcad363cd2e8a6195c3d766339fd92ef625f1f1d9f42b",
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "published": "2026-12-01T16:08:37+00:00",
+      "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+      "source": "Wired AI",
+      "source_tier": 2,
+      "authority_weight": 28,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 39.56,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "bd31e26af4de2e84f3e42f315180a9ddc86122dc059282cc47f1ed71f18e5006",
@@ -1055,8 +1137,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 39.43,
-      "tier": "Standard"
+      "score": 38.85,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7ed52d05c039e2e416b4fdce10ded9b0045f652b8e907bc2e4bcee8afa3916a6",
@@ -1072,8 +1155,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 39.36,
-      "tier": "Standard"
+      "score": 38.78,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "b23dde9f733522e45571a2f0c733cd848048cbef706ee0397bfa1086738b5925",
@@ -1090,8 +1174,9 @@
         "Industry",
         "Discovery"
       ],
-      "score": 39.05,
-      "tier": "Standard"
+      "score": 38.47,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "10d2162787d225ebcdd5949b424aae370e3e955f7ede4f8614471f9f15e23718",
@@ -1107,8 +1192,9 @@
       "categories": [
         "Open Source"
       ],
-      "score": 38.96,
-      "tier": "Standard"
+      "score": 38.37,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "64b7fe58d76266f6c2b9dd4311212856f365f341c7288c179b5ae4ed9bcc5c6d",
@@ -1124,8 +1210,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 38.8,
-      "tier": "Standard"
+      "score": 38.22,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "af6f245f558be2b21504846203abc704c0ee00251e198d5b3306d209db619988",
@@ -1142,7 +1229,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "d8ce1ccdf4ac4fcbf88f2cde6333f722dbb5a1ae2d5179e249bad0231e194705",
@@ -1159,7 +1247,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "2e598992e77a1b9f2b8c981f98cd892d8973669d6e9d87b6a11298074d1f85a0",
@@ -1176,7 +1265,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "08fba4038b5b168c11261bf94972ff2f8c8867d8a616dae347935d5d58852e88",
@@ -1193,7 +1283,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "6852b0c2f6764cdd54ca8d43d88cf87ce6d73ea21323017a9b09f1d3d5d781d1",
@@ -1210,7 +1301,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "c2bd7953104652e48b060cb836c5b0b220f5916987e34c7cb4215ee5c922c5b1",
@@ -1227,7 +1319,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "a734da9d3a1d876054f86e6e92e632f9c2a091a208fef8a96dd4cc4467d6055b",
@@ -1245,7 +1338,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "819f2bb8e324e5e7f3ab174fd75a2e35e495da76ab1ed0dc431b91e93d876cbf",
@@ -1262,7 +1356,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "df3be113c8aed13fbadf7f5fd23bf1c3fea1d6aa84ef1d6c6b80d5e4f468adf1",
@@ -1279,7 +1374,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "00d52199bef25f9eda98fa79c30b3c80d4e34af93f50b3c1b0911b599d05708b",
@@ -1297,7 +1393,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "824c03b970f1dc58cad676334e63167d2af3b369add30c83b73e4ecb318d913d",
@@ -1314,7 +1411,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "701a571706ec6c00de8bbc6af8a9bc31d2eec98a2272e87a59a9e6a4a97a82f1",
@@ -1331,7 +1429,8 @@
         "Open Source"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "616293296550946fa78f0e19ab2c464c501f2e1f6e0b1ba1716bfe4b1f96cb5a",
@@ -1348,7 +1447,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "895b540db6a8889e694ca9f9b509808f44f14c578e93735626eea109f5cda62f",
@@ -1365,7 +1465,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "fd9bebbff7e692862dad0cea3083003ab322baa30f38c6a3bb8661b8a80eee16",
@@ -1382,7 +1483,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "a7a0adf7d6c734e350c9ea11283c0fe8c513cc2bb1d3bcd56555bd53c3f8d9a6",
@@ -1399,7 +1501,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "4f5fe20de68e9dfdec37bc312e73f8b092a226bb2cfacfa2a0e45f240086046a",
@@ -1416,7 +1519,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "056cf0b58a3dbace68332c5ef6b35e38e3aab513ff13bc25aa1cb803bce8b627",
@@ -1433,7 +1537,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "63610b904de29506452ac1fba7c8cb0b4b76c98f0fb6fd62dc6626d364874233",
@@ -1450,7 +1555,8 @@
         "Gemini"
       ],
       "score": 38.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "b30926740dc30ea1d2ec2b2031bf1d570a43d8c51b4b23ced66f9364ba95378c",
@@ -1466,8 +1572,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 36.93,
-      "tier": "Standard"
+      "score": 36.34,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "17ae404abcdc62fce5023f8ce980a102b3ce88cd0a18cd647e3977f122071dd0",
@@ -1483,8 +1590,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 36.93,
-      "tier": "Standard"
+      "score": 36.34,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7c1321a2c59ac1a5299becb3ec0212ca9bf60af3d06985995ed57174f2f5ac5c",
@@ -1501,7 +1609,8 @@
         "Discovery"
       ],
       "score": 35.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "290e789f9c7ca5f7c78a01ebda6a228ab60bb9b9294bcb00c817601eea0763e3",
@@ -1519,7 +1628,8 @@
         "Discovery"
       ],
       "score": 35.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "6e62ade8a830917d72c5410ecd4d0fff457606862a97669d3bfbe0c7f7d53226",
@@ -1537,7 +1647,8 @@
         "Discovery"
       ],
       "score": 35.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "212234cfad4c34d41ec5dce9f1c01740c334c59ebd3dd9b7d629d95c1d9fff1d",
@@ -1554,7 +1665,8 @@
         "Discovery"
       ],
       "score": 35.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "1684673b3d07d7df12762c18e4bc847728c4828b88f0b2e765371a8292b368ff",
@@ -1571,7 +1683,8 @@
         "Discovery"
       ],
       "score": 35.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "c708d8c1e7cbbd50a2bd09c623ef823de520aeff4917d67f71ad1cf2e97b2e13",
@@ -1588,523 +1701,8 @@
         "Discovery"
       ],
       "score": 35.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "26a48ef67e2ddeb133279d360003dd8201edfcb4d83813dd5f73ad56b9ef3e2a",
-      "title": "datasette-charts-pie 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "published": "2026-11-28T06:28:23+00:00",
-      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "also_covered_by": [
-        "Simon Willison"
-      ],
-      "categories": [
-        "Discovery"
-      ],
-      "score": 35.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "9685432920849ecf90c70b30aa0f7de554eaf033009ef2bdbefa8b13adf02776",
-      "title": "datasette-charts 0.3a0",
-      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-      "published": "2026-11-25T18:16:50+00:00",
-      "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build annotated charts for you. Here's what I got on the agent.datasette.io demo for this prompt: Show a chart comparing Simon's tagged content about LLMs with his tagged content about Datasette, with annotations Tags: datasette , visualization , datasette-charts",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "also_covered_by": [
-        "Simon Willison"
-      ],
-      "categories": [
-        "Discovery"
-      ],
-      "score": 35.0,
-      "tier": "Standard"
-    },
-    {
-      "id": "b714e490ed68e1ff471debfa0ba7da5bc9b91e1b74b0d9865166a440a71c7f05",
-      "title": "Benchmarking Neural Networks on Formal Language Classes",
-      "url": "https://arxiv.org/abs/2612.00199",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00199v1 Announce Type: new \nAbstract: Understanding the computational abilities of neural networks is key to predicting their performance on real-world tasks, and formal language theory offers a mature, rigorous framework for characterizing what kinds of problems they can solve. A large body of theoretical work has sought to pin down which formal language classes they can express, but this work relies on various simplifications (e.g., hard attention) that differ from practice. Empirical studies that use unsimplified architectures therefore provide an important supplement to this work, but they typically evaluate models on small sets of hand-picked languages, leaving the rest of a class drastically underexplored. To remedy this, we evaluate transformers, simple RNNs, and LSTMs on formal languages sampled randomly from a hierarchy of pertinent classes: $\\mathscr{R}$-trivial, star-free, regular, and context-free languages. We sample from distributions with full support over each class, so expanding the coverage of a class is simply a matter of scale. Our experiments on a benchmark of 30 languages per class, which we call SoL (Sets of Languages), reveal that transformers recognize some $\\mathscr{R}$-trivial and star-free languages but no non-star-free regular languages. All models learn to approximate context-free languages well but struggle to recognize them perfectly. We have publicly released our code.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00199",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "6de14cc920f7f2835538b58d4a85fbbff3eb5c5b784af3894115954d08ddd815",
-      "title": "Do LLMs Know What They Have Seen?",
-      "url": "https://arxiv.org/abs/2612.00380",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00380v1 Announce Type: new \nAbstract: When a language model says a claim sounds familiar, has it learned the fact? This matters whenever a system lets that judgment decide whether to trust an answer or look it up. At four stages of training, we asked OLMo 2 13B how familiar factual claims seemed. Its ratings poorly predicted whether a search of its pretraining text would find a passage stating the claim. A passage can mention two names without saying how they are related. We therefore continued pretraining two other models on fictional facts, varying how often we stated each fact while holding name mentions and co-occurrences fixed. Asked for just the answer, such as an author's name, Olmo 3.1 32B improved from 10% correct after zero statements to 86% after sixteen. Qwen3.8-27B improved from 18% to 72%. The models often repeated the name when asked about a different relation, such as who translated the book. Yet claims stated 256 times received similar familiarity ratings as claims we never stated. Shown four options first, both performed near chance. Asked to match their unaided answer to an option, they usually chose correctly. For these facts, a familiarity check would overlook answers the model could already give.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00380",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "729958e385f3964ff75a6040ed8513b90c7d774cb475afadfd075a78f882068f",
-      "title": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
-      "url": "https://arxiv.org/abs/2612.00597",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00597v1 Announce Type: new \nAbstract: LLM judges are often guided by prompts, constitutions and rubrics that verbalize normative criteria. Criteria can be coded in different dialects, formats and registers based on social group (Biber, 1988). Prior work tests LLM judges on paraphrased prompts and rubrics, but not on the different names communities use for the same criterion. We present the first large-scale analysis of evaluative lexicons across 11 creative domains (e.g., journalism, science, comedy, etc.): 53,413 criteria mined to saturation from online rubrics, professional guidance and community rules, drawn from texts spanning from ~350 BCE (in translation) to the present. We present three findings: (1) Register (i.e. formality of wording) differs by source: the rules communities write for themselves are worded less formally than criteria from institutional sources. (2) LLMs asked to name criteria speak at or above that institutional register, in every model tested; i.e. when one LLM writes a prompt for another, as in agentic pipelines, the criteria more often arrive in the formal register. (3) Naming choice (i.e. which of a construct's surface forms a rubric uses) changes what a judge measures: swapping only the name between register variants disrupts a judge's rankings while paraphrasing the entire surrounding prompt with the name held fixed does not. The register an agent chooses when it instructs another agent can therefore measurably change the agent's behavior. We release lexicon, source corpora, and silver labels as a dataset for studying coded evaluative knowledge across tasks.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00597",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "4109abb99a22c35b3145919429a124da352489d8034ad6a5dd80ae0160bfdb6f",
-      "title": "Gaze-Only Reading-Goal Classification via Knowledge Distillation From a Word-Aligned Teacher",
-      "url": "https://arxiv.org/abs/2612.00679",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00679v1 Announce Type: new \nAbstract: Reading interfaces could adapt to whether users read for comprehension or seek specific information. Recent work combines fixation-level gaze with contextual text, requiring fixation-to-word alignment and a language encoder at inference. We instead use a word-aligned teacher only during training to supervise a GRU that receives thechronological fixation sequence. On OneStop, with readers and articles both held out, distillation raises balanced accuracy by 3.39 percentage points over the same GRU trained with hard labels. The improvement remains positive under reader-clustered and crossed reader/article bootstrap analyses. Shuffling teacher targets within each class reduces the gain by 1.90 points but does not eliminate it. Adding contextual text to the word-level teacher yields no detectable student benefit. On one laptop CPU thread, median and 95th-percentile forward-pass latencies are 5.08 and 16.57 ms.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00679",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "6b0f3b5bd611bc28d0d0a0cdab5d92012a2ff80da34efdd1582b0bd735cd8a1d",
-      "title": "Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation",
-      "url": "https://arxiv.org/abs/2612.00912",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00912v1 Announce Type: new \nAbstract: In speech recognition, a recent framework for confidence estimation computes the probability of each word, when given the surrounding words. Unlike prior frameworks, this expresses a diversity of time alignments and implicit competing hypotheses, and is computationally stable. This paper proposes to extend this framework to predict the word error type, in addition to the confidence, thereby providing more informative feedback. The probabilities of deletion, insertion, and substitution errors can be computed efficiently from the same numerator lattice that is already used to compute the confidence. This paper also proposes to express the multiple ways that each word can be tokenised by the same tokeniser, which can accommodate for formatting variations in the text hypothesis. The multiple tokenisations are expressed as a compact lexicon graph. Experiments using a multilingual connectionist temporal classification model for confidence estimation show that the proposed extensions perform comparably against existing confusion network approaches, while improving computational stability.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00912",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "6a31013a58e82371338fe95a907e76e5630c832e3a2ed14f00fb8a2e1475b132",
-      "title": "From Hosted Models to Open-Weight Judges: GauntletScore Sovereign Reaches 79.55 on LLM-AggreFact",
-      "url": "https://arxiv.org/abs/2612.01008",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01008v1 Announce Type: new \nAbstract: GauntletScore Sovereign 1.0 scored 79.55 balanced accuracy on the full LLM-AggreFact test split (29,320 claims across 11 datasets), the same claims on which its hosted predecessor scored 79.51. Sovereign runs entirely on open-weight models from two U.S. developers, served on one GPU, for organizations that cannot send documents to an outside model service. Its three judges do not all come from the same developer and differ in their task training, and a fixed rule with no fitted weights combines their answers. The build was locked before the first test claim, and the benchmark ran once. The paired difference from the hosted version is +0.04 points (95% document-bootstrap interval -0.76 to +0.83), which is not distinguishable from zero. Under the run's original rule for claims cut off by time limits, the score would have been 79.54. Averaged over the 11 datasets, Sovereign approved fewer unsupported claims (20.61% against 22.83%) and kept fewer supported ones (79.72% against 81.86%). Across all 29,320 claims, it approved 224 fewer unsupported claims and kept 119 more supported ones, and its false-support rate was lower on 8 of the 11 datasets. Every claim received a supported or not-supported verdict from the engine. The highest average listed on the benchmark's leaderboard on 28 November 2026 was 79.5. We release per-claim verdicts and the scripts that reproduce the score and the comparison. The task adapters, the engine and the training data are proprietary and are not released.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01008",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research",
-        "Open Source"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "76273131a0bff213f21f81824132487ac53037e9ce2307806828d050fcc2d97a",
-      "title": "Recoverability Is Not Rule Learning: A Diagnostic Framework for Phonological Probing of Speech SSL Models",
-      "url": "https://arxiv.org/abs/2612.01164",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01164v1 Announce Type: new \nAbstract: High probe performance is often taken as evidence that speech representations encode linguistic structure, but recoverability alone cannot establish that a productive phonological process has been learned. We examine this distinction using Assamese advanced tongue root (ATR) vowel harmony and four frozen self-supervised speech models (S3Ms) (XLS-R-300m, MMS-300m, wav2vec2-large, and HuBERT-large). We propose a diagnostic framework that separates acoustic recoverability, reconstruction from surface vowel composition, and process-level encoding. In human speech, the ATR category of individual vowels is recoverable from all models (83.6-86.3% accuracy), compared with 79.7% for an MFCC baseline. Word-level harmony type is also recoverable with nearly identical mean accuracy in multilingual and English-only models. However, harmony status can be reconstructed from constituent vowel predictions at comparable accuracy. Masking the target vowel before encoding shows that some ATR information is recoverable from the surrounding vowels, but a target-free symbolic classifier does at least as well, and the representations show no reliable directional asymmetry. In synthetic speech, ATR is highly recoverable within each TTS system, whereas human-to-TTS transfer is weaker for both S3M and MFCC representations. Replacing an intervening vowel with the blocker /A/ lowers [+ATR] probability in Assamese and Bengali but not consistently in English. The results show strong recoverability without clear evidence of a productive harmony process and motivate a stricter interpretation of phonological probing results.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01164",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "8ec9ba1cd4278f0bc48659c37979f17661ed18bb9ab2b8a305474c0a9697c362",
-      "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction",
-      "url": "https://arxiv.org/abs/2612.01462",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01462v1 Announce Type: new \nAbstract: Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a frozen shoulder knowledge graph. Each extracted record takes a fixed four-field form (thing, disease, effect, record), in which 'thing' denotes drugs, foods, behaviors and other factors acting on the disease, 'disease' is confined to frozen shoulder and triceps brachii soreness, and 'effect' is confined to effective, ineffective and aggravating; each record quotes the corresponding original sentence verbatim so that it can be traced back manually. The 4232-character diary is split at paragraph boundaries into 6 chunks, each of which is sent to the cloud-based Doubao LLM to output a JSON array; the whole extraction takes 43 s and yields 127 records. The records are then written into the Neo4j graph database with MERGE statements, forming a knowledge graph of 103 nodes and 127 relationships. The results show that a colloquial treatment diary can be converted, through information extraction with a general-purpose LLM, into a visualizable and queryable knowledge graph.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01462",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "0b9ce50d6ee9a36c3779aed5ebb9e3eff57055b56d5704fd4fd3a913eeabf455",
-      "title": "When Labels Are Not Enough: Diagnosing Multimodal Pragmatic Understanding through Bengali Troll Memes",
-      "url": "https://arxiv.org/abs/2612.01481",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01481v1 Announce Type: new \nAbstract: Recognizing communicative components in multimodal content does not necessarily entail understanding their intended meaning. We investigate this distinction through Bengali troll memes, whose interpretation requires identifying the target of ridicule, recognizing the trolling mechanism, and relating both to textual and visual evidence. We introduce \\textbf{BanTrollEx}, a diagnostic benchmark of 1,200 Bengali troll memes annotated with target categories, trolling mechanisms, and human-written explanations. We evaluate ten open-weight vision--language models (2B--12B parameters) under four configurations that vary the supplied gold categories and required classification outputs, supported by 48,000 individual human ratings. Without gold-label assistance, the highest macro-F1 scores for target and mechanism identification are 0.392 and 0.295, respectively. Joint conditioning increases the mean human rating from 2.97 to 3.26, yet no model achieves a mean rating of 4 out of 5. Mechanism conditioning yields larger average gains than target conditioning. Analysis of selected difficult examples reveals persistent category misapplication and unsupported contextual claims even when both gold categories are supplied. Furthermore, reference-based metrics exhibit discrepancies with human judgments. These findings highlight the limitations of categorical assistance in culturally situated multimodal pragmatic interpretation. We plan to release the dataset, evaluation code, and annotation tool.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01481",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research",
-        "Industry"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "580b7464572d63cc6e9d8291ecb77ed7ceef41c6a1e5100f6695552d47fa03d7",
-      "title": "Towards LLM-KG Symbiosis for Reducing Factual Hallucinations",
-      "url": "https://arxiv.org/abs/2612.01543",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01543v1 Announce Type: new \nAbstract: The widespread adoption of Large Language Models (LLMs) has increased concerns about hallucinations, i.e., the generation of incorrect or nonsensical claims. While popular approaches to reduce hallucinations (e.g., RAG) are promising, they still suffer from intrinsic hallucinations and remain largely limited to closed-domain scenarios, where the external source of knowledge is complete and sufficient to generate a response. Recently, knowledge graphs (KGs) have emerged as trustworthy sources to detect and mitigate hallucinations either before or after generation, but their adoption remains challenging for open-domain questions and long responses containing a mixture of correct, incorrect, and opinionated claims. This paper discusses the main opportunities and limitations of current approaches for reducing LLM hallucinations by KG grounding, and presents a framework for LLM-KG symbiosis to address the following open challenges: factuality assessment of multiple-claim responses, KG-grounded retrieval under incomplete data, and uncertainty management.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01543",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "f061d7121874d81b1944a273e1ab2c6eb5e12250e674e334e0eb699e3a521908",
-      "title": "Query-Oriented and Reasoning-Aware Perception for Versatile Speech Understanding",
-      "url": "https://arxiv.org/abs/2612.01740",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01740v1 Announce Type: new \nAbstract: Existing speech understanding systems rely on either implicit speech perception or query-agnostic speech perception, lacking the consideration of the relationship between perception and reasoning. What to perceive depends on the reasoning, while reasoning builds upon perceived information. To address this issue, we propose Query-oriented and Reasoning-aware Perception Optimization (QRPO), a reinforcement learning algorithm that trains a Perceiver to first determine what should be perceived for answering the query and then generate a reasoning-aware description for the perceived information. A Reasoner, which can be instantiated with arbitrary off-the-shelf large language model, performs downstream reasoning based on the description to generate the final response. The correctness of the response is further used as a reward signal to encourage the Perceiver to learn how to describe speech in a way that better supports downstream reasoning. We name the resulting PErceiver-REasoner framework PERE. Experimental results on the MMAU, MMSU, MMAR, and AIR-Bench benchmarks demonstrate that PERE achieves significant gains on speech understanding performance. Furthermore, PERE achieves state-of-the-art results under a more realistic open-ended setting where only the speech and query are provided without candidate answer options.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01740",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "d4e32443b95163a660d6832a23c72313010f645358e6c14766985c9ad805bf1d",
-      "title": "Sublanguage Alignment: A Linguistically-Grounded Evluation Method for Domain-Specific Text Generation",
-      "url": "https://arxiv.org/abs/2612.01747",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01747v1 Announce Type: new \nAbstract: Domain-specific generation requires models to reproduce not only content but also the linguistic structure of specialized discourse; an ability overlooked by existing evaluation approaches. To address this gap, we develop sublanguage alignment: A linguistic evaluation method for quantifying the extent to which generated text preserves a target domain's linguistic divergence from a shared, out-of-domain human reference corpus. We measure alignment through univariate feature divergence, testing the reproduction of domain-distinguishing linguistic features, and multivariate discriminability as an exploratory analysis, testing the preservation of overall domain separation. Across regulatory biomedical documents from the European Medicines Agency in nine European languages, authentic texts exhibit a robust, partly cross-lingually stable sublanguage signal. Applying our framework to 37 LLMs under two generation settings reveals systematic departures from this signal, highlighting the relevance of such an evaluation dimension, and raising concerns about the appropriateness of synthetic data generation, especially in high-stakes domains.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01747",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research",
-        "Industry"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "410934284c68a00bb4e489bc337d53acf603267c5eba994f82839a32eeafcf44",
-      "title": "DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation",
-      "url": "https://arxiv.org/abs/2612.01856",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01856v1 Announce Type: new \nAbstract: This study addresses the automated assessment of debater performance in Brazilian Portuguese semi-structured academic debates. We introduce DEBISS-eval, an expert-annotated benchmark built upon the DEBISS corpus of 16 classroom debates, addressing the scarcity of evaluation resources for spoken debate data and for languages other than English. Five independent expert judges with backgrounds in Linguistics evaluated each debater across nine criteria, including argumentation, coherence, persuasion, engagement, and adaptability, achieving moderate to good inter-annotator agreement (ICC(2,k) = 0.806, ICC(3,k) = 0.915). Using this benchmark, we evaluate three commercial LLMs (GPT-4o, Gemini 2.5 Flash, and Claude Opus 4) across four instruction configurations ranging from unconstrained to rubric-based, with each condition repeated three times (576 API calls). The best configurations achieve Winners Accuracy of 0.69 and rank correlations up to $\\rho = 0.74$ against expert consensus rankings, with LLM assessments aligning more closely with participant self-evaluations than with expert judgments. Instruction design showed a more pronounced effect on assessment quality than model selection, with the contrast between event-based and rubric-based approaches yielding the only statistically significant differences. Intra-run consistency analysis further revealed that commercial LLM APIs do not produce fully deterministic outputs even at zero temperature (mean intra-run $\\tau = 0.83$). These findings underscore the potential of LLMs as auxiliary tools for debate assessment while highlighting the importance of instruction design and the need for evaluation resources beyond English.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01856",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Claude",
-        "ChatGPT",
-        "Gemini",
-        "Research",
-        "Industry"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "57b6dae687e05b222aff2e4ba03893097be4b08e622feab120cb27f87ca331ed",
-      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
-      "url": "https://arxiv.org/abs/2612.01891",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.01891v1 Announce Type: new \nAbstract: In this technical report, we introduce TranscribePsy-250M, a family of compact multilingual speech recognition models for on-device use. TranscribePsy-250M-EU covers 25 European languages and uses CAFE, a feature distillation method with language-routed adapters. TranscribePsy-250M-EU-sub covers the eight languages of Multilingual LibriSpeech (MLS). We also release two on-device builds of each model: an 8-bit (Q8_0) GGUF model and a 6-bit palettized Core ML model for the Apple Neural Engine (ANE). All models are initialized by structured pruning of Parakeet-TDT-0.6B-v3 and trained by knowledge distillation on 564k hours of speech. TranscribePsy-250M-EU reaches a word error rate (WER) of 8.02 on the 16 English and multilingual test sets of the Open ASR Leaderboard, 6.58 on the MLS test sets of eight languages and 21.56 on the Common Voice v25 test sets of 24 languages, ahead of every model of similar size that we evaluate. TranscribePsy-250M-EU-sub lowers the first two to 7.50 and 5.87, and sets the new Pareto frontier of multilingual WER and model size on the official Open ASR Leaderboard. On six phones, the GGUF builds of both models run at a real-time factor of 0.026 to 0.075 and have lower latency and memory than all six other systems we compare. On the ANE, the Core ML build of TranscribePsy-250M-EU runs up to 403 times faster than real time. Compared with a state-of-the-art Core ML model, TranscribePsy-250M-EU-sub-coreml is better on every inference metric we measure. All models are released under the Apache 2.0 license.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.01891",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "f5465cdd81c5624718b23657fd9946d9e0020b7c6fd86dceb04b44ae794a1f3b",
-      "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
-      "url": "https://arxiv.org/abs/2612.02061",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.02061v1 Announce Type: new \nAbstract: Modern large language models (LLMs) are pretrained largely on data curated from the internet. Because of the web's vast scale, pretraining relies on inexpensive curation: heuristic rules and classifiers to extract text from HTML and filter documents. We introduce Generative Curation with LLMs (GC-LLM), which replaces both stages with an LLM and a natural language specification of useful training data. The LLM follows the spec to transform raw HTML into training text or discard unsuitable documents. On a fixed pool of Common Crawl data, GC-LLM yields 13.5 times as many training tokens as DCLM and 1.3 times as many as Nemotron-CC. Across models with 157M, 1B, and 2.9B parameters and two LM evaluation suites, models pretrained on these tokens achieve lower bits per byte (bpb) than both baselines by up to 12.9%. To make this approach practical at web scale, we distill GC-LLM into a fast cascade comprising FastText, a 26M-param transformer, and a 68M-param BERT model, which we call Generative Curation with Cascade (GC-Cascade). GC-Cascade agrees with the LLM curator on 94.6% of filtering decisions and further reduces best observed bpb by 5.3-9.1% on 1B and 2.9B models. We use this cascade to construct Atlantic-CC, a 17.1T-token dataset, and release code and models to reproduce our data.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.02061",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research",
-        "Industry"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "9131af89a6eaf79f3fb232eb6bdb0ca28322bb79cd7f10da5dae06e806dca1c9",
-      "title": "Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.02065",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.02065v1 Announce Type: new \nAbstract: Large language models are increasingly used in settings where information must be evaluated not only for content, but also for reliability. This paper introduces a human-grounded evaluation of source-sensitive calibration in Turkish and English.\\footnote{All data and code are available at: https://github.com/ysufsimsek/Not-All-Evidence-Is-Equal-Source-Sensitive-Calibration-in-Large-Language-Models/tree/main} Across hearer-side uptake tasks, we manipulate source reliability while holding propositional content constant, and test whether humans and LLMs adjust action-readiness judgments according to source trustworthiness. Turkish human participants show robust source sensitivity: they are substantially more willing to act on information attributed to high-trust sources than to low-trust sources, while Turkish evidential morphology itself does not independently affect uptake once the source is overtly specified. LLMs show weaker calibration. In Turkish, models partially register explicit source reliability, but the effect is much smaller than in humans and there is no reliable effect of the \\textit{-DI}/\\textit{-mI\\c{s}} contrast. In English, models show small effects of both source reliability and the lexical marker \\emph{apparently}, but no robust interaction between them. These results suggest that current LLMs encode source cues only partially and often fail to convert them into human-like judgments about when information is reliable enough to guide action.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.02065",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research",
-        "Industry"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "fee810eddbf833e60cca8d45876d9f4346cc62511d6027c1d795539165812b7d",
-      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
-      "url": "https://arxiv.org/abs/2612.02436",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.02436v1 Announce Type: new \nAbstract: Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The extension is credited with raising AIME 2024 accuracy of s1-32B from 50.0% to 56.7%. Prior work has already reported that most of the scaling comes from the cap and that forced extension is unreliable; we do not claim that as new. We measure how large the extension effect is and how much of what single runs show is noise, using about 410,000 generated answers from ten open models and a paired re-analysis of the s1 authors' released outputs. (i) With s1-32B on 150 competition problems and four runs, where each forcing level continues the same trace, four forced Waits change accuracy by +0.67 points (95% CI [-0.67, +2.00]) for 28% more thinking tokens: equivalent to zero within a pre-specified +/-5-point margin, and excluding a gain of the published size. (ii) On the same traces, cutting thinking at 2,000 tokens costs 10.8 points [7.3, 14.7]: the scaling curve is a truncation curve. (iii) In the authors' own files the headline gain is two problems of 30 (exact p=0.50), and none of 42 forcing comparisons is significant. (iv) Across six reasoning models at an 8,192-token budget the effect is small and positive (+1.24 points [+0.62, +1.89]), comes from two models, and changes sign with how capped traces are scored. (v) Identical greedy requests flip the grade of 3-7% of reasoning-model answers, and a simulated 30-problem study reports a gain of at least 6.7 points 6% of the time with paired traces and 23% with separate runs when the true effect is +0.67. Forcing fails clearly in one case, a small distilled model driven to loop until the cap; elsewhere it mostly does little, at a cost. Our pipeline does not reproduce the published s1-32B baseline, a limit we discuss.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.02436",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "48b2e66ce39e4a2c05e2814da49c9123fd17866b6b5d2787ad1c7bfabbd814d8",
-      "title": "Art in Walled Gardens",
-      "url": "https://arxiv.org/abs/2612.00013",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00013v1 Announce Type: cross \nAbstract: Years ago, Lawrence Lessig warned of a \"permission culture\" and a \"pay per use\" society requiring licenses in order to create. With generative AI catalyzing the rise of the digital creative marketplace, these predictions are coming to pass. We argue that the unsettled law surrounding digital art is an important prism for examining the broader future of art and technology in the age of artificial intelligence. While many scholars rightfully question the novelty of these issues, we argue that their real danger lies in generative AI's ability to control creativity through contractual restrictions built into its design. Digital art forces us to contemplate how contract, creativity, and intellectual property carry both limits and possibilities within an emerging world of private ordering. Copyright and trademark law will increasingly be asked to respond to these shifts. They can either expand, loosening their grip and enabling generative AI to propel new forms of creativity and ownership, or contract, resurfacing older tensions about access, openness, and unlicensed use while constraining generative AI's power to create transformative digital artworks. As generative AI bolsters digital creativity, putting that creativity in the hands of art licensors risks contracting not only the pool of raw materials artists draw upon, but also the capabilities that empower artists to turn those materials into transformative works. This risks shrinking the public domain, rendering culture something accessible only by digital key. In this article, we argue that these privately ordered worlds, facilitated by restrictive licenses, risk producing a world where creativity is conformed, and thus transformed, not by intellectual property principles, but by contractual control.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00013",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "c921e88872496aa27d22bd3d07af3afbc8ded51e10a6b0f23d996228c5574fc3",
-      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
-      "url": "https://arxiv.org/abs/2612.00018",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00018v1 Announce Type: cross \nAbstract: Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata alone. In this study, we examine where skill selection fails. Across three vision language models and two skill libraries grounded in embodied tasks, selectors choose the correct skill for only 43% of the tasks on average. A wrong selection may arise because the selector misunderstands the task or because it misreads the skill library, and the two failures call for different remedies. To investigate them, we first probe the hidden states before the skill name is written and find the correct skill linearly decodable for 64% to 86% of tasks. Task-relevant information thus remains available even when the selector produces a wrong name. We then test contrastive activation steering, which improves selection accuracy by only 1.6 points on average. Next, we edit the skill library while holding the task and selector fixed. Removing the skills that can never be correct raises accuracy by 13 to 24 points. Swapping the names of the correct skill and a closely related skill makes selectors follow the correct name more often than the correct description. Finally, training with token-level or representation-level supervision improves selection in most settings, while instruction-level probe accuracy remains largely stable. Further analysis of Qwen3-VL-8B indicates greater use of descriptions after training, particularly on EB-ALF, alongside continued sensitivity to skill names. These findings suggest that changes in metadata use contribute to the observed improvements in selection.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00018",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "c3c04da0fa07aaa45636e5f42a03a4fb08430448a1e548d498a7912af04c6a16",
-      "title": "JML: A Large-Scale Fongbe Speech Corpus for ASR and Tonal Modeling",
-      "url": "https://arxiv.org/abs/2612.00019",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00019v1 Announce Type: cross \nAbstract: Fongbe is a tonal Gbe language spoken mainly in Benin, and it remains poorly served by speech technology. Existing public resources total a few tens of hours, and none was designed for studying tone at scale. We present a large-scale Fongbe speech dataset built for automatic speech recognition and tonal modeling. The corpus contains about 695 hours of speech through a web platform, from 2,420 registered contributors across the twelve de- partments of Benin, who describe photographs or say written French sentences in Fongbe. About 351 hours are transcribed with tone marks, and 159 validated hours, in the frozen export used here, were checked by a second person. We describe the collection protocol, the orthographic and tonal conventions, and the Unicode normalization applied to tran- scripts. We report an audit of annotation quality: before review, 25.6% of written word forms occurred with more than one tonal spelling and tone-mark density varied from 0.377 to 0.495 marks per vowel across annotators; in the validated data the figures are 22.0% and 0.455 to 0.491, and review changed more than a third of the utterances. We define splits disjoint on the speaker identifier and tone-aware evaluation metrics, discuss what the measured tonal noise implies for training and evaluation, and outline the planned release of the data.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00019",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Research",
-        "Industry"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "431bab5f6a17a2b6e881691c97d7875dc6f6fdfc910f636475bfe73a58e8a251",
-      "title": "Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing",
-      "url": "https://arxiv.org/abs/2612.00307",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00307v1 Announce Type: cross \nAbstract: Reinforcement learning for image-to-code generation typically rewards the overall visual similarity between rendered outputs and reference images. However, methods such as GRPO assign the same advantage to every token in a program, giving code that draws an element correctly the same learning signal as code that draws it incorrectly. To address this, we introduce render attribution, which traces rendered elements back to their source code, enabling fine-grained visual feedback. During training, we decompose the reference and rendered images into individual elements, match them one-to-one based on geometric similarity, and assign element-specific advantages to the responsible code tokens, even across shared definitions. Across five benchmarks (VFIG-Bench, VFIG-OOD, SVG-Bench Emoji, DaTikZ-v3, and Design2Code) spanning SVG, TikZ, and HTML with three different starting models, our method outperforms GRPO (e.g., 23% lower LPIPS on VFIG-Bench), improving all 28 benchmark-metric comparisons with at most 1.3% additional training-step time. With an additional code-aware reward and corresponding credit assignment, it also better preserves code structure and improves editability. As an agent tool, render attribution improves LPIPS by 17% at the same turn budget even for a frontier agent (Claude Sonnet 5.5), and lets an open 27B agent surpass its 16-turn result in four turns with 84% fewer tokens. By linking rendered elements to their code, render attribution turns visual feedback into precise guidance for learning and editing.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00307",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "Claude",
-        "Research"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
-    },
-    {
-      "id": "294b293cb5d392d0ce941e8e41fdb5ce38eaf1bd58fbb84c4e05439e836fb1a8",
-      "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
-      "url": "https://arxiv.org/abs/2612.00337",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "arXiv:2612.00337v1 Announce Type: cross \nAbstract: Problem: Systematic evaluation frameworks for LLM-based legal question answering (QA) remain underdeveloped, especially in low-resource, non-English domains. Expert validation is costly, LLM judge reliability and self-preference bias remain uncertain, and public benchmarks risk training-data contamination. Purpose: We propose SLED (Systematic LLM Evaluation and Dual-assessment) to jointly assess LLM legal answer quality, judge consistency, and human expert alignment. Methods: SLED is instantiated on Kuwait Labour Law No. 6 of 2010 using 125 contamination-minimised Arabic QA pairs: 16 scenario-based pairs from subscription judicial rulings and 109 from a print-only legal book, mapped to statutory provisions by an experienced Kuwaiti lawyer. Four LLMs (GPT-4o, Qwen, LLaMA-3, DeepSeek) act as answerers and judges using BM25 RAG (K=8) and IRAC prompting. Each judge scores all models (including itself) three times on correctness, completeness, and fluency (1-5 scale, median-stabilised). A 4x4 matrix analyses self-preference bias, and a legal expert reviews 100 stratified answers. Agreement is evaluated using ICC, weighted kappa, Spearman's rho, and Wilcoxon signed-rank tests. Results: LLM judges achieve high within-judge stability (mean ICC=0.92) but low cross-judge correctness agreement (ICC=0.42). Qwen and DeepSeek lead in correctness and completeness, whereas LLaMA-3 trails across metrics and shows the largest self-scoring tendency with weak expert alignment. Cross-model scores excluding self-evaluation align broadly with expert judgment, while retrieval failures reduce correctness by 1.5 points (p=0.009). Conclusion: SLED shows that judge stability does not guarantee cross-evaluator agreement, highlighting the need for cross-model evaluation and targeted human validation in specialised, low-resource legal QA.",
-      "source": "arXiv cs.CL",
-      "source_tier": 1,
-      "authority_weight": 35,
-      "is_research": true,
-      "is_aggregator": false,
-      "arxiv_id": "2612.00337",
-      "also_covered_by": [
-        "arXiv cs.AI"
-      ],
-      "categories": [
-        "ChatGPT",
-        "Research",
-        "Industry",
-        "Open Source"
-      ],
-      "score": 32.59,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "06fe4a7f7faa0298863f6709fcf2432cbbba274c9c78f8c08c8cd23084a89337",
@@ -2120,25 +1718,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 32.36,
-      "tier": "Standard"
-    },
-    {
-      "id": "237a347245eb66050799fd91123dd2cfce03d788a82ba0140c763627fa2e9126",
-      "title": "datasette 1.0a45",
-      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
-      "published": "2026-12-01T00:04:32+00:00",
-      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
-      "source": "Simon Willison",
-      "source_tier": 2,
-      "authority_weight": 30,
-      "is_research": false,
-      "is_aggregator": false,
-      "categories": [
-        "Discovery"
-      ],
-      "score": 32.1,
-      "tier": "Standard"
+      "score": 32.0,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "31b76658de041f9b7a4b0a7e038d1d69c7597922acbc2d44f6395b67038cc777",
@@ -2155,7 +1737,8 @@
         "Discovery"
       ],
       "score": 32.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "10fac881cc4375c8722903ab6bfd4072bb3add143fdb62800b1d2d2a95b21b38",
@@ -2172,7 +1755,8 @@
         "Discovery"
       ],
       "score": 32.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "f30145d2ccadc44f9eca0fe17b32de54a1a3f9a006512fd39a7f8b06b7481259",
@@ -2189,7 +1773,8 @@
         "Discovery"
       ],
       "score": 32.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "ab534a9f94d36bb9573db603cee1a93be22e7987e0eff0303b00814607c88914",
@@ -2206,7 +1791,26 @@
         "Discovery"
       ],
       "score": 32.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
+    },
+    {
+      "id": "237a347245eb66050799fd91123dd2cfce03d788a82ba0140c763627fa2e9126",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "published": "2026-12-01T00:04:32+00:00",
+      "summary": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here's what it looks like on a table: Tags: datasette",
+      "source": "Simon Willison",
+      "source_tier": 2,
+      "authority_weight": 30,
+      "is_research": false,
+      "is_aggregator": false,
+      "categories": [
+        "Discovery"
+      ],
+      "score": 31.51,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "6a37420c6c026c67838bafc7e89dea3bbcec0699962851180ff554430dea4ac5",
@@ -2222,8 +1826,9 @@
       "categories": [
         "Discovery"
       ],
-      "score": 31.73,
-      "tier": "Standard"
+      "score": 31.15,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "8c0f0380fae13f4b4471498a37b091ef750af59ef3cd79f27b4710f2175b9a40",
@@ -2240,7 +1845,44 @@
         "Research",
         "Discovery"
       ],
-      "score": 31.49,
+      "score": 30.91,
+      "tier": "Standard",
+      "also_covered_by": []
+    },
+    {
+      "id": "26a48ef67e2ddeb133279d360003dd8201edfcb4d83813dd5f73ad56b9ef3e2a",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "published": "2026-11-28T06:28:23+00:00",
+      "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "source": "Simon Willison",
+      "source_tier": 2,
+      "authority_weight": 30,
+      "is_research": false,
+      "is_aggregator": false,
+      "also_covered_by": [],
+      "categories": [
+        "Discovery"
+      ],
+      "score": 30.0,
+      "tier": "Standard"
+    },
+    {
+      "id": "9685432920849ecf90c70b30aa0f7de554eaf033009ef2bdbefa8b13adf02776",
+      "title": "datasette-charts 0.3a0",
+      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
+      "published": "2026-11-25T18:16:50+00:00",
+      "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas, labels, or a combination of the three. A chart with annotations looks like this: Here's that same chart in Datasette Lite , where you can tweak the annotations using the chart builder UI: If you also install Datasette Agent the agent can build annotated charts for you. Here's what I got on the agent.datasette.io demo for this prompt: Show a chart comparing Simon's tagged content about LLMs with his tagged content about Datasette, with annotations Tags: datasette , visualization , datasette-charts",
+      "source": "Simon Willison",
+      "source_tier": 2,
+      "authority_weight": 30,
+      "is_research": false,
+      "is_aggregator": false,
+      "also_covered_by": [],
+      "categories": [
+        "Discovery"
+      ],
+      "score": 30.0,
       "tier": "Standard"
     },
     {
@@ -2258,7 +1900,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "5390c0ef279175291f192c3516bad475ab2b7e658eaebe5130586e031f6fc5cc",
@@ -2275,7 +1918,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "dd91bbeb33a5350870850c6f1d35c41a48a66ceaca6ebdae41cbd9d852b9fe58",
@@ -2293,7 +1937,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "78a2de901a3f77aa53ab3ba131764738a6fec4feee4aa4631fa2977ecc38327d",
@@ -2310,7 +1955,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "44bd775b8ffe162aa816a6f064a380684d98e649b7b5a1d1ae9d860bb611fb8d",
@@ -2327,7 +1973,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "f22d46a83ecd25c4b9af6d0ff25f287b78e78bcd7a1a6874250934d6587d79ee",
@@ -2345,7 +1992,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "e30fbe0f278453b5ef9d417f30c48db176d35ca8ba2004bb2df988304af23c2a",
@@ -2362,7 +2010,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "6cadbb246540361915647a6299d7388b060a862de5c9d8a0eaba8e6bb4422bf6",
@@ -2379,7 +2028,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "e079ec726cf17149085dc1128ccc0a23bedc5adffc375d7759d9253996a71b68",
@@ -2398,7 +2048,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "e4cec6c9ac7277f2d46d81e104adc071944d2dde26dfa35d0a585bad29c40f7b",
@@ -2415,7 +2066,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "e9d4642a1f7c3555a5a6fbde81b844dba6d68f7a2d86340a428e40dfa8435358",
@@ -2436,7 +2088,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "4fb8ef7a2b51ab3040758a6816d5b11c93ccfb081a356fea519ee60c20e79e89",
@@ -2453,7 +2106,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "dbe542754cd1612143a2eaa3ddd1710f7a623a3911b9014bc21d928db773bab8",
@@ -2471,7 +2125,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "d44a29290b4311e2732a912eea738dddef836a986ffb101b74205cc9cd854b02",
@@ -2488,7 +2143,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "fc654cd8c7a75232f8f6cfa269cc11b2923dd660969085d52e0871a9eb74a09a",
@@ -2506,7 +2162,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "3c53fbfc405d080f0b262faedbaede80b9004a3e81fc673b56aadb152d45e2a0",
@@ -2523,7 +2180,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "5e8eba5b15ac60442c06ba0c605298c68acc153c2342183b0f55f54aa4e85ddb",
@@ -2543,7 +2201,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7eea171611f31c8f95c6e226f61955635ce9adf9e7d105467cd6d5dca1057023",
@@ -2561,7 +2220,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "3d5981388f51900a65b5d6abeab6dcfe63565d12fe183e7c8faab526650596e0",
@@ -2578,7 +2238,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "105d2dd6f5d647be40a42af6f7b2258c0b866f02cc018acac8e3318ab419ba75",
@@ -2596,7 +2257,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "981d6178a1cb2235349dabcf2de16fd4055a94c8b4c1e94b4c68471499fcb937",
@@ -2616,7 +2278,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "8a1e43faf94f8f8a53ebec405cd085f506e1995a58dc97e79e6efa7b94c23a0a",
@@ -2633,7 +2296,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "8a62ea05f675eb6ddfd1b499e750e87c3d7bc1033baee72f0041f99f90da5b91",
@@ -2651,7 +2315,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "4d228e60f8e2756e9e0507455b568e6a6d87deb7ae37c70d2188f65cb7d8bb11",
@@ -2668,7 +2333,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "71ff2ee8bf23be9b6db78b94e4eaca1ffa2f48ab2ab7c4aba78c8d72717bfa48",
@@ -2685,7 +2351,8 @@
         "Discovery"
       ],
       "score": 30.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "d9309b30e0fd7a85574b88b77600a5f951fbdc882f3ed5bd7d82eaf1906b294b",
@@ -2702,8 +2369,9 @@
         "ChatGPT",
         "Discovery"
       ],
-      "score": 28.93,
-      "tier": "Standard"
+      "score": 28.34,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "20b6191399d32c5074b3bb13ff588c7b6e5b5d9b3a2ffadb68e27e7f03b9982b",
@@ -2721,7 +2389,8 @@
         "Discovery"
       ],
       "score": 28.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7a6e5005133ce8ef5377640c5ec72db45fcb91ddee8a99ba1a4c35925da863fd",
@@ -2738,7 +2407,8 @@
         "Discovery"
       ],
       "score": 28.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "6953996e567c010c99512638c13ef2909beeb12e12c37d5864b8d47d61144943",
@@ -2757,6 +2427,439 @@
         "Discovery"
       ],
       "score": 28.0,
+      "tier": "Standard",
+      "also_covered_by": []
+    },
+    {
+      "id": "b714e490ed68e1ff471debfa0ba7da5bc9b91e1b74b0d9865166a440a71c7f05",
+      "title": "Benchmarking Neural Networks on Formal Language Classes",
+      "url": "https://arxiv.org/abs/2612.00199",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00199v1 Announce Type: new \nAbstract: Understanding the computational abilities of neural networks is key to predicting their performance on real-world tasks, and formal language theory offers a mature, rigorous framework for characterizing what kinds of problems they can solve. A large body of theoretical work has sought to pin down which formal language classes they can express, but this work relies on various simplifications (e.g., hard attention) that differ from practice. Empirical studies that use unsimplified architectures therefore provide an important supplement to this work, but they typically evaluate models on small sets of hand-picked languages, leaving the rest of a class drastically underexplored. To remedy this, we evaluate transformers, simple RNNs, and LSTMs on formal languages sampled randomly from a hierarchy of pertinent classes: $\\mathscr{R}$-trivial, star-free, regular, and context-free languages. We sample from distributions with full support over each class, so expanding the coverage of a class is simply a matter of scale. Our experiments on a benchmark of 30 languages per class, which we call SoL (Sets of Languages), reveal that transformers recognize some $\\mathscr{R}$-trivial and star-free languages but no non-star-free regular languages. All models learn to approximate context-free languages well but struggle to recognize them perfectly. We have publicly released our code.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00199",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "6de14cc920f7f2835538b58d4a85fbbff3eb5c5b784af3894115954d08ddd815",
+      "title": "Do LLMs Know What They Have Seen?",
+      "url": "https://arxiv.org/abs/2612.00380",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00380v1 Announce Type: new \nAbstract: When a language model says a claim sounds familiar, has it learned the fact? This matters whenever a system lets that judgment decide whether to trust an answer or look it up. At four stages of training, we asked OLMo 2 13B how familiar factual claims seemed. Its ratings poorly predicted whether a search of its pretraining text would find a passage stating the claim. A passage can mention two names without saying how they are related. We therefore continued pretraining two other models on fictional facts, varying how often we stated each fact while holding name mentions and co-occurrences fixed. Asked for just the answer, such as an author's name, Olmo 3.1 32B improved from 10% correct after zero statements to 86% after sixteen. Qwen3.8-27B improved from 18% to 72%. The models often repeated the name when asked about a different relation, such as who translated the book. Yet claims stated 256 times received similar familiarity ratings as claims we never stated. Shown four options first, both performed near chance. Asked to match their unaided answer to an option, they usually chose correctly. For these facts, a familiarity check would overlook answers the model could already give.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00380",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "729958e385f3964ff75a6040ed8513b90c7d774cb475afadfd075a78f882068f",
+      "title": "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements",
+      "url": "https://arxiv.org/abs/2612.00597",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00597v1 Announce Type: new \nAbstract: LLM judges are often guided by prompts, constitutions and rubrics that verbalize normative criteria. Criteria can be coded in different dialects, formats and registers based on social group (Biber, 1988). Prior work tests LLM judges on paraphrased prompts and rubrics, but not on the different names communities use for the same criterion. We present the first large-scale analysis of evaluative lexicons across 11 creative domains (e.g., journalism, science, comedy, etc.): 53,413 criteria mined to saturation from online rubrics, professional guidance and community rules, drawn from texts spanning from ~350 BCE (in translation) to the present. We present three findings: (1) Register (i.e. formality of wording) differs by source: the rules communities write for themselves are worded less formally than criteria from institutional sources. (2) LLMs asked to name criteria speak at or above that institutional register, in every model tested; i.e. when one LLM writes a prompt for another, as in agentic pipelines, the criteria more often arrive in the formal register. (3) Naming choice (i.e. which of a construct's surface forms a rubric uses) changes what a judge measures: swapping only the name between register variants disrupts a judge's rankings while paraphrasing the entire surrounding prompt with the name held fixed does not. The register an agent chooses when it instructs another agent can therefore measurably change the agent's behavior. We release lexicon, source corpora, and silver labels as a dataset for studying coded evaluative knowledge across tasks.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00597",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "4109abb99a22c35b3145919429a124da352489d8034ad6a5dd80ae0160bfdb6f",
+      "title": "Gaze-Only Reading-Goal Classification via Knowledge Distillation From a Word-Aligned Teacher",
+      "url": "https://arxiv.org/abs/2612.00679",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00679v1 Announce Type: new \nAbstract: Reading interfaces could adapt to whether users read for comprehension or seek specific information. Recent work combines fixation-level gaze with contextual text, requiring fixation-to-word alignment and a language encoder at inference. We instead use a word-aligned teacher only during training to supervise a GRU that receives thechronological fixation sequence. On OneStop, with readers and articles both held out, distillation raises balanced accuracy by 3.39 percentage points over the same GRU trained with hard labels. The improvement remains positive under reader-clustered and crossed reader/article bootstrap analyses. Shuffling teacher targets within each class reduces the gain by 1.90 points but does not eliminate it. Adding contextual text to the word-level teacher yields no detectable student benefit. On one laptop CPU thread, median and 95th-percentile forward-pass latencies are 5.08 and 16.57 ms.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00679",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "6b0f3b5bd611bc28d0d0a0cdab5d92012a2ff80da34efdd1582b0bd735cd8a1d",
+      "title": "Detecting deletion, insertion, and substitution errors with lattice-based multiple tokenisation confidence estimation",
+      "url": "https://arxiv.org/abs/2612.00912",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00912v1 Announce Type: new \nAbstract: In speech recognition, a recent framework for confidence estimation computes the probability of each word, when given the surrounding words. Unlike prior frameworks, this expresses a diversity of time alignments and implicit competing hypotheses, and is computationally stable. This paper proposes to extend this framework to predict the word error type, in addition to the confidence, thereby providing more informative feedback. The probabilities of deletion, insertion, and substitution errors can be computed efficiently from the same numerator lattice that is already used to compute the confidence. This paper also proposes to express the multiple ways that each word can be tokenised by the same tokeniser, which can accommodate for formatting variations in the text hypothesis. The multiple tokenisations are expressed as a compact lexicon graph. Experiments using a multilingual connectionist temporal classification model for confidence estimation show that the proposed extensions perform comparably against existing confusion network approaches, while improving computational stability.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00912",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "6a31013a58e82371338fe95a907e76e5630c832e3a2ed14f00fb8a2e1475b132",
+      "title": "From Hosted Models to Open-Weight Judges: GauntletScore Sovereign Reaches 79.55 on LLM-AggreFact",
+      "url": "https://arxiv.org/abs/2612.01008",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01008v1 Announce Type: new \nAbstract: GauntletScore Sovereign 1.0 scored 79.55 balanced accuracy on the full LLM-AggreFact test split (29,320 claims across 11 datasets), the same claims on which its hosted predecessor scored 79.51. Sovereign runs entirely on open-weight models from two U.S. developers, served on one GPU, for organizations that cannot send documents to an outside model service. Its three judges do not all come from the same developer and differ in their task training, and a fixed rule with no fitted weights combines their answers. The build was locked before the first test claim, and the benchmark ran once. The paired difference from the hosted version is +0.04 points (95% document-bootstrap interval -0.76 to +0.83), which is not distinguishable from zero. Under the run's original rule for claims cut off by time limits, the score would have been 79.54. Averaged over the 11 datasets, Sovereign approved fewer unsupported claims (20.61% against 22.83%) and kept fewer supported ones (79.72% against 81.86%). Across all 29,320 claims, it approved 224 fewer unsupported claims and kept 119 more supported ones, and its false-support rate was lower on 8 of the 11 datasets. Every claim received a supported or not-supported verdict from the engine. The highest average listed on the benchmark's leaderboard on 28 November 2026 was 79.5. We release per-claim verdicts and the scripts that reproduce the score and the comparison. The task adapters, the engine and the training data are proprietary and are not released.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01008",
+      "also_covered_by": [],
+      "categories": [
+        "Research",
+        "Open Source"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "76273131a0bff213f21f81824132487ac53037e9ce2307806828d050fcc2d97a",
+      "title": "Recoverability Is Not Rule Learning: A Diagnostic Framework for Phonological Probing of Speech SSL Models",
+      "url": "https://arxiv.org/abs/2612.01164",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01164v1 Announce Type: new \nAbstract: High probe performance is often taken as evidence that speech representations encode linguistic structure, but recoverability alone cannot establish that a productive phonological process has been learned. We examine this distinction using Assamese advanced tongue root (ATR) vowel harmony and four frozen self-supervised speech models (S3Ms) (XLS-R-300m, MMS-300m, wav2vec2-large, and HuBERT-large). We propose a diagnostic framework that separates acoustic recoverability, reconstruction from surface vowel composition, and process-level encoding. In human speech, the ATR category of individual vowels is recoverable from all models (83.6-86.3% accuracy), compared with 79.7% for an MFCC baseline. Word-level harmony type is also recoverable with nearly identical mean accuracy in multilingual and English-only models. However, harmony status can be reconstructed from constituent vowel predictions at comparable accuracy. Masking the target vowel before encoding shows that some ATR information is recoverable from the surrounding vowels, but a target-free symbolic classifier does at least as well, and the representations show no reliable directional asymmetry. In synthetic speech, ATR is highly recoverable within each TTS system, whereas human-to-TTS transfer is weaker for both S3M and MFCC representations. Replacing an intervening vowel with the blocker /A/ lowers [+ATR] probability in Assamese and Bengali but not consistently in English. The results show strong recoverability without clear evidence of a productive harmony process and motivate a stricter interpretation of phonological probing results.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01164",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "8ec9ba1cd4278f0bc48659c37979f17661ed18bb9ab2b8a305474c0a9697c362",
+      "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction",
+      "url": "https://arxiv.org/abs/2612.01462",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01462v1 Announce Type: new \nAbstract: Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a frozen shoulder knowledge graph. Each extracted record takes a fixed four-field form (thing, disease, effect, record), in which 'thing' denotes drugs, foods, behaviors and other factors acting on the disease, 'disease' is confined to frozen shoulder and triceps brachii soreness, and 'effect' is confined to effective, ineffective and aggravating; each record quotes the corresponding original sentence verbatim so that it can be traced back manually. The 4232-character diary is split at paragraph boundaries into 6 chunks, each of which is sent to the cloud-based Doubao LLM to output a JSON array; the whole extraction takes 43 s and yields 127 records. The records are then written into the Neo4j graph database with MERGE statements, forming a knowledge graph of 103 nodes and 127 relationships. The results show that a colloquial treatment diary can be converted, through information extraction with a general-purpose LLM, into a visualizable and queryable knowledge graph.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01462",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "0b9ce50d6ee9a36c3779aed5ebb9e3eff57055b56d5704fd4fd3a913eeabf455",
+      "title": "When Labels Are Not Enough: Diagnosing Multimodal Pragmatic Understanding through Bengali Troll Memes",
+      "url": "https://arxiv.org/abs/2612.01481",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01481v1 Announce Type: new \nAbstract: Recognizing communicative components in multimodal content does not necessarily entail understanding their intended meaning. We investigate this distinction through Bengali troll memes, whose interpretation requires identifying the target of ridicule, recognizing the trolling mechanism, and relating both to textual and visual evidence. We introduce \\textbf{BanTrollEx}, a diagnostic benchmark of 1,200 Bengali troll memes annotated with target categories, trolling mechanisms, and human-written explanations. We evaluate ten open-weight vision--language models (2B--12B parameters) under four configurations that vary the supplied gold categories and required classification outputs, supported by 48,000 individual human ratings. Without gold-label assistance, the highest macro-F1 scores for target and mechanism identification are 0.392 and 0.295, respectively. Joint conditioning increases the mean human rating from 2.97 to 3.26, yet no model achieves a mean rating of 4 out of 5. Mechanism conditioning yields larger average gains than target conditioning. Analysis of selected difficult examples reveals persistent category misapplication and unsupported contextual claims even when both gold categories are supplied. Furthermore, reference-based metrics exhibit discrepancies with human judgments. These findings highlight the limitations of categorical assistance in culturally situated multimodal pragmatic interpretation. We plan to release the dataset, evaluation code, and annotation tool.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01481",
+      "also_covered_by": [],
+      "categories": [
+        "Research",
+        "Industry"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "580b7464572d63cc6e9d8291ecb77ed7ceef41c6a1e5100f6695552d47fa03d7",
+      "title": "Towards LLM-KG Symbiosis for Reducing Factual Hallucinations",
+      "url": "https://arxiv.org/abs/2612.01543",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01543v1 Announce Type: new \nAbstract: The widespread adoption of Large Language Models (LLMs) has increased concerns about hallucinations, i.e., the generation of incorrect or nonsensical claims. While popular approaches to reduce hallucinations (e.g., RAG) are promising, they still suffer from intrinsic hallucinations and remain largely limited to closed-domain scenarios, where the external source of knowledge is complete and sufficient to generate a response. Recently, knowledge graphs (KGs) have emerged as trustworthy sources to detect and mitigate hallucinations either before or after generation, but their adoption remains challenging for open-domain questions and long responses containing a mixture of correct, incorrect, and opinionated claims. This paper discusses the main opportunities and limitations of current approaches for reducing LLM hallucinations by KG grounding, and presents a framework for LLM-KG symbiosis to address the following open challenges: factuality assessment of multiple-claim responses, KG-grounded retrieval under incomplete data, and uncertainty management.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01543",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "f061d7121874d81b1944a273e1ab2c6eb5e12250e674e334e0eb699e3a521908",
+      "title": "Query-Oriented and Reasoning-Aware Perception for Versatile Speech Understanding",
+      "url": "https://arxiv.org/abs/2612.01740",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01740v1 Announce Type: new \nAbstract: Existing speech understanding systems rely on either implicit speech perception or query-agnostic speech perception, lacking the consideration of the relationship between perception and reasoning. What to perceive depends on the reasoning, while reasoning builds upon perceived information. To address this issue, we propose Query-oriented and Reasoning-aware Perception Optimization (QRPO), a reinforcement learning algorithm that trains a Perceiver to first determine what should be perceived for answering the query and then generate a reasoning-aware description for the perceived information. A Reasoner, which can be instantiated with arbitrary off-the-shelf large language model, performs downstream reasoning based on the description to generate the final response. The correctness of the response is further used as a reward signal to encourage the Perceiver to learn how to describe speech in a way that better supports downstream reasoning. We name the resulting PErceiver-REasoner framework PERE. Experimental results on the MMAU, MMSU, MMAR, and AIR-Bench benchmarks demonstrate that PERE achieves significant gains on speech understanding performance. Furthermore, PERE achieves state-of-the-art results under a more realistic open-ended setting where only the speech and query are provided without candidate answer options.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01740",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "d4e32443b95163a660d6832a23c72313010f645358e6c14766985c9ad805bf1d",
+      "title": "Sublanguage Alignment: A Linguistically-Grounded Evluation Method for Domain-Specific Text Generation",
+      "url": "https://arxiv.org/abs/2612.01747",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01747v1 Announce Type: new \nAbstract: Domain-specific generation requires models to reproduce not only content but also the linguistic structure of specialized discourse; an ability overlooked by existing evaluation approaches. To address this gap, we develop sublanguage alignment: A linguistic evaluation method for quantifying the extent to which generated text preserves a target domain's linguistic divergence from a shared, out-of-domain human reference corpus. We measure alignment through univariate feature divergence, testing the reproduction of domain-distinguishing linguistic features, and multivariate discriminability as an exploratory analysis, testing the preservation of overall domain separation. Across regulatory biomedical documents from the European Medicines Agency in nine European languages, authentic texts exhibit a robust, partly cross-lingually stable sublanguage signal. Applying our framework to 37 LLMs under two generation settings reveals systematic departures from this signal, highlighting the relevance of such an evaluation dimension, and raising concerns about the appropriateness of synthetic data generation, especially in high-stakes domains.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01747",
+      "also_covered_by": [],
+      "categories": [
+        "Research",
+        "Industry"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "410934284c68a00bb4e489bc337d53acf603267c5eba994f82839a32eeafcf44",
+      "title": "DEBISS-eval: Expert-Annotated Assessment of Brazilian Portuguese Debate Data for LLM Evaluation",
+      "url": "https://arxiv.org/abs/2612.01856",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01856v1 Announce Type: new \nAbstract: This study addresses the automated assessment of debater performance in Brazilian Portuguese semi-structured academic debates. We introduce DEBISS-eval, an expert-annotated benchmark built upon the DEBISS corpus of 16 classroom debates, addressing the scarcity of evaluation resources for spoken debate data and for languages other than English. Five independent expert judges with backgrounds in Linguistics evaluated each debater across nine criteria, including argumentation, coherence, persuasion, engagement, and adaptability, achieving moderate to good inter-annotator agreement (ICC(2,k) = 0.806, ICC(3,k) = 0.915). Using this benchmark, we evaluate three commercial LLMs (GPT-4o, Gemini 2.5 Flash, and Claude Opus 4) across four instruction configurations ranging from unconstrained to rubric-based, with each condition repeated three times (576 API calls). The best configurations achieve Winners Accuracy of 0.69 and rank correlations up to $\\rho = 0.74$ against expert consensus rankings, with LLM assessments aligning more closely with participant self-evaluations than with expert judgments. Instruction design showed a more pronounced effect on assessment quality than model selection, with the contrast between event-based and rubric-based approaches yielding the only statistically significant differences. Intra-run consistency analysis further revealed that commercial LLM APIs do not produce fully deterministic outputs even at zero temperature (mean intra-run $\\tau = 0.83$). These findings underscore the potential of LLMs as auxiliary tools for debate assessment while highlighting the importance of instruction design and the need for evaluation resources beyond English.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01856",
+      "also_covered_by": [],
+      "categories": [
+        "Claude",
+        "ChatGPT",
+        "Gemini",
+        "Research",
+        "Industry"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "57b6dae687e05b222aff2e4ba03893097be4b08e622feab120cb27f87ca331ed",
+      "title": "TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use",
+      "url": "https://arxiv.org/abs/2612.01891",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.01891v1 Announce Type: new \nAbstract: In this technical report, we introduce TranscribePsy-250M, a family of compact multilingual speech recognition models for on-device use. TranscribePsy-250M-EU covers 25 European languages and uses CAFE, a feature distillation method with language-routed adapters. TranscribePsy-250M-EU-sub covers the eight languages of Multilingual LibriSpeech (MLS). We also release two on-device builds of each model: an 8-bit (Q8_0) GGUF model and a 6-bit palettized Core ML model for the Apple Neural Engine (ANE). All models are initialized by structured pruning of Parakeet-TDT-0.6B-v3 and trained by knowledge distillation on 564k hours of speech. TranscribePsy-250M-EU reaches a word error rate (WER) of 8.02 on the 16 English and multilingual test sets of the Open ASR Leaderboard, 6.58 on the MLS test sets of eight languages and 21.56 on the Common Voice v25 test sets of 24 languages, ahead of every model of similar size that we evaluate. TranscribePsy-250M-EU-sub lowers the first two to 7.50 and 5.87, and sets the new Pareto frontier of multilingual WER and model size on the official Open ASR Leaderboard. On six phones, the GGUF builds of both models run at a real-time factor of 0.026 to 0.075 and have lower latency and memory than all six other systems we compare. On the ANE, the Core ML build of TranscribePsy-250M-EU runs up to 403 times faster than real time. Compared with a state-of-the-art Core ML model, TranscribePsy-250M-EU-sub-coreml is better on every inference metric we measure. All models are released under the Apache 2.0 license.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.01891",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "f5465cdd81c5624718b23657fd9946d9e0020b7c6fd86dceb04b44ae794a1f3b",
+      "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+      "url": "https://arxiv.org/abs/2612.02061",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.02061v1 Announce Type: new \nAbstract: Modern large language models (LLMs) are pretrained largely on data curated from the internet. Because of the web's vast scale, pretraining relies on inexpensive curation: heuristic rules and classifiers to extract text from HTML and filter documents. We introduce Generative Curation with LLMs (GC-LLM), which replaces both stages with an LLM and a natural language specification of useful training data. The LLM follows the spec to transform raw HTML into training text or discard unsuitable documents. On a fixed pool of Common Crawl data, GC-LLM yields 13.5 times as many training tokens as DCLM and 1.3 times as many as Nemotron-CC. Across models with 157M, 1B, and 2.9B parameters and two LM evaluation suites, models pretrained on these tokens achieve lower bits per byte (bpb) than both baselines by up to 12.9%. To make this approach practical at web scale, we distill GC-LLM into a fast cascade comprising FastText, a 26M-param transformer, and a 68M-param BERT model, which we call Generative Curation with Cascade (GC-Cascade). GC-Cascade agrees with the LLM curator on 94.6% of filtering decisions and further reduces best observed bpb by 5.3-9.1% on 1B and 2.9B models. We use this cascade to construct Atlantic-CC, a 17.1T-token dataset, and release code and models to reproduce our data.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.02061",
+      "also_covered_by": [],
+      "categories": [
+        "Research",
+        "Industry"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "9131af89a6eaf79f3fb232eb6bdb0ca28322bb79cd7f10da5dae06e806dca1c9",
+      "title": "Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.02065",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.02065v1 Announce Type: new \nAbstract: Large language models are increasingly used in settings where information must be evaluated not only for content, but also for reliability. This paper introduces a human-grounded evaluation of source-sensitive calibration in Turkish and English.\\footnote{All data and code are available at: https://github.com/ysufsimsek/Not-All-Evidence-Is-Equal-Source-Sensitive-Calibration-in-Large-Language-Models/tree/main} Across hearer-side uptake tasks, we manipulate source reliability while holding propositional content constant, and test whether humans and LLMs adjust action-readiness judgments according to source trustworthiness. Turkish human participants show robust source sensitivity: they are substantially more willing to act on information attributed to high-trust sources than to low-trust sources, while Turkish evidential morphology itself does not independently affect uptake once the source is overtly specified. LLMs show weaker calibration. In Turkish, models partially register explicit source reliability, but the effect is much smaller than in humans and there is no reliable effect of the \\textit{-DI}/\\textit{-mI\\c{s}} contrast. In English, models show small effects of both source reliability and the lexical marker \\emph{apparently}, but no robust interaction between them. These results suggest that current LLMs encode source cues only partially and often fail to convert them into human-like judgments about when information is reliable enough to guide action.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.02065",
+      "also_covered_by": [],
+      "categories": [
+        "Research",
+        "Industry"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "fee810eddbf833e60cca8d45876d9f4346cc62511d6027c1d795539165812b7d",
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "url": "https://arxiv.org/abs/2612.02436",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.02436v1 Announce Type: new \nAbstract: Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appending \"Wait\". The extension is credited with raising AIME 2024 accuracy of s1-32B from 50.0% to 56.7%. Prior work has already reported that most of the scaling comes from the cap and that forced extension is unreliable; we do not claim that as new. We measure how large the extension effect is and how much of what single runs show is noise, using about 410,000 generated answers from ten open models and a paired re-analysis of the s1 authors' released outputs. (i) With s1-32B on 150 competition problems and four runs, where each forcing level continues the same trace, four forced Waits change accuracy by +0.67 points (95% CI [-0.67, +2.00]) for 28% more thinking tokens: equivalent to zero within a pre-specified +/-5-point margin, and excluding a gain of the published size. (ii) On the same traces, cutting thinking at 2,000 tokens costs 10.8 points [7.3, 14.7]: the scaling curve is a truncation curve. (iii) In the authors' own files the headline gain is two problems of 30 (exact p=0.50), and none of 42 forcing comparisons is significant. (iv) Across six reasoning models at an 8,192-token budget the effect is small and positive (+1.24 points [+0.62, +1.89]), comes from two models, and changes sign with how capped traces are scored. (v) Identical greedy requests flip the grade of 3-7% of reasoning-model answers, and a simulated 30-problem study reports a gain of at least 6.7 points 6% of the time with paired traces and 23% with separate runs when the true effect is +0.67. Forcing fails clearly in one case, a small distilled model driven to loop until the cap; elsewhere it mostly does little, at a cost. Our pipeline does not reproduce the published s1-32B baseline, a limit we discuss.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.02436",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "48b2e66ce39e4a2c05e2814da49c9123fd17866b6b5d2787ad1c7bfabbd814d8",
+      "title": "Art in Walled Gardens",
+      "url": "https://arxiv.org/abs/2612.00013",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00013v1 Announce Type: cross \nAbstract: Years ago, Lawrence Lessig warned of a \"permission culture\" and a \"pay per use\" society requiring licenses in order to create. With generative AI catalyzing the rise of the digital creative marketplace, these predictions are coming to pass. We argue that the unsettled law surrounding digital art is an important prism for examining the broader future of art and technology in the age of artificial intelligence. While many scholars rightfully question the novelty of these issues, we argue that their real danger lies in generative AI's ability to control creativity through contractual restrictions built into its design. Digital art forces us to contemplate how contract, creativity, and intellectual property carry both limits and possibilities within an emerging world of private ordering. Copyright and trademark law will increasingly be asked to respond to these shifts. They can either expand, loosening their grip and enabling generative AI to propel new forms of creativity and ownership, or contract, resurfacing older tensions about access, openness, and unlicensed use while constraining generative AI's power to create transformative digital artworks. As generative AI bolsters digital creativity, putting that creativity in the hands of art licensors risks contracting not only the pool of raw materials artists draw upon, but also the capabilities that empower artists to turn those materials into transformative works. This risks shrinking the public domain, rendering culture something accessible only by digital key. In this article, we argue that these privately ordered worlds, facilitated by restrictive licenses, risk producing a world where creativity is conformed, and thus transformed, not by intellectual property principles, but by contractual control.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00013",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "c921e88872496aa27d22bd3d07af3afbc8ded51e10a6b0f23d996228c5574fc3",
+      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "url": "https://arxiv.org/abs/2612.00018",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00018v1 Announce Type: cross \nAbstract: Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata alone. In this study, we examine where skill selection fails. Across three vision language models and two skill libraries grounded in embodied tasks, selectors choose the correct skill for only 43% of the tasks on average. A wrong selection may arise because the selector misunderstands the task or because it misreads the skill library, and the two failures call for different remedies. To investigate them, we first probe the hidden states before the skill name is written and find the correct skill linearly decodable for 64% to 86% of tasks. Task-relevant information thus remains available even when the selector produces a wrong name. We then test contrastive activation steering, which improves selection accuracy by only 1.6 points on average. Next, we edit the skill library while holding the task and selector fixed. Removing the skills that can never be correct raises accuracy by 13 to 24 points. Swapping the names of the correct skill and a closely related skill makes selectors follow the correct name more often than the correct description. Finally, training with token-level or representation-level supervision improves selection in most settings, while instruction-level probe accuracy remains largely stable. Further analysis of Qwen3-VL-8B indicates greater use of descriptions after training, particularly on EB-ALF, alongside continued sensitivity to skill names. These findings suggest that changes in metadata use contribute to the observed improvements in selection.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00018",
+      "also_covered_by": [],
+      "categories": [
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "c3c04da0fa07aaa45636e5f42a03a4fb08430448a1e548d498a7912af04c6a16",
+      "title": "JML: A Large-Scale Fongbe Speech Corpus for ASR and Tonal Modeling",
+      "url": "https://arxiv.org/abs/2612.00019",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00019v1 Announce Type: cross \nAbstract: Fongbe is a tonal Gbe language spoken mainly in Benin, and it remains poorly served by speech technology. Existing public resources total a few tens of hours, and none was designed for studying tone at scale. We present a large-scale Fongbe speech dataset built for automatic speech recognition and tonal modeling. The corpus contains about 695 hours of speech through a web platform, from 2,420 registered contributors across the twelve de- partments of Benin, who describe photographs or say written French sentences in Fongbe. About 351 hours are transcribed with tone marks, and 159 validated hours, in the frozen export used here, were checked by a second person. We describe the collection protocol, the orthographic and tonal conventions, and the Unicode normalization applied to tran- scripts. We report an audit of annotation quality: before review, 25.6% of written word forms occurred with more than one tonal spelling and tone-mark density varied from 0.377 to 0.495 marks per vowel across annotators; in the validated data the figures are 22.0% and 0.455 to 0.491, and review changed more than a third of the utterances. We define splits disjoint on the speaker identifier and tone-aware evaluation metrics, discuss what the measured tonal noise implies for training and evaluation, and outline the planned release of the data.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00019",
+      "also_covered_by": [],
+      "categories": [
+        "Research",
+        "Industry"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "431bab5f6a17a2b6e881691c97d7875dc6f6fdfc910f636475bfe73a58e8a251",
+      "title": "Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing",
+      "url": "https://arxiv.org/abs/2612.00307",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00307v1 Announce Type: cross \nAbstract: Reinforcement learning for image-to-code generation typically rewards the overall visual similarity between rendered outputs and reference images. However, methods such as GRPO assign the same advantage to every token in a program, giving code that draws an element correctly the same learning signal as code that draws it incorrectly. To address this, we introduce render attribution, which traces rendered elements back to their source code, enabling fine-grained visual feedback. During training, we decompose the reference and rendered images into individual elements, match them one-to-one based on geometric similarity, and assign element-specific advantages to the responsible code tokens, even across shared definitions. Across five benchmarks (VFIG-Bench, VFIG-OOD, SVG-Bench Emoji, DaTikZ-v3, and Design2Code) spanning SVG, TikZ, and HTML with three different starting models, our method outperforms GRPO (e.g., 23% lower LPIPS on VFIG-Bench), improving all 28 benchmark-metric comparisons with at most 1.3% additional training-step time. With an additional code-aware reward and corresponding credit assignment, it also better preserves code structure and improves editability. As an agent tool, render attribution improves LPIPS by 17% at the same turn budget even for a frontier agent (Claude Sonnet 5.5), and lets an open 27B agent surpass its 16-turn result in four turns with 84% fewer tokens. By linking rendered elements to their code, render attribution turns visual feedback into precise guidance for learning and editing.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00307",
+      "also_covered_by": [],
+      "categories": [
+        "Claude",
+        "Research"
+      ],
+      "score": 27.3,
+      "tier": "Standard"
+    },
+    {
+      "id": "294b293cb5d392d0ce941e8e41fdb5ce38eaf1bd58fbb84c4e05439e836fb1a8",
+      "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+      "url": "https://arxiv.org/abs/2612.00337",
+      "published": "2026-12-02T05:00:00+00:00",
+      "summary": "arXiv:2612.00337v1 Announce Type: cross \nAbstract: Problem: Systematic evaluation frameworks for LLM-based legal question answering (QA) remain underdeveloped, especially in low-resource, non-English domains. Expert validation is costly, LLM judge reliability and self-preference bias remain uncertain, and public benchmarks risk training-data contamination. Purpose: We propose SLED (Systematic LLM Evaluation and Dual-assessment) to jointly assess LLM legal answer quality, judge consistency, and human expert alignment. Methods: SLED is instantiated on Kuwait Labour Law No. 6 of 2010 using 125 contamination-minimised Arabic QA pairs: 16 scenario-based pairs from subscription judicial rulings and 109 from a print-only legal book, mapped to statutory provisions by an experienced Kuwaiti lawyer. Four LLMs (GPT-4o, Qwen, LLaMA-3, DeepSeek) act as answerers and judges using BM25 RAG (K=8) and IRAC prompting. Each judge scores all models (including itself) three times on correctness, completeness, and fluency (1-5 scale, median-stabilised). A 4x4 matrix analyses self-preference bias, and a legal expert reviews 100 stratified answers. Agreement is evaluated using ICC, weighted kappa, Spearman's rho, and Wilcoxon signed-rank tests. Results: LLM judges achieve high within-judge stability (mean ICC=0.92) but low cross-judge correctness agreement (ICC=0.42). Qwen and DeepSeek lead in correctness and completeness, whereas LLaMA-3 trails across metrics and shows the largest self-scoring tendency with weak expert alignment. Cross-model scores excluding self-evaluation align broadly with expert judgment, while retrieval failures reduce correctness by 1.5 points (p=0.009). Conclusion: SLED shows that judge stability does not guarantee cross-evaluator agreement, highlighting the need for cross-model evaluation and targeted human validation in specialised, low-resource legal QA.",
+      "source": "arXiv cs.CL",
+      "source_tier": 1,
+      "authority_weight": 35,
+      "is_research": true,
+      "is_aggregator": false,
+      "arxiv_id": "2612.00337",
+      "also_covered_by": [],
+      "categories": [
+        "ChatGPT",
+        "Research",
+        "Industry",
+        "Open Source"
+      ],
+      "score": 27.3,
       "tier": "Standard"
     },
     {
@@ -2774,8 +2877,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "ad0c686080d0f27258b57cedc500fb9fd5201b5967575b5f215c2242732b5936",
@@ -2793,8 +2897,9 @@
         "Research",
         "Industry"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "46ebedb78516b00b1f0112f19f6b13348a5b7140067a47ec9ea68586335ac460",
@@ -2812,8 +2917,9 @@
         "Research",
         "Industry"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "223cd17430a7f25df0b0f9276a42a9b9bbfc620146b2311eaf18c81eef7559f6",
@@ -2830,8 +2936,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "aeffa4f709699a740aa3d504864920cdd729b6d6fa0f35952322e22a22e2ec7b",
@@ -2849,8 +2956,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "083a9ffdc84fc859c996a7b83b49a57456627fa89e97e0fab21d91ae372fefa6",
@@ -2867,8 +2975,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "b4d72b343976101c08b9adc814374b946c7fcf3920dc9aa437e33fa592d1b452",
@@ -2885,8 +2994,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7ff7dc9b687df215de4c4fe1b0c76ad033e9f5837a74be24d4bdb6d6df02ba9e",
@@ -2903,8 +3013,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "66deb0c13d4ae7d951bef537724ae6cb2bdfc553276dd7c7c300db00d27323cd",
@@ -2921,8 +3032,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "ef73149ba89f0e7d6964205a590e21de5c0f025a08cf9dbfad73ba8eb664052f",
@@ -2939,8 +3051,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "158dfba7e096602be5059ac117525fe56f88b9d19d091e64c22292da33ff1612",
@@ -2957,8 +3070,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "0f593c5ce9b18a170de5250faf2a59617d802c1bd8b9b2eda8cced030bcf32c3",
@@ -2976,8 +3090,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "227987adab4be42a30f225c108def128e481d4aa6d8a3bc44ea1ca5f13246437",
@@ -2994,8 +3109,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "d527e6453b85b6bc9db40da5e355dd43987449b59565f91da808d8d388fd25c0",
@@ -3012,8 +3128,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "9f804230e116bd6d4d837e5b5ddcf0cf99d497ea292e25e67ccada814b556d6b",
@@ -3032,8 +3149,9 @@
         "Research",
         "Industry"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "a2e7d7649e10e5ad08d397cacd91f56edad459ac52d40ae9b6bcf1f4877ea038",
@@ -3051,8 +3169,9 @@
         "Research",
         "Industry"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "0a8264bdf2550cbce830a0e5b1193fd6f6c9dfa28e1452e2d9fdd87b5be488b2",
@@ -3069,8 +3188,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "b3ca9632c3b38282e19fc7af149a50040281d47772457269789c7c545ee21173",
@@ -3089,8 +3209,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "0402ceb1256dd8e73f6ee8d86ca9fbe3c2feecda32ec552c401ff8042c52dd72",
@@ -3107,8 +3228,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "fab9a8d5242cc6dd34da2d3e0138b3dd393f4aaeeef4366f7e25235b1a4c558d",
@@ -3126,8 +3248,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "f767fdae6f18b338b27158aedf43cda5cfd5935183b69f00028a206f0b71660a",
@@ -3144,8 +3267,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "8be9a2e555353f69fb954d228ee0f4abc33202cb71cd2266fc7ce0c41bf1bce7",
@@ -3162,8 +3286,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "d304d642177047db25f55a96c00369450074cfb2db1b27f1cd957610defa5b3a",
@@ -3180,8 +3305,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "ad24337e427329f4ee9c8db458b28f66d6c0a407d7aebcdef2f1b8171a483706",
@@ -3198,8 +3324,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7e8babec9deb7fbf0df2cbdce23ca8e09a7f7371379933e9173d6ce989a6dc59",
@@ -3216,8 +3343,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "ceb1f6018d54048d7fa9e85ff819f180dc58b30ffe48bcf22107b924a56fbe50",
@@ -3235,8 +3363,9 @@
         "Research",
         "Industry"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "c8c195683f413915439b82326e03590825f79b1888d0aa17fa9d1f12fd01b9b4",
@@ -3253,8 +3382,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "4f992bf20095e4db6911b1d53fcaef2676c38d2c91efb1603518d932e2abdf34",
@@ -3271,8 +3401,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "041132c0f6205b025f13e2d4bcff5a6d499d7bdd6ebed8f5c4b44c1d545b5247",
@@ -3289,8 +3420,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "c96a39077b82d218bb41bcf340943080ad5544a053662d26ed15ea84f1a4d84d",
@@ -3309,8 +3441,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "c811c66efd448578c40b08a9878038a6092ada6d9924afa7c6f86dd7b92f77c3",
@@ -3327,8 +3460,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "728796cb3e7442e45230261809d4e14204319444df60827ee616b9619e764fd8",
@@ -3346,8 +3480,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "25ce34ea7f185869d77a187d013f75985d0bf2a1ba12dfbb8de9523cfc17a6c3",
@@ -3366,8 +3501,9 @@
         "Gemini",
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "9b3a5424a9eb1e2719540035890ac856e60a8144a678aa97b52d7d2b0ef8696c",
@@ -3385,8 +3521,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "687d78f49a8cffa9dba33f06ab3abdb213e9c241e882c1f685ea352084cf178a",
@@ -3403,8 +3540,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "df2230ba2dedf27ef772995b6c58d490d8a78c9e40a9122232640f15e324d347",
@@ -3421,8 +3559,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "81fc0427eac0e4994907d4f6a0ce5a5c629bb5e4de52a6afcf532f25bccff140",
@@ -3439,8 +3578,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "15f48bcf139081316032bc1c502f44154bc86dfe63b7c5278d1de88661ab0f5d",
@@ -3458,8 +3598,9 @@
         "Research",
         "Industry"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "6f67bf65dc738401287e490720f649ba012f09321888dff2b42e0f77710f4094",
@@ -3476,8 +3617,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "770a92418cb9bb72d69ddd847e5938602b7877b162a19b43f0fb2bbd95c6b705",
@@ -3494,8 +3636,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "917f0fd08600b7f2a6919aeaf15d2e71600b56aa93a3c3acb201c21e9c5e9dbb",
@@ -3513,8 +3656,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "ad15d3163d8459aeee7b554f64eee131d62be7d38eb236c12077f7aff21606d7",
@@ -3531,8 +3675,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "be5ba138544a6919fdd73b91f1dbf39888b27f212d03aae871059f675e05bb25",
@@ -3549,8 +3694,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "24591a9b9547a90bc3eb17610509a0a1d1df67722c04b0f93b3f6fcb6dccb700",
@@ -3568,8 +3714,9 @@
         "Research",
         "Industry"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "13f756ff5174a1b0cda050508ced1a07960171593890becdfb435a26734913bb",
@@ -3586,8 +3733,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "38ff3ab94b10eed2b87cc200f8eb434a48cc8355b59e0684c5440dde0beedeec",
@@ -3604,8 +3752,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "9319322e015f7f4a3bd171d27cf83b3db04ce8a82fd06fcb1b9730d0048d4c65",
@@ -3622,8 +3771,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7eff491a99fd4e6d5c27964df666d146ac1a8e81f957c30c29b19c52aa4dce31",
@@ -3640,8 +3790,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "5b79a1feea408eba2e0be650e638fa1600fa4c36c8f769bfe2b3b40b42da6815",
@@ -3659,8 +3810,9 @@
         "Research",
         "Open Source"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "e6351e81ebf2e8d07f0c68beb816cafda0af770f97ef6d6f6741403e286c804c",
@@ -3677,8 +3829,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "fe3e4827dbb891c2de9a80ce755c4c0d85a1917cf4522d6c7d7fb91d19c95c03",
@@ -3695,8 +3848,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7e5d6b6dad862f46788c99fca078b798efd1e14e5956951aceacd2b42e8475e4",
@@ -3713,8 +3867,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "4306bb97f03630623e3608ad04adb1ccca818f887f06c5e09157d40d7fbe9261",
@@ -3731,8 +3886,9 @@
       "categories": [
         "Research"
       ],
-      "score": 27.59,
-      "tier": "Standard"
+      "score": 27.3,
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "717d994ab7a7f98e9dbecd6b9a2bb14679cb3917bd5bb3d7b38594024a7fafab",
@@ -3750,7 +3906,8 @@
         "Discovery"
       ],
       "score": 20.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "7893a6d91cec804ef41926eaf76b7944b53a58a605ca9ffe585a4cc9a1025ad8",
@@ -3767,7 +3924,8 @@
         "Discovery"
       ],
       "score": 20.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "e024e608fbd2c470bdf06bb93d1501ed498978072ed4bc94019ba9d9f9ef411c",
@@ -3785,7 +3943,8 @@
         "Discovery"
       ],
       "score": 20.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "12d242e792b51928c761a304f16d73d5c05ebd698ede7a0743fd56f50027f654",
@@ -3802,7 +3961,8 @@
         "Discovery"
       ],
       "score": 20.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "e937b991317d46defeb10869173ccb9d5574bae4b51144a47283e8f096bd2804",
@@ -3819,7 +3979,8 @@
         "Discovery"
       ],
       "score": 20.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "663ecea1e15a1aea19feaefd1bf64fa05d9276c8b6b6c0c9cf6bbbbd3b17a19a",
@@ -3836,7 +3997,8 @@
         "Discovery"
       ],
       "score": 20.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "f9ea4ca039d62dc102544c60248873057c14329b1a2de3fdc8c4d0ef5ca04b0f",
@@ -3854,7 +4016,8 @@
         "Discovery"
       ],
       "score": 20.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     },
     {
       "id": "9f0dd59962190c9d413d7dd7b40ae9b524ff15e6d6c1910fd93421525805d802",
@@ -3871,7 +4034,8 @@
         "Discovery"
       ],
       "score": 20.0,
-      "tier": "Standard"
+      "tier": "Standard",
+      "also_covered_by": []
     }
   ]
 }
