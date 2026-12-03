@@ -1,0 +1,9 @@
+[prove]
+repo = "ai-news-dashboard"
+deploy = "github-pages"
+
+[[suite]]
+name = "python"
+runner = "pytest"
+cmd = ["python3", "-m", "pytest", "scripts/tests/", "-q"]
+min_tests = 69
