@@ -71,7 +71,7 @@ feeds:
     authority_weight: 32
 
   - name: "Hacker News AI"
-    url: "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT+OR+Claude"
+    url: "https://hnrss.org/frontpage?points=100"
     tier: 1
     authority_weight: 28
 
@@ -82,7 +82,7 @@ feeds:
     authority_weight: 30
 
   - name: "VentureBeat AI"
-    url: "https://venturebeat.com/category/ai/feed/"
+    url: "https://feeds.feedburner.com/venturebeat/SZYF"
     tier: 2
     authority_weight: 28
 
@@ -102,7 +102,7 @@ feeds:
     authority_weight: 38
 
   - name: "Meta AI Blog"
-    url: "https://ai.meta.com/blog/rss/"
+    url: "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml"
     tier: 2
     authority_weight: 38
 
@@ -118,7 +118,7 @@ feeds:
     is_aggregator: true
 
   - name: "Ben's Bites"
-    url: "https://bensbites.beehiiv.com/feed"
+    url: "https://www.bensbites.com/feed"
     tier: 2
     authority_weight: 22
     is_aggregator: true
@@ -175,6 +175,31 @@ feeds:
     tier: 3
     authority_weight: 38
     scraping_fallback: "https://blog.google/technology/ai/"
+
+  # Official Developer & CLI Release Feeds
+  - name: "OpenAI Codex CLI"
+    url: "https://github.com/openai/codex/releases.atom"
+    tier: 2
+    authority_weight: 38
+    is_official: true
+
+  - name: "Anthropic Claude Code"
+    url: "https://github.com/anthropics/claude-code/releases.atom"
+    tier: 2
+    authority_weight: 38
+    is_official: true
+
+  - name: "Google Gemini CLI"
+    url: "https://github.com/google-gemini/gemini-cli/releases.atom"
+    tier: 2
+    authority_weight: 38
+    is_official: true
+
+  - name: "Google Cloud Gemini Release Notes"
+    url: "https://docs.cloud.google.com/feeds/gemini-release-notes.xml"
+    tier: 2
+    authority_weight: 38
+    is_official: true
 
   # Conditional catch-all
   - name: "Google News AI"

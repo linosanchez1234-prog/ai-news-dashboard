@@ -1,18 +1,15 @@
 """
-Deduplication and relevance scoring module.
+Deduplication module.
 
 Three-layer deduplication:
   1. URL normalization and dedup
   2. arXiv ID dedup
   3. Fuzzy title + entity matching (two-gate)
-
-Scoring produces a 0-100 relevance score and assigns tiers.
 """
 
 from __future__ import annotations
 
 import re
-import math
 from datetime import datetime, timezone
 from typing import Optional
 from urllib.parse import urlparse, urlunparse, parse_qs, urlencode
@@ -42,34 +39,6 @@ _TRACKER_PARAMS = frozenset({
 
 _STRIP_PARAMS = _UTM_PARAMS | _TRACKER_PARAMS
 
-AI_KEYWORDS: list[str] = [
-    "AI",
-    "artificial intelligence",
-    "LLM",
-    "GPT",
-    "Claude",
-    "Gemini",
-    "neural",
-    "transformer",
-    "diffusion",
-    "fine-tune",
-    "RLHF",
-    "RAG",
-    "agent",
-    "multimodal",
-    "reasoning",
-]
-
-# Pre-compile a single pattern that matches any keyword (case-insensitive,
-# word-boundary aware for short tokens so "AI" doesn't match inside "FAIR").
-_AI_KEYWORD_PATTERN = re.compile(
-    "|".join(
-        rf"\b{re.escape(kw)}\b" if len(kw) <= 3 else re.escape(kw)
-        for kw in AI_KEYWORDS
-    ),
-    re.IGNORECASE,
-)
-
 # Common English stopwords used in the two-gate fuzzy matcher.
 _STOPWORDS = frozenset({
     "the", "a", "an", "and", "or", "but", "in", "on", "at", "to", "for",
@@ -83,7 +52,6 @@ _STOPWORDS = frozenset({
     "what", "which", "who", "whom", "where", "when", "why",
 })
 
-RECENCY_WINDOW_HOURS = 48
 FUZZY_TIME_WINDOW_HOURS = 48
 
 # ---------------------------------------------------------------------------
@@ -382,97 +350,3 @@ def deduplicate_articles(articles: list[dict]) -> list[dict]:
     # Layer 3
     stage3 = _dedup_fuzzy(stage2)
     return stage3
-
-
-# ---------------------------------------------------------------------------
-# Scoring
-# ---------------------------------------------------------------------------
-
-
-def _recency_score(article: dict, now: datetime) -> float:
-    """Linear decay from 30 (just published) to 0 (48h+ old)."""
-    ts = _parse_published(article)
-    if ts is None:
-        return 0.0
-    age_seconds = (now - ts).total_seconds()
-    if age_seconds < 0:
-        # Future-dated article gets full marks
-        return 30.0
-    window_seconds = RECENCY_WINDOW_HOURS * 3600
-    if age_seconds >= window_seconds:
-        return 0.0
-    return 30.0 * (1.0 - age_seconds / window_seconds)
-
-
-def _coverage_score(article: dict) -> float:
-    """Cross-source coverage bonus: len(also_covered_by) * 5, capped at 15."""
-    covered = article.get("also_covered_by", [])
-    return min(len(covered) * 5, 15)
-
-
-def _keyword_score(article: dict) -> float:
-    """Count AI-specific keyword hits in title + summary, cap at 15.
-
-    If the source is an aggregator the score is halved.
-    """
-    text = (article.get("title", "") + " " + article.get("summary", ""))
-    hits = len(_AI_KEYWORD_PATTERN.findall(text))
-    raw = min(hits, 15)
-    if article.get("is_aggregator", False):
-        raw = raw / 2.0
-    return min(raw, 15.0)
-
-
-def score_articles(articles: list[dict]) -> list[dict]:
-    """Score and tier-label a list of (already deduplicated) articles.
-
-    Scoring breakdown (0-100):
-        * Source authority weight  : 0-40 (from ``source_authority``)
-        * Recency bonus            : 0-30 (linear decay over 48h)
-        * Cross-source coverage    : 0-15
-        * Keyword relevance        : 0-15
-
-    Tiers (assigned on the ``tier`` key):
-        * ``"trending"``  -- top 10 %
-        * ``"notable"``   -- top 30 %
-        * ``None``        -- the rest
-    """
-    if not articles:
-        return []
-
-    now = datetime.now(timezone.utc)
-
-    for article in articles:
-        authority = min(float(article.get("source_authority", 0)), 40.0)
-        recency = _recency_score(article, now)
-        coverage = _coverage_score(article)
-        keywords = _keyword_score(article)
-        total = authority + recency + coverage + keywords
-
-        article["score"] = round(total, 2)
-        article["_score_breakdown"] = {
-            "authority": round(authority, 2),
-            "recency": round(recency, 2),
-            "coverage": round(coverage, 2),
-            "keywords": round(keywords, 2),
-        }
-
-    # Assign tiers based on score distribution
-    scores = sorted((a["score"] for a in articles), reverse=True)
-    n = len(scores)
-    if n == 0:
-        return articles
-
-    trending_cutoff = scores[max(math.ceil(n * 0.10) - 1, 0)]
-    notable_cutoff = scores[max(math.ceil(n * 0.30) - 1, 0)]
-
-    for article in articles:
-        s = article["score"]
-        if s >= trending_cutoff and trending_cutoff > 0:
-            article["tier"] = "trending"
-        elif s >= notable_cutoff and notable_cutoff > 0:
-            article["tier"] = "notable"
-        else:
-            article["tier"] = None
-
-    return articles

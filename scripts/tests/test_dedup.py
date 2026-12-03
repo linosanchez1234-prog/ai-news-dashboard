@@ -4,7 +4,7 @@ import os
 from datetime import datetime, timezone, timedelta
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from dedup import deduplicate_articles, score_articles
+from dedup import deduplicate_articles
 
 
 def make_article(title, url, source="TestSource", hours_ago=1, authority=30,
@@ -100,44 +100,3 @@ class TestFuzzyDedup:
         ]
         result = deduplicate_articles(articles)
         assert len(result) == 2  # 72 hours apart, not compared
-
-
-class TestScoring:
-    def test_high_authority_scores_higher(self):
-        articles = [
-            make_article("Article A", "https://a.com/1", authority=40),
-            make_article("Article B", "https://b.com/2", authority=10),
-        ]
-        scored = score_articles(articles)
-        assert scored[0]["score"] > scored[1]["score"]
-
-    def test_recent_scores_higher(self):
-        articles = [
-            make_article("Recent", "https://a.com/1", hours_ago=1),
-            make_article("Old", "https://b.com/2", hours_ago=47),
-        ]
-        scored = score_articles(articles)
-        recent = next(a for a in scored if a["title"] == "Recent")
-        old = next(a for a in scored if a["title"] == "Old")
-        assert recent["score"] > old["score"]
-
-    def test_tier_assignment(self):
-        # Create 10 articles with varying scores
-        articles = [make_article(f"Art {i}", f"https://a.com/{i}", authority=i * 4)
-                     for i in range(1, 11)]
-        scored = score_articles(articles)
-        tiers = [a.get("tier") for a in scored]
-        assert "trending" in tiers
-        assert "notable" in tiers
-
-    def test_aggregator_penalty(self):
-        articles = [
-            make_article("AI News Roundup", "https://a.com/1", authority=25,
-                         is_aggregator=True, summary="AI LLM GPT Claude transformer neural"),
-            make_article("AI News Roundup", "https://b.com/2", authority=25,
-                         is_aggregator=False, summary="AI LLM GPT Claude transformer neural"),
-        ]
-        scored = score_articles(articles)
-        agg = next(a for a in scored if a["is_aggregator"])
-        non_agg = next(a for a in scored if not a["is_aggregator"])
-        assert non_agg["score"] >= agg["score"]

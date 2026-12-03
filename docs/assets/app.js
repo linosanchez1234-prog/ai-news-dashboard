@@ -198,7 +198,7 @@
       const res = await fetch(DATA_URL, { cache: force ? 'no-store' : 'default' });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
-      allArticles = (data.articles || []).map(a => ({ ...a, is_official: isOfficial(a) }));
+      allArticles = (data.articles || []).map(a => ({ ...a, is_official: Boolean(a.is_official) || isOfficial(a) }));
       byId = new Map(allArticles.map(a => [a.id, a]));
       lastUpdated = data.last_updated;
       feedsFailed = data.feeds_failed || [];
@@ -367,7 +367,16 @@
     const topIds = new Set(lastTop.map(a => a.id));
     const rest = allArticles.filter(a => !topIds.has(a.id) && !hiddenIds.has(a.id) && matchesTopic(a));
     const labsCutoff = Date.now() - LABS_WINDOW_H * 3600000;
-    const labs = rest.filter(a => a.is_official && a.section !== 'voices' && new Date(a.published).getTime() >= labsCutoff).sort(byRecent);
+    const labsPerDay = new Map();
+    const labs = rest
+      .filter(a => a.is_official && !a.is_prerelease && a.section !== 'voices' && new Date(a.published).getTime() >= labsCutoff)
+      .sort(byRecent)
+      .filter(a => {
+        const key = `${a.source}|${dayLabel(a.published)}`;
+        const n = (labsPerDay.get(key) || 0) + 1;
+        labsPerDay.set(key, n);
+        return n <= NEWS_PER_SOURCE_PER_DAY;
+      });
 
     // News: by day; within a day, coverage/score plus a small boost for sources you open.
     // At most N per source per day so one prolific blog can't dominate.

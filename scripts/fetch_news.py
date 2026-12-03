@@ -284,6 +284,27 @@ def filter_by_age(articles, now=None):
     return [a for a in kept if id(a) not in drop]
 
 
+_PRERELEASE_RE = re.compile(
+    r"(?:^|[\s.\-_v])(?:alpha|beta|rc\d*|nightly|preview)(?:$|[\s.\-_\d])",
+    re.IGNORECASE,
+)
+
+
+def is_prerelease_title(title: str) -> bool:
+    """Return True if a release title indicates alpha/beta/rc/nightly/preview."""
+    return bool(_PRERELEASE_RE.search(title or ""))
+
+
+def format_release_title(title: str) -> tuple[str, bool]:
+    """Label prerelease titles clearly with [Prerelease] so they never masquerade as stable."""
+    clean = (title or "").strip()
+    if is_prerelease_title(clean):
+        if not clean.startswith("[Prerelease]"):
+            clean = f"[Prerelease] {clean}"
+        return clean, True
+    return clean, False
+
+
 # ===========================================================================
 # Single feed fetcher
 # ===========================================================================
@@ -351,6 +372,7 @@ def fetch_single_feed(feed_cfg, health):
             title = strip_html(getattr(entry, "title", "") or "")
             if not title:
                 continue
+            title, is_prerelease = format_release_title(title)
 
             raw_summary = (getattr(entry, "summary", "") or getattr(entry, "description", "") or "")
             summary = strip_html(raw_summary)
@@ -368,6 +390,10 @@ def fetch_single_feed(feed_cfg, health):
                 "is_aggregator": feed_cfg.get("is_aggregator", False),
                 "section": feed_cfg.get("section", "news"),
             }
+            if feed_cfg.get("is_official"):
+                article["is_official"] = True
+            if is_prerelease:
+                article["is_prerelease"] = True
             image = extract_image(entry, raw_summary)
             if image:
                 article["image"] = image
@@ -434,6 +460,9 @@ def score_articles(articles):
 
         # Stories several outlets picked up rank higher ("Most discussed")
         score += min(15, 5 * len(article.get("also_covered_by") or []))
+
+        if article.get("is_prerelease"):
+            score = max(0.0, score - 15.0)
 
         article["score"] = round(score, 2)
 
