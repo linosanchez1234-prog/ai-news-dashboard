@@ -1,203 +1,185 @@
 {
-  "arXiv cs.CL": {
-    "url": "https://rss.arxiv.org/rss/cs.CL",
-    "last_checked": "2026-12-16T06:54:11.974103+00:00",
-    "status_code": 200,
-    "etag": "fd32006d35067d5fb0a83e4c19d196d9f0b56d6a8dc5699f04a4a87d9eab6874",
-    "last_modified": null,
-    "result": "ok",
-    "article_count": 197
-  },
   "Ars Technica": {
     "url": "https://feeds.arstechnica.com/arstechnica/technology-lab",
-    "last_checked": "2026-12-16T06:54:11.974486+00:00",
+    "last_checked": "2026-12-17T18:50:37.049329+00:00",
     "status_code": 200,
-    "etag": "\"0317f1b7f76a9d7591ecf0f31b33e1bf\"",
-    "last_modified": "Tue, 15 Dec 2026 23:33:33 GMT",
+    "etag": "\"0a4acbf6f53f67a49d5df6b5fac18cb8\"",
+    "last_modified": "Thu, 17 Dec 2026 18:42:40 GMT",
     "result": "ok",
     "article_count": 20
   },
+  "arXiv cs.CL": {
+    "url": "https://rss.arxiv.org/rss/cs.CL",
+    "last_checked": "2026-12-17T18:50:37.048959+00:00",
+    "status_code": 200,
+    "etag": "7ebea3cae04f9a2223f4185870598525c57b72653083b5eaf6a2c809e0408ac6",
+    "last_modified": null,
+    "result": "ok",
+    "article_count": 166
+  },
   "TechCrunch AI": {
     "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-    "last_checked": "2026-12-16T06:54:12.150787+00:00",
+    "last_checked": "2026-12-17T18:50:37.115273+00:00",
     "status_code": 200,
-    "etag": "W/\"3169af119d7f60b0b18a7c0e5be4c873\"",
-    "last_modified": "Wed, 16 Dec 2026 06:30:11 GMT",
+    "etag": "W/\"f5b3ccbee03750d954fdc534e980a524\"",
+    "last_modified": "Thu, 17 Dec 2026 18:34:47 GMT",
     "result": "ok",
     "article_count": 20
   },
   "arXiv cs.AI": {
     "url": "https://rss.arxiv.org/rss/cs.AI",
-    "last_checked": "2026-12-16T06:54:11.973736+00:00",
+    "last_checked": "2026-12-17T18:50:37.048655+00:00",
     "status_code": 200,
-    "etag": "444e286eee6d353cdf3087d3523cacab31b26acc11ccc961be26e8faf385be14",
+    "etag": "4e23da57b7cc5a0a59bb4541dda20c5db62f2928a5cea8392754db6f3aba15c2",
     "last_modified": null,
     "result": "ok",
-    "article_count": 453
-  },
-  "Hacker News AI": {
-    "url": "https://hnrss.org/frontpage?points=100",
-    "last_checked": "2026-12-16T06:54:12.259931+00:00",
-    "status_code": 200,
-    "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 03:26:39 GMT",
-    "result": "ok",
-    "article_count": 18
+    "article_count": 359
   },
   "The Verge AI": {
     "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-    "last_checked": "2026-12-16T06:54:12.345553+00:00",
+    "last_checked": "2026-12-17T18:50:37.247289+00:00",
     "status_code": 200,
-    "etag": "W/\"49c63b6c671b544e73fe73131f5601f7\"",
-    "last_modified": null,
-    "result": "ok",
-    "article_count": 10
-  },
-  "VentureBeat AI": {
-    "url": "https://feeds.feedburner.com/venturebeat/SZYF",
-    "last_checked": "2026-12-16T06:54:12.350663+00:00",
-    "status_code": 200,
-    "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:00:45 GMT",
-    "result": "ok",
-    "article_count": 7
-  },
-  "Wired AI": {
-    "url": "https://www.wired.com/feed/tag/ai/latest/rss",
-    "last_checked": "2026-12-16T06:54:12.467516+00:00",
-    "status_code": 200,
-    "etag": null,
+    "etag": "W/\"1ec456bb18094969f8f2eae89571c97f\"",
     "last_modified": null,
     "result": "ok",
     "article_count": 10
   },
   "MIT Tech Review": {
     "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-    "last_checked": "2026-12-16T06:54:12.397878+00:00",
+    "last_checked": "2026-12-17T18:50:37.371610+00:00",
     "status_code": 200,
-    "etag": "W/\"044b771bf78c34dc2dc736ad7be5ed4c\"",
-    "last_modified": "Wed, 16 Dec 2026 00:34:53 GMT",
+    "etag": "W/\"4aba36f87bd45c8af3532e7dca144087\"",
+    "last_modified": "Thu, 17 Dec 2026 18:30:18 GMT",
     "result": "ok",
     "article_count": 10
   },
-  "Hugging Face Blog": {
-    "url": "https://huggingface.co/blog/feed.xml",
-    "last_checked": "2026-12-16T06:54:12.500283+00:00",
+  "Wired AI": {
+    "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+    "last_checked": "2026-12-17T18:50:37.448364+00:00",
     "status_code": 200,
-    "etag": "W/\"43e73-JWirQd3Isi74wmuOG5V0wnYGnJo\"",
+    "etag": null,
     "last_modified": null,
     "result": "ok",
-    "article_count": 939
+    "article_count": 10
+  },
+  "VentureBeat AI": {
+    "url": "https://feeds.feedburner.com/venturebeat/SZYF",
+    "last_checked": "2026-12-17T18:50:37.347454+00:00",
+    "status_code": 200,
+    "etag": null,
+    "last_modified": "Thu, 17 Dec 2026 16:31:10 GMT",
+    "result": "ok",
+    "article_count": 7
+  },
+  "Hugging Face Blog": {
+    "url": "https://huggingface.co/blog/feed.xml",
+    "last_checked": "2026-12-17T18:50:37.497856+00:00",
+    "status_code": 200,
+    "etag": "W/\"44470-GpYGH5xTUdatwCWM31/lD6ASQ00\"",
+    "last_modified": null,
+    "result": "ok",
+    "article_count": 944
   },
   "Meta AI Blog": {
     "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_meta_ai.xml",
-    "last_checked": "2026-12-16T06:54:12.541920+00:00",
+    "last_checked": "2026-12-17T18:50:37.606275+00:00",
     "status_code": 200,
     "etag": "W/\"06b93b3da5c87699ee0dbcfd23251bbb5ce753b2a2730f39d334e135c67fb0e5\"",
     "last_modified": null,
     "result": "ok",
     "article_count": 88
   },
+  "The Rundown AI": {
+    "url": "https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml",
+    "last_checked": "2026-12-17T18:50:37.793589+00:00",
+    "status_code": 200,
+    "etag": "W/\"238907339e53ec1467979251492ce58f\"",
+    "last_modified": null,
+    "result": "ok",
+    "article_count": 20
+  },
   "Google DeepMind": {
     "url": "https://deepmind.google/blog/rss.xml",
-    "last_checked": "2026-12-16T06:54:12.555500+00:00",
+    "last_checked": "2026-12-17T18:50:37.771878+00:00",
     "status_code": 200,
-    "etag": "\"uL_44A\"",
+    "etag": "\"xNaBYA\"",
     "last_modified": "Wed, 18 Nov 2026 21:35:43 GMT",
     "result": "ok",
     "article_count": 100
   },
   "Ben's Bites": {
     "url": "https://www.bensbites.com/feed",
-    "last_checked": "2026-12-16T06:54:12.728790+00:00",
+    "last_checked": "2026-12-17T18:50:38.164171+00:00",
     "status_code": 200,
-    "etag": "W/\"af274-e31/qsGvOX2efyj3LgKF4jjGOno\"",
+    "etag": "W/\"af274-AqB39H1yp1uGKfMY21vqSM/qFGc\"",
     "last_modified": null,
     "result": "ok",
     "article_count": 20
   },
   "Import AI (Jack Clark)": {
     "url": "https://importai.substack.com/feed",
-    "last_checked": "2026-12-16T06:54:12.937502+00:00",
+    "last_checked": "2026-12-17T18:50:38.395426+00:00",
     "status_code": 403,
     "result": "http_error",
     "error": "HTTP 403"
   },
-  "The Rundown AI": {
-    "url": "https://rss.beehiiv.com/feeds/2R3C6Bt5wj.xml",
-    "last_checked": "2026-12-16T06:54:12.727938+00:00",
-    "status_code": 200,
-    "etag": "W/\"9b78bb71431b1d7b867e640d34071961\"",
-    "last_modified": null,
-    "result": "ok",
-    "article_count": 20
-  },
   "One Useful Thing (Ethan Mollick)": {
     "url": "https://www.oneusefulthing.org/feed",
-    "last_checked": "2026-12-16T06:54:12.756284+00:00",
+    "last_checked": "2026-12-17T18:50:38.188450+00:00",
     "status_code": 200,
-    "etag": "W/\"e16f5-5oY0bnnxP+O5TzAmW6FPu7iXwEA\"",
-    "last_modified": null,
-    "result": "ok",
-    "article_count": 20
-  },
-  "Lenny's Newsletter": {
-    "url": "https://www.lennysnewsletter.com/feed",
-    "last_checked": "2026-12-16T06:54:13.177644+00:00",
-    "status_code": 200,
-    "etag": "W/\"52082-cfbWTWvVPzNUSg5aEfy8Ahto9WU\"",
+    "etag": "W/\"e16f5-FFNZ36zu/d2YSQ1aPxqdq43XPYg\"",
     "last_modified": null,
     "result": "ok",
     "article_count": 20
   },
   "Latent Space": {
     "url": "https://www.latent.space/feed",
-    "last_checked": "2026-12-16T06:54:13.046542+00:00",
+    "last_checked": "2026-12-17T18:50:38.430646+00:00",
     "status_code": 200,
     "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 06:52:11 GMT",
+    "last_modified": "Thu, 17 Dec 2026 18:46:19 GMT",
     "result": "ok",
     "article_count": 20
   },
-  "Simon Willison": {
-    "url": "https://simonwillison.net/atom/everything/",
-    "last_checked": "2026-12-16T06:54:13.391212+00:00",
+  "Lenny's Newsletter": {
+    "url": "https://www.lennysnewsletter.com/feed",
+    "last_checked": "2026-12-17T18:50:38.594930+00:00",
     "status_code": 200,
-    "etag": null,
-    "last_modified": "Wed, 16 Dec 2026 05:30:37 GMT",
+    "etag": "W/\"52082-9RhhsZP7o6H91IUmum9E7CsUy2U\"",
+    "last_modified": null,
     "result": "ok",
-    "article_count": 30
+    "article_count": 20
   },
   "Stratechery (Ben Thompson)": {
     "url": "https://stratechery.com/feed/",
-    "last_checked": "2026-12-16T06:54:13.320075+00:00",
+    "last_checked": "2026-12-17T18:50:39.036399+00:00",
     "status_code": 200,
-    "etag": "W/\"10d0b9dad5ca939ab8b66bf007e00661\"",
-    "last_modified": "Tue, 15 Dec 2026 11:00:00 GMT",
+    "etag": "W/\"eb029ebdab99934596c58db7a1e63e47\"",
+    "last_modified": "Thu, 17 Dec 2026 11:00:00 GMT",
     "result": "ok",
     "article_count": 10
+  },
+  "Simon Willison": {
+    "url": "https://simonwillison.net/atom/everything/",
+    "last_checked": "2026-12-17T18:50:39.109072+00:00",
+    "status_code": 200,
+    "etag": null,
+    "last_modified": "Wed, 16 Dec 2026 23:54:15 GMT",
+    "result": "ok",
+    "article_count": 30
   },
   "Anthropic Blog": {
     "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-    "last_checked": "2026-12-16T06:54:13.696887+00:00",
+    "last_checked": "2026-12-17T18:50:39.207131+00:00",
     "status_code": 200,
-    "etag": "W/\"f2f65c20a48af5dd2649cd2c39234886fe2baa7ed0e0616b5e8d0bcd3e42b4fc\"",
+    "etag": "W/\"b7bc86ac855f40a5777ca4c0d3ff73f7b30f5644f4f06a62edc3ef6d39dc9251\"",
     "last_modified": null,
     "result": "ok",
-    "article_count": 295
-  },
-  "OpenAI Codex CLI": {
-    "url": "https://github.com/openai/codex/releases.atom",
-    "last_checked": "2026-12-16T06:54:13.857970+00:00",
-    "status_code": 200,
-    "etag": "W/\"ff2035f394e847e31a616a6118e8d2d2\"",
-    "last_modified": null,
-    "result": "ok",
-    "article_count": 10
+    "article_count": 297
   },
   "Google AI Blog": {
     "url": "https://blog.google/technology/ai/rss/",
-    "last_checked": "2026-12-16T06:54:13.790194+00:00",
+    "last_checked": "2026-12-17T18:50:39.346810+00:00",
     "status_code": 200,
     "etag": null,
     "last_modified": null,
@@ -206,38 +188,56 @@
   },
   "OpenAI Blog": {
     "url": "https://openai.com/news/rss.xml",
-    "last_checked": "2026-12-16T06:54:13.756077+00:00",
+    "last_checked": "2026-12-17T18:50:39.276353+00:00",
     "status_code": 200,
     "etag": null,
     "last_modified": null,
     "result": "ok",
-    "article_count": 1470
+    "article_count": 1474
   },
-  "Google Gemini CLI": {
-    "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
-    "last_checked": "2026-12-16T06:54:14.166127+00:00",
+  "OpenAI Codex CLI": {
+    "url": "https://github.com/openai/codex/releases.atom",
+    "last_checked": "2026-12-17T18:50:39.771648+00:00",
     "status_code": 200,
-    "etag": "W/\"58c8a96e375c102cebfe5918a5d23ef6\"",
+    "etag": "W/\"96362da257d7cd2fbe312ffe95dd0ae0\"",
     "last_modified": null,
     "result": "ok",
     "article_count": 10
   },
   "Anthropic Claude Code": {
     "url": "https://github.com/anthropics/claude-code/releases.atom",
-    "last_checked": "2026-12-16T06:54:14.131922+00:00",
+    "last_checked": "2026-12-17T18:50:39.854041+00:00",
     "status_code": 200,
-    "etag": "W/\"a3299681f70f168349f996aed2fc87d6\"",
+    "etag": "W/\"1fa9d494c80c56f0da941344a7a9854d\"",
+    "last_modified": null,
+    "result": "ok",
+    "article_count": 10
+  },
+  "Google Gemini CLI": {
+    "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+    "last_checked": "2026-12-17T18:50:40.030113+00:00",
+    "status_code": 200,
+    "etag": "W/\"d6f4306bf2afaa40b3c44f5381bbf1a1\"",
     "last_modified": null,
     "result": "ok",
     "article_count": 10
   },
   "Google Cloud Gemini Release Notes": {
     "url": "https://docs.cloud.google.com/feeds/gemini-release-notes.xml",
-    "last_checked": "2026-12-16T06:54:14.290718+00:00",
+    "last_checked": "2026-12-17T18:50:40.101338+00:00",
     "status_code": 200,
     "etag": null,
     "last_modified": "Wed, 02 Dec 2026 23:28:53 GMT",
     "result": "ok",
     "article_count": 30
+  },
+  "Hacker News AI": {
+    "url": "https://hnrss.org/frontpage?points=100",
+    "last_checked": "2026-12-17T18:50:37.197592+00:00",
+    "status_code": 200,
+    "etag": null,
+    "last_modified": "Thu, 17 Dec 2026 17:05:34 GMT",
+    "result": "ok",
+    "article_count": 19
   }
 }
